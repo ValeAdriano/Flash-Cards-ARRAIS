@@ -1,0 +1,128 @@
+[
+  {
+    "id": "nav-001",
+    "tema": "navegacao",
+    "pergunta": "Coordenadas de um ponto na carta náutica:",
+    "correta": "Latitude e longitude",
+    "erradas": [
+      "Rumo e distância",
+      "Profundidade e maré",
+      "Altura e largura",
+      "Declinação e desvio"
+    ],
+    "explicacao": "A posição de um ponto na carta é dada por latitude (norte/sul) e longitude (leste/oeste).",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "nav-002",
+    "tema": "navegacao",
+    "pergunta": "Instrumento usado para traçar o rumo na carta náutica:",
+    "correta": "Régua paralela",
+    "erradas": [
+      "Compasso de navegação",
+      "Sextante",
+      "Prumo de mão",
+      "Odômetro"
+    ],
+    "explicacao": "A régua paralela traça e transporta rumos na carta. O compasso mede distâncias.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "nav-003",
+    "tema": "navegacao",
+    "pergunta": "Instrumento usado para medir distâncias na carta náutica:",
+    "correta": "Compasso de navegação",
+    "erradas": [
+      "Régua paralela",
+      "Sextante náutico de bolso",
+      "Agulha magnética",
+      "Barômetro aneroide"
+    ],
+    "explicacao": "O compasso de navegação mede distâncias, sempre levadas à escala de latitudes.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "nav-004",
+    "tema": "navegacao",
+    "pergunta": "Na carta náutica, as distâncias são medidas na escala de:",
+    "correta": "Latitudes, em milhas náuticas",
+    "erradas": [
+      "Longitudes, em quilômetros",
+      "Longitudes, em milhas náuticas",
+      "Latitudes, em quilômetros",
+      "Profundidades, em metros"
+    ],
+    "explicacao": "Distâncias são medidas na escala de latitudes (laterais da carta): 1 minuto de latitude = 1 milha náutica.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "nav-005",
+    "tema": "navegacao",
+    "pergunta": "Unidade das profundidades nas cartas náuticas brasileiras:",
+    "correta": "Metros e decímetros",
+    "erradas": [
+      "Pés e polegadas",
+      "Braças e pés ingleses",
+      "Milhas náuticas",
+      "Quilômetros"
+    ],
+    "explicacao": "Nas cartas brasileiras, as profundidades estão em metros e decímetros.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "nav-006",
+    "tema": "navegacao",
+    "pergunta": "Escala 1:3000 significa que a carta:",
+    "correta": "Reduz o trecho representado 3000 vezes",
+    "erradas": [
+      "Amplia o trecho 3000 vezes",
+      "Representa 3000 milhas por centímetro",
+      "Tem 3000 metros de profundidade máxima",
+      "Foi editada há 3000 dias"
+    ],
+    "explicacao": "Escala 1:3000 significa que 1 unidade na carta equivale a 3000 na realidade: o trecho é reduzido 3000 vezes.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "nav-007",
+    "tema": "navegacao",
+    "pergunta": "Para navegar em águas interiores com mais detalhes, usa-se carta de:",
+    "correta": "Grande escala",
+    "erradas": [
+      "Pequena escala",
+      "Escala oceânica",
+      "Escala gnomônica",
+      "Qualquer escala, o detalhe é igual"
+    ],
+    "explicacao": "Carta de grande escala mostra área pequena com muito detalhe, ideal para portos e águas interiores.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "nav-008",
+    "tema": "navegacao",
+    "pergunta": "Publicação que explica os símbolos e abreviaturas das cartas náuticas:",
+    "correta": "Carta 12.000",
+    "erradas": [
+      "RIPEAM",
+      "NORMAM-211",
+      "Lista de Faróis",
+      "Tábua de Marés"
+    ],
+    "explicacao": "A Carta 12.000 explica todos os símbolos, abreviaturas e termos usados nas cartas náuticas.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "nav-009",
+    "tema": "navegacao",
+    "pergunta": "Para que serve a declinação magnética?",
+    "correta": "Corrigir o rumo da agulha para rumo verdadeiro (com o desvio)",
+    "erradas": [
+      "Calcular a profundidade local a partir da maré",
+      "Medir a velocidade da embarcação em relação ao fundo",
+      "Determinar o horário da preamar e da baixa-mar",
+      "Calcular o consumo de combustível da travessia"
+    ],
+    "explicacao": "A declinação magnética, somada ao desvio da agulha, converte o rumo da agulha (bússola) em rumo verdadeiro.",
+    "fonte": "Dicas – suportelan.com.br"
+  }
+]

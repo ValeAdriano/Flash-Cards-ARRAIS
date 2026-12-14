@@ -1,0 +1,389 @@
+[
+  {
+    "id": "inc-001",
+    "tema": "incendio",
+    "pergunta": "Os incêndios das classes “A” e “B” são identificados por símbolos internacionais que são, respectivamente:",
+    "correta": "Um triângulo verde e um quadrado vermelho",
+    "erradas": [
+      "Um quadrado vermelho e um círculo azul",
+      "Um quadrado vermelho e uma estrela verde",
+      "Um triângulo verde e uma estrela amarela",
+      "Uma estrela verde e um triângulo amarelo"
+    ],
+    "explicacao": "Símbolos das classes: A = triângulo verde, B = quadrado vermelho, C = círculo azul, D = estrela amarela.",
+    "fonte": "Simulado 2 – suportelan.com.br"
+  },
+  {
+    "id": "inc-002",
+    "tema": "incendio",
+    "pergunta": "É comum haver incêndios a bordo decorrentes de material elétrico mal especificado, como:",
+    "correta": "Disjuntores que provocam grandes centelhas",
+    "erradas": [
+      "Cabos elétricos antichama",
+      "Disjuntores bem dimensionados",
+      "Disjuntores com dupla finalidade",
+      "Disjuntores antichama"
+    ],
+    "explicacao": "Disjuntores mal especificados que soltam grandes centelhas podem incendiar vapores de combustível a bordo.",
+    "fonte": "Simulado 3 – suportelan.com.br"
+  },
+  {
+    "id": "inc-003",
+    "tema": "incendio",
+    "pergunta": "Os incêndios que envolvem materiais fibrosos ou sólidos que deixam brasas ou cinzas são denominados:",
+    "correta": "Incêndio classe “A”",
+    "erradas": [
+      "Incêndio classe “B”",
+      "Incêndio classe “C”",
+      "Incêndio classe “D”",
+      "Incêndio classe “R”"
+    ],
+    "explicacao": "Classe A: sólidos comuns (madeira, papel, tecido, fibra), que queimam em profundidade e deixam brasa e cinza.",
+    "fonte": "Simulado 3 – suportelan.com.br"
+  },
+  {
+    "id": "inc-004",
+    "tema": "incendio",
+    "pergunta": "Extintores utilizados em incêndios classe “D” são identificados por:",
+    "correta": "Uma estrela amarela",
+    "erradas": [
+      "Um quadrado vermelho",
+      "Um triângulo amarelo",
+      "Um círculo azul",
+      "Um triângulo verde"
+    ],
+    "explicacao": "Classe D (metais combustíveis) é identificada por uma estrela amarela.",
+    "fonte": "Simulado 3 – suportelan.com.br"
+  },
+  {
+    "id": "inc-005",
+    "tema": "incendio",
+    "pergunta": "Temperatura mínima em que um combustível desprende gases que se inflamam com fonte externa de calor, mas não o suficiente para manter a combustão:",
+    "correta": "Ponto de fulgor",
+    "erradas": [
+      "Ponto de ebulição",
+      "Ponto de orvalho",
+      "Temperatura de ignição",
+      "Ponto de detonação"
+    ],
+    "explicacao": "Ponto de fulgor: os vapores pegam fogo com uma chama externa, mas a queima não se mantém sozinha.",
+    "fonte": "Simulado 3 – suportelan.com.br"
+  },
+  {
+    "id": "inc-006",
+    "tema": "incendio",
+    "pergunta": "Assinale a alternativa correta:",
+    "correta": "Não podemos usar água em fogo na gasolina, pois a temperatura de ignição da gasolina é inferior à temperatura da água",
+    "erradas": [
+      "A espuma não pode ser usada em fogo na gasolina por ser muito corrosiva",
+      "A espuma combate o fogo na gasolina por resfriamento, pois é muito gelada",
+      "A água do mar dissolve a gasolina rapidamente, apagando o incêndio",
+      "Podemos usar água no fogo na gasolina, pois a água baixa a temperatura de ignição"
+    ],
+    "explicacao": "A gasolina libera vapores inflamáveis mesmo muito fria, então a água não a resfria o suficiente. Ainda por cima, a gasolina flutua e o fogo se espalha. Use espuma, CO2 ou pó.",
+    "fonte": "Simulado 3 – suportelan.com.br"
+  },
+  {
+    "id": "inc-007",
+    "tema": "incendio",
+    "pergunta": "Os símbolos internacionais dos incêndios classe “A” e “D” são, respectivamente:",
+    "correta": "Um triângulo verde e uma estrela amarela",
+    "erradas": [
+      "Um quadrado vermelho e um círculo azul",
+      "Um quadrado vermelho e uma estrela verde",
+      "Uma estrela verde e um triângulo amarelo",
+      "Um triângulo amarelo e uma estrela verde"
+    ],
+    "explicacao": "A = triângulo verde; D = estrela amarela.",
+    "fonte": "Simulado 3 – suportelan.com.br"
+  },
+  {
+    "id": "inc-008",
+    "tema": "incendio",
+    "pergunta": "O comburente mais facilmente encontrado na natureza é o:",
+    "correta": "Oxigênio",
+    "erradas": [
+      "Hidrogênio",
+      "Gás carbônico",
+      "Gás hélio",
+      "Nitrogênio"
+    ],
+    "explicacao": "O comburente mais comum é o oxigênio do ar, que alimenta a combustão.",
+    "fonte": "Simulado 4 – suportelan.com.br"
+  },
+  {
+    "id": "inc-009",
+    "tema": "incendio",
+    "pergunta": "Em ambientes fechados e pequenos, qual agente extintor exige cuidado com eventual sufocação?",
+    "correta": "Gás carbônico",
+    "erradas": [
+      "Espuma química",
+      "Espuma mecânica",
+      "Pó químico",
+      "Água"
+    ],
+    "explicacao": "O CO2 expulsa o oxigênio do ambiente. Em lugar pequeno e fechado, pode sufocar as pessoas.",
+    "fonte": "Simulado 4 – suportelan.com.br"
+  },
+  {
+    "id": "inc-010",
+    "tema": "incendio",
+    "pergunta": "Três elementos do triângulo do fogo:",
+    "correta": {
+      "itens": [
+        "combustível",
+        "comburente",
+        "calor"
+      ]
+    },
+    "erradas": [
+      "Água, oxigênio e calor",
+      "Combustível, nitrogênio e frio",
+      "Fumaça, chama e brasa",
+      "Combustível, gás carbônico e calor"
+    ],
+    "explicacao": "Fogo precisa de combustível, comburente (oxigênio) e calor. Tirando um deles, o fogo apaga.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "inc-011",
+    "tema": "incendio",
+    "pergunta": "Incêndio em equipamentos elétricos energizados é da classe:",
+    "correta": "C",
+    "erradas": [
+      "A",
+      "B",
+      "D",
+      "K"
+    ],
+    "explicacao": "Classe C = equipamentos elétricos energizados. Nunca use água.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "inc-012",
+    "tema": "incendio",
+    "pergunta": "Extintor indicado para incêndio classe A (sólidos como madeira e tecido):",
+    "correta": "Água",
+    "erradas": [
+      "CO2 apenas",
+      "Pó para metais",
+      "Nenhum: só abafar",
+      "Halon"
+    ],
+    "explicacao": "Para classe A (sólidos), a água é o melhor agente: resfria e penetra no material.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "inc-013",
+    "tema": "incendio",
+    "pergunta": "Extintor indicado para incêndio classe B (líquidos inflamáveis):",
+    "correta": "Espuma",
+    "erradas": [
+      "Água em jato",
+      "Água do mar",
+      "Areia molhada",
+      "Jato de mangueira"
+    ],
+    "explicacao": "Em líquidos inflamáveis (classe B), a espuma abafa a superfície. Água espalha o fogo.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "inc-014",
+    "tema": "incendio",
+    "pergunta": "Extintor mais indicado para incêndio em painel elétrico:",
+    "correta": "CO2, que não conduz eletricidade",
+    "erradas": [
+      "Água, porque resfria mais rápido",
+      "Espuma, porque abafa melhor",
+      "Água do mar jogada com balde",
+      "Pano molhado sobre o painel"
+    ],
+    "explicacao": "Em painel elétrico, use CO2: não conduz eletricidade e não deixa resíduo que estrague os equipamentos.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "inc-015",
+    "tema": "incendio",
+    "pergunta": "Para onde dirigir o jato do extintor?",
+    "correta": "Para a base das chamas",
+    "erradas": [
+      "Para o topo das chamas",
+      "Para a fumaça",
+      "Para o teto do compartimento",
+      "Para longe do fogo, em leque"
+    ],
+    "explicacao": "Mire sempre na base das chamas, onde está o combustível queimando.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "inc-016",
+    "tema": "incendio",
+    "pergunta": "Cuidado ao usar o extintor de CO2:",
+    "correta": "Evitar o contato do jato com a pele e os olhos",
+    "erradas": [
+      "Agitá-lo de cabeça para baixo antes do uso",
+      "Usá-lo só em incêndios de classe A",
+      "Misturá-lo com água antes de usar",
+      "Aquecê-lo antes do uso"
+    ],
+    "explicacao": "O jato de CO2 sai muito gelado e pode queimar a pele e os olhos por congelamento.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "inc-017",
+    "tema": "incendio",
+    "pergunta": "Por que não usar água do mar em incêndio elétrico?",
+    "correta": "Risco de choque elétrico",
+    "erradas": [
+      "Porque a água do mar é inflamável",
+      "Porque mancha os equipamentos",
+      "Porque é proibido pela NORMAM",
+      "Porque a água do mar não resfria"
+    ],
+    "explicacao": "A água do mar conduz eletricidade: usá-la em incêndio elétrico pode dar choque em quem combate.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "inc-018",
+    "tema": "incendio",
+    "pergunta": "Por que a água é usada no combate ao fogo?",
+    "correta": "Pelo seu poder de resfriamento",
+    "erradas": [
+      "Porque retira o combustível",
+      "Porque produz oxigênio",
+      "Porque é isolante elétrico",
+      "Porque reage quimicamente com a chama"
+    ],
+    "explicacao": "A água apaga o fogo principalmente por resfriamento: tira o calor do triângulo do fogo.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "inc-019",
+    "tema": "incendio",
+    "pergunta": "Incêndio a bordo com o vento entrando por boreste. Onde se posicionar para o combate?",
+    "correta": "Na proa ou na popa, de costas para o vento",
+    "erradas": [
+      "A sotavento do fogo, de frente para a fumaça",
+      "Dentro da cabine fechada",
+      "No ponto mais alto do mastro",
+      "Na água, ao lado do casco"
+    ],
+    "explicacao": "Combata o fogo de costas para o vento (a barlavento), para que fumaça e calor vão para longe de você.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "inc-020",
+    "tema": "incendio",
+    "pergunta": "Cheiro de queimado vindo do motor: qual extintor pegar?",
+    "correta": "Espuma",
+    "erradas": [
+      "Água",
+      "Nenhum: abrir o motor ligado",
+      "Balde de areia molhada",
+      "Pano úmido"
+    ],
+    "explicacao": "Cheiro de queimado no motor sugere combustível ou óleo (classe B): use espuma.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "inc-021",
+    "tema": "incendio",
+    "pergunta": "Fumaça saindo do console de navegação (parte elétrica): qual extintor pegar?",
+    "correta": "CO2",
+    "erradas": [
+      "Água",
+      "Espuma",
+      "Água do mar",
+      "Balde de água doce"
+    ],
+    "explicacao": "Fumaça no console é incêndio elétrico (classe C): use CO2.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "inc-022",
+    "tema": "incendio",
+    "pergunta": "O que é ponto de combustão?",
+    "correta": "Temperatura em que o combustível continua queimando sem a fonte de calor",
+    "erradas": [
+      "Temperatura em que os gases só se inflamam com chama externa",
+      "Temperatura em que a água ferve",
+      "Temperatura em que o combustível congela",
+      "Temperatura mínima do ambiente para haver oxigênio"
+    ],
+    "explicacao": "Ponto de combustão: o combustível libera gás suficiente para continuar queimando mesmo sem a chama que o acendeu.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "inc-023",
+    "tema": "incendio",
+    "pergunta": "O que são combustíveis voláteis?",
+    "correta": "Os que liberam vapores inflamáveis em temperatura ambiente",
+    "erradas": [
+      "Os que só queimam acima de 500 ºC de temperatura ambiente",
+      "Os que queimam sem produzir nenhuma fumaça",
+      "Os sólidos que deixam brasas e cinzas",
+      "Os que não reagem com o oxigênio do ar"
+    ],
+    "explicacao": "Combustíveis voláteis, como a gasolina, liberam vapores inflamáveis já na temperatura ambiente.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "inc-024",
+    "tema": "incendio",
+    "pergunta": "Por que o gás Halon não deve mais ser usado em extintores?",
+    "correta": "Foi banido por danificar a camada de ozônio",
+    "erradas": [
+      "Porque conduz eletricidade e causa choque",
+      "Porque é caro demais para embarcações",
+      "Porque só funciona em incêndios na água",
+      "Porque deixa resíduos muito corrosivos"
+    ],
+    "explicacao": "O Halon foi banido por destruir a camada de ozônio. Não deve mais ser usado.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "inc-025",
+    "tema": "incendio",
+    "pergunta": "Incêndio em casco de fibra de vidro é de qual classe?",
+    "correta": "Classe A (sólido)",
+    "erradas": [
+      "Classe B (líquidos)",
+      "Classe C (elétrica)",
+      "Classe D (metais)",
+      "Fibra de vidro não queima"
+    ],
+    "explicacao": "Fibra de vidro é material sólido: o incêndio é classe A.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "inc-026",
+    "tema": "incendio",
+    "pergunta": "Quem define o tipo e a quantidade de extintores nas embarcações de esporte e recreio?",
+    "correta": "A NORMAM-211 (antiga NORMAM-03)",
+    "erradas": [
+      "O fabricante da embarcação, no manual",
+      "O Corpo de Bombeiros municipal",
+      "O RIPEAM",
+      "A prefeitura local"
+    ],
+    "explicacao": "Tipo e quantidade de extintores para esporte e recreio são definidos pela NORMAM-211 (antiga NORMAM-03) da DPC.",
+    "fonte": "Dicas – suportelan.com.br",
+    "tags": [
+      "legislacao"
+    ]
+  },
+  {
+    "id": "inc-027",
+    "tema": "incendio",
+    "pergunta": "Onde guardar os extintores portáteis?",
+    "correta": "Em locais de fácil acesso, perto dos riscos",
+    "erradas": [
+      "Trancados no porão, longe de todos os passageiros",
+      "Dentro do compartimento do motor, sempre fechado",
+      "Em terra, na marina, para não pesar na embarcação",
+      "No ponto mais alto da embarcação, presos com cabo"
+    ],
+    "explicacao": "Extintores devem ficar acessíveis e perto dos locais de risco (motor, cozinha, painel), sempre dentro da validade.",
+    "fonte": "Dicas – suportelan.com.br"
+  }
+]

@@ -1,0 +1,531 @@
+[
+  {
+    "id": "sin-001",
+    "tema": "sinalizacao",
+    "pergunta": "A sinalização de águas seguras significa:",
+    "correta": "Águas navegáveis",
+    "erradas": [
+      "Águas sem circulação",
+      "Águas policiadas",
+      "Águas limítrofes",
+      "Águas rasas"
+    ],
+    "explicacao": "O sinal de águas seguras indica águas navegáveis ao redor, normalmente o meio do canal ou a aproximação de um porto.",
+    "fonte": "Simulado 2 – suportelan.com.br"
+  },
+  {
+    "id": "sin-002",
+    "tema": "sinalizacao",
+    "pergunta": "No balizamento de uma hidrovia, um sinal “X” na margem do rio significa:",
+    "correta": "Trocar de margem",
+    "erradas": [
+      "Seguir meio do canal",
+      "Seguir margem",
+      "Bifurcação de canal",
+      "Perigo isolado"
+    ],
+    "explicacao": "Na hidrovia, placa com \"X\" na margem significa trocar de margem (cruzar para o outro lado do rio).",
+    "fonte": "Simulado 2 – suportelan.com.br",
+    "tags": [
+      "hidrovia"
+    ]
+  },
+  {
+    "id": "sin-003",
+    "tema": "sinalizacao",
+    "pergunta": "Numa hidrovia interior, uma placa branca com a letra “H” vermelha indica que você deve:",
+    "correta": "Seguir pelo centro da hidrovia",
+    "erradas": [
+      "Trocar de margem",
+      "Seguir pela margem esquerda da hidrovia",
+      "Cruzar obliquamente",
+      "Seguir a margem direita"
+    ],
+    "explicacao": "Na hidrovia, placa com \"H\" significa seguir pelo meio (centro) do canal.",
+    "fonte": "Simulado 2 – suportelan.com.br",
+    "tags": [
+      "hidrovia"
+    ]
+  },
+  {
+    "id": "sin-004",
+    "tema": "sinalizacao",
+    "pergunta": "A marca de tope do sinal especial é:",
+    "correta": "Um “X” amarelo",
+    "erradas": [
+      "Um “E” amarelo",
+      "Um “X” encarnado",
+      "Um “X” verde",
+      "Um “E” preto"
+    ],
+    "explicacao": "O sinal especial é amarelo, com marca de tope em forma de \"X\" amarelo.",
+    "fonte": "Simulado 3 – suportelan.com.br"
+  },
+  {
+    "id": "sin-005",
+    "tema": "sinalizacao",
+    "pergunta": "Na sinalização fluvial, entende-se por margem esquerda a margem:",
+    "correta": "Situada do lado esquerdo de quem desce o rio",
+    "erradas": [
+      "Situada a bombordo da embarcação",
+      "Situada do lado direito do fluxo da corrente",
+      "Situada do lado esquerdo de quem sobe o rio",
+      "Situada a boreste da embarcação"
+    ],
+    "explicacao": "Margem esquerda é a do lado esquerdo de quem desce o rio (seguindo a corrente).",
+    "fonte": "Simulado 3 – suportelan.com.br",
+    "tags": [
+      "hidrovia"
+    ]
+  },
+  {
+    "id": "sin-006",
+    "tema": "sinalizacao",
+    "pergunta": "O que é o RACON?",
+    "correta": "Um auxílio à navegação radar ativo",
+    "erradas": [
+      "Um auxílio à navegação radar interior",
+      "Um auxílio à navegação sonar",
+      "O mesmo que sextante",
+      "Equipamento usado com o prumo de mão"
+    ],
+    "explicacao": "RACON é um auxílio radar ativo: responde ao radar do navio e desenha um código na tela, identificando o sinal.",
+    "fonte": "Simulado 4 – suportelan.com.br"
+  },
+  {
+    "id": "sin-007",
+    "tema": "sinalizacao",
+    "pergunta": "As marcas de tope do sinal cardinal NORTE são:",
+    "correta": "Dois cones pretos, um sobre o outro, vértices para cima",
+    "erradas": [
+      "Dois cones pretos, um sobre o outro, vértices para baixo",
+      "Dois cones pretos, lado a lado, vértices para cima",
+      "Dois cones pretos, um sobre o outro, base a base",
+      "Dois cones pretos, um sobre o outro, vértice a vértice"
+    ],
+    "explicacao": "Cardinal norte: dois cones pretos com vértices para cima, \"apontando para o norte\".",
+    "fonte": "Simulado 4 – suportelan.com.br"
+  },
+  {
+    "id": "sin-008",
+    "tema": "sinalizacao",
+    "pergunta": "Como se identificam os sinais de balizamento durante o dia?",
+    "correta": [
+      "Pela marca de tope, forma e cor",
+      "Pela cor, forma e marca de tope",
+      "Pela forma, cor e marca de tope"
+    ],
+    "erradas": [
+      "Pelo ritmo e cor das luzes",
+      "Apenas pelo número pintado",
+      "Pelo som que emitem",
+      "Pela altura em relação à água"
+    ],
+    "explicacao": "De dia, os sinais são reconhecidos pela marca de tope, pela forma e pela cor.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sin-009",
+    "tema": "sinalizacao",
+    "pergunta": "Como se identificam os sinais de balizamento à noite?",
+    "correta": "Pelo ritmo e cor das luzes",
+    "erradas": [
+      "Pela marca de tope e forma",
+      "Pelo número iluminado",
+      "Pelo sino instalado na bóia",
+      "Apenas pelo radar"
+    ],
+    "explicacao": "À noite, os sinais são reconhecidos pela cor e pelo ritmo das luzes (piscando, lampejos, ocultações).",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sin-010",
+    "tema": "sinalizacao",
+    "pergunta": "O que é bóia cega?",
+    "correta": "Bóia que não emite luz",
+    "erradas": [
+      "Bóia sem marca de tope",
+      "Bóia que emite só sinal de radar",
+      "Bóia afundada abaixo da superfície",
+      "Bóia pintada de preto"
+    ],
+    "explicacao": "Bóia cega é a que não tem luz; só serve de dia.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sin-011",
+    "tema": "sinalizacao",
+    "pergunta": "Entrando no porto: cor do sinal lateral de BORESTE e da sua luz:",
+    "correta": "Encarnada, com luz encarnada",
+    "erradas": [
+      "Verde, com luz verde",
+      "Encarnada, com luz verde",
+      "Amarela, com luz amarela",
+      "Preta e amarela, com luz branca"
+    ],
+    "explicacao": "No Brasil (sistema IALA B), entrando no porto, o encarnado fica a boreste: \"vermelho à direita, voltando para casa\".",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sin-012",
+    "tema": "sinalizacao",
+    "pergunta": "Entrando no porto: cor do sinal lateral de BOMBORDO e da sua luz:",
+    "correta": "Verde, com luz verde",
+    "erradas": [
+      "Encarnada, com luz encarnada",
+      "Verde, com luz branca",
+      "Amarela, com luz verde",
+      "Preta, com luz encarnada"
+    ],
+    "explicacao": "Entrando no porto, a bombordo (esquerda) ficam os sinais verdes, com luz verde.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sin-013",
+    "tema": "sinalizacao",
+    "pergunta": "Saindo do porto para o mar aberto, as bóias verdes ficam por qual bordo?",
+    "correta": "Por boreste",
+    "erradas": [
+      "Por bombordo",
+      "Pela proa",
+      "Tanto faz",
+      "Pela popa"
+    ],
+    "explicacao": "Saindo do porto, inverte: as bóias verdes ficam por boreste e as encarnadas por bombordo.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sin-014",
+    "tema": "sinalizacao",
+    "pergunta": "Cores do sinal de águas seguras:",
+    "correta": "Faixas verticais brancas e encarnadas",
+    "erradas": [
+      "Preta com faixas horizontais encarnadas",
+      "Amarela e preta",
+      "Verde com faixa horizontal encarnada",
+      "Toda amarela"
+    ],
+    "explicacao": "Águas seguras: faixas verticais brancas e encarnadas, com marca de tope de uma esfera encarnada.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sin-015",
+    "tema": "sinalizacao",
+    "pergunta": "Cores do sinal de perigo isolado:",
+    "correta": "Preta com faixas horizontais encarnadas",
+    "erradas": [
+      "Faixas verticais brancas e encarnadas",
+      "Amarela com faixas horizontais pretas",
+      "Verde com uma faixa horizontal encarnada",
+      "Toda amarela, com marca de tope em X"
+    ],
+    "explicacao": "Perigo isolado: preto com faixas horizontais encarnadas, marcado sobre o próprio perigo.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sin-016",
+    "tema": "sinalizacao",
+    "pergunta": "Marca de tope do sinal de perigo isolado:",
+    "correta": "Duas esferas pretas, uma sobre a outra",
+    "erradas": [
+      "Um \"X\" amarelo",
+      "Uma esfera encarnada",
+      "Dois cones pretos com vértices para cima",
+      "Um cilindro verde"
+    ],
+    "explicacao": "Perigo isolado tem marca de tope de duas esferas pretas, uma sobre a outra.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sin-017",
+    "tema": "sinalizacao",
+    "pergunta": "Cores dos sinais cardinais:",
+    "correta": "Amarela e preta",
+    "erradas": [
+      "Verde e encarnada",
+      "Branca e encarnada",
+      "Preta e encarnada",
+      "Toda amarela"
+    ],
+    "explicacao": "Os sinais cardinais são amarelos e pretos. A posição do preto indica o quadrante.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sin-018",
+    "tema": "sinalizacao",
+    "pergunta": "Para que servem os sinais cardinais?",
+    "correta": "Indicar o quadrante (N, S, L, O) onde estão as águas seguras",
+    "erradas": [
+      "Marcar a entrada de portos e o eixo do canal de acesso a eles",
+      "Indicar áreas de recreação, esportes náuticos e banhistas",
+      "Delimitar os bordos de boreste e bombordo de um canal",
+      "Marcar a posição de cabos submarinos e áreas de fundeio proibido"
+    ],
+    "explicacao": "O sinal cardinal mostra de que lado (N, S, L ou O) dele estão as águas seguras. Passe pelo lado indicado.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sin-019",
+    "tema": "sinalizacao",
+    "pergunta": "Marca de tope do sinal cardinal SUL:",
+    "correta": "Dois cones pretos, um sobre o outro, com vértices para baixo",
+    "erradas": [
+      "Dois cones pretos, um sobre o outro, com vértices para cima",
+      "Dois cones pretos unidos pelas bases",
+      "Dois cones pretos unidos pelos vértices",
+      "Duas esferas pretas"
+    ],
+    "explicacao": "Cardinal sul: dois cones pretos com vértices para baixo, \"apontando para o sul\".",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sin-020",
+    "tema": "sinalizacao",
+    "pergunta": "Cores do balizamento de canal preferencial:",
+    "correta": "Verde e encarnada",
+    "erradas": [
+      "Amarela e preta",
+      "Branca e encarnada",
+      "Preta e encarnada",
+      "Toda amarela"
+    ],
+    "explicacao": "O canal preferencial usa as cores laterais: verde e encarnada, com uma faixa horizontal da outra cor.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sin-021",
+    "tema": "sinalizacao",
+    "pergunta": "Cor da luz dos sinais cardinais, de perigo isolado e de águas seguras:",
+    "correta": "Branca",
+    "erradas": [
+      "Amarela",
+      "Verde",
+      "Encarnada",
+      "Azul"
+    ],
+    "explicacao": "Cardinais, perigo isolado e águas seguras têm luz branca. Laterais usam verde ou encarnada; especiais, amarela.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sin-022",
+    "tema": "sinalizacao",
+    "pergunta": "Cor da luz do canal preferencial a boreste e a bombordo, respectivamente:",
+    "correta": "Verde e encarnada",
+    "erradas": [
+      "Encarnada e verde",
+      "Branca e amarela",
+      "Amarela e branca",
+      "Verde e verde"
+    ],
+    "explicacao": "No canal preferencial, a luz é a cor predominante do sinal: verde quando o preferencial é a boreste, encarnada quando é a bombordo.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sin-023",
+    "tema": "sinalizacao",
+    "pergunta": "Bifurcação de canal com a maior profundidade a seu boreste. Que cores tem o sinal?",
+    "correta": "Verde com uma faixa horizontal encarnada",
+    "erradas": [
+      "Encarnada com uma faixa horizontal verde",
+      "Amarela com faixa preta",
+      "Branca com faixas verticais encarnadas",
+      "Preta com faixa encarnada"
+    ],
+    "explicacao": "Se o canal principal (mais fundo) está a boreste, o sinal é verde (lado de bombordo) com faixa horizontal encarnada.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sin-024",
+    "tema": "sinalizacao",
+    "pergunta": "Como é a numeração das bóias de canal?",
+    "correta": "Em ordem crescente a partir da entrada do canal",
+    "erradas": [
+      "Em ordem decrescente a partir da entrada do canal",
+      "Aleatória, conforme a data de instalação",
+      "Só as bóias verdes são numeradas",
+      "Em ordem crescente a partir do mar aberto, saindo do porto"
+    ],
+    "explicacao": "As bóias de canal são numeradas em ordem crescente a partir da entrada.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sin-025",
+    "tema": "sinalizacao",
+    "pergunta": "Em que caso se usa balizamento dobrado (dois sinais iguais)?",
+    "correta": "Perigo novo, ainda não indicado na carta",
+    "erradas": [
+      "Entrada de qualquer porto",
+      "Áreas de recreação",
+      "Canais com mais de 100 metros de largura",
+      "Fundeadouros autorizados"
+    ],
+    "explicacao": "Um perigo novo, ainda fora das cartas, recebe sinalização dobrada (dois sinais iguais) até ser divulgado.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sin-026",
+    "tema": "sinalizacao",
+    "pergunta": "Formatos das bóias laterais de canal:",
+    "correta": {
+      "itens": [
+        "cilíndrico",
+        "cônico",
+        "pilar",
+        "charuto"
+      ],
+      "juntar": "ou"
+    },
+    "erradas": [
+      "Apenas esférico ou oval",
+      "Triangulares ou quadradas",
+      "Somente em forma de X ou Y",
+      "Losango, estrela ou triângulo"
+    ],
+    "explicacao": "As bóias laterais podem ter forma cilíndrica, cônica, de pilar ou de charuto.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sin-027",
+    "tema": "sinalizacao",
+    "pergunta": "À noite, luz verde piscando perto da entrada de um porto. Formato provável do sinal:",
+    "correta": "Cilíndrico",
+    "erradas": [
+      "Cônico",
+      "Esférico",
+      "Em forma de X",
+      "Losango"
+    ],
+    "explicacao": "Luz verde perto da entrada do porto indica sinal lateral de bombordo, que tem forma cilíndrica.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sin-028",
+    "tema": "sinalizacao",
+    "pergunta": "De dia, um pilar com dois cones pretos no topo indica:",
+    "correta": "Sinal cardinal",
+    "erradas": [
+      "Perigo isolado",
+      "Águas seguras ao redor",
+      "Sinal especial de área de recreação",
+      "Bóia lateral de bombordo"
+    ],
+    "explicacao": "Dois cones pretos no topo indicam sinal cardinal. A posição dos vértices diz qual quadrante.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sin-029",
+    "tema": "sinalizacao",
+    "pergunta": "Bóia com luz amarela à noite pode indicar:",
+    "correta": "Área de recreação",
+    "erradas": [
+      "Perigo isolado no canal",
+      "Lado de boreste do canal",
+      "Sinal cardinal norte",
+      "Águas seguras ao redor"
+    ],
+    "explicacao": "Luz amarela indica sinal especial, como limite de área de recreação, de esportes ou de cabos submarinos.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sin-030",
+    "tema": "sinalizacao",
+    "pergunta": "Hidrovia: placa com \"Y\" no rio significa:",
+    "correta": "Bifurcação de canal",
+    "erradas": [
+      "Trocar de margem",
+      "Seguir pelo meio do canal",
+      "Perigo isolado",
+      "Fundeio proibido"
+    ],
+    "explicacao": "Na hidrovia, placa com \"Y\" indica bifurcação de canal.",
+    "fonte": "Dicas – suportelan.com.br",
+    "tags": [
+      "hidrovia"
+    ]
+  },
+  {
+    "id": "sin-031",
+    "tema": "sinalizacao",
+    "pergunta": "Hidrovia: placa com \"+\" no rio significa:",
+    "correta": "Perigo isolado",
+    "erradas": [
+      "Bifurcação de canal",
+      "Trocar de margem",
+      "Seguir pelo meio do canal",
+      "Hospital próximo"
+    ],
+    "explicacao": "Na hidrovia, placa com \"+\" indica perigo isolado.",
+    "fonte": "Dicas – suportelan.com.br",
+    "tags": [
+      "hidrovia"
+    ]
+  },
+  {
+    "id": "sin-032",
+    "tema": "sinalizacao",
+    "pergunta": "Hidrovia: painel quadrado laranja com âncora preta sob uma diagonal indica:",
+    "correta": "Fundeio proibido",
+    "erradas": [
+      "Local obrigatório de fundeio",
+      "Marina próxima",
+      "Trocar de margem",
+      "Área de banhistas"
+    ],
+    "explicacao": "Painel laranja com âncora riscada na diagonal significa fundeio proibido.",
+    "fonte": "Dicas – suportelan.com.br",
+    "tags": [
+      "hidrovia"
+    ]
+  },
+  {
+    "id": "sin-033",
+    "tema": "sinalizacao",
+    "pergunta": "Sinal em ponte: um losango amarelo significa:",
+    "correta": "Tráfego permitido nos dois sentidos",
+    "erradas": [
+      "Tráfego permitido em sentido único",
+      "Tráfego proibido",
+      "Tráfego pela esquerda",
+      "Passagem só para embarcações miúdas"
+    ],
+    "explicacao": "Em ponte, um losango amarelo indica vão com tráfego permitido nos dois sentidos.",
+    "fonte": "Dicas – suportelan.com.br",
+    "tags": [
+      "hidrovia"
+    ]
+  },
+  {
+    "id": "sin-034",
+    "tema": "sinalizacao",
+    "pergunta": "Sinal em ponte: dois losangos amarelos ligados lateralmente significam:",
+    "correta": "Tráfego permitido em sentido único",
+    "erradas": [
+      "Tráfego permitido nos dois sentidos",
+      "Tráfego proibido",
+      "Tráfego à direita de quem sobe o rio",
+      "Altura livre reduzida"
+    ],
+    "explicacao": "Em ponte, dois losangos amarelos juntos indicam vão com tráfego em sentido único.",
+    "fonte": "Dicas – suportelan.com.br",
+    "tags": [
+      "hidrovia"
+    ]
+  },
+  {
+    "id": "sin-035",
+    "tema": "sinalizacao",
+    "pergunta": "Sinal em ponte: retângulo vermelho com faixa larga horizontal branca significa:",
+    "correta": "Tráfego proibido",
+    "erradas": [
+      "Tráfego nos dois sentidos",
+      "Tráfego em sentido único",
+      "Tráfego à esquerda",
+      "Reduzir a velocidade"
+    ],
+    "explicacao": "Retângulo vermelho com faixa branca horizontal (como \"contramão\") indica tráfego proibido naquele vão.",
+    "fonte": "Dicas – suportelan.com.br",
+    "tags": [
+      "hidrovia"
+    ]
+  }
+]

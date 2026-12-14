@@ -1,0 +1,139 @@
+[
+  {
+    "id": "emb-001",
+    "tema": "embarcacao",
+    "pergunta": "Nunca devemos:",
+    "correta": "Afundar a marca do limite mínimo de flutuação",
+    "erradas": [
+      "Retirar pesos altos da embarcação",
+      "Colocar mais peso na parte de baixo que na de cima",
+      "Dividir os pesos entre as laterais da embarcação",
+      "Colocar pesos pequenos no convés principal"
+    ],
+    "explicacao": "A marca do limite mínimo de flutuação (borda livre) nunca pode ficar submersa: seria sinal de excesso de peso e risco de naufrágio.",
+    "fonte": "Simulado 3 – suportelan.com.br",
+    "tags": [
+      "estabilidade"
+    ]
+  },
+  {
+    "id": "emb-002",
+    "tema": "embarcacao",
+    "pergunta": "Basicamente, o leme se divide em:",
+    "correta": {
+      "itens": [
+        "madre",
+        "cana",
+        "porta"
+      ]
+    },
+    "erradas": [
+      {
+        "itens": [
+          "madre",
+          "anete",
+          "porta"
+        ]
+      },
+      {
+        "itens": [
+          "corpo",
+          "anete",
+          "cepo"
+        ]
+      },
+      {
+        "itens": [
+          "cabeça",
+          "corpo",
+          "dobradiças"
+        ]
+      },
+      {
+        "itens": [
+          "cabeça",
+          "anete",
+          "haste"
+        ]
+      }
+    ],
+    "explicacao": "O leme tem madre (eixo que gira), cana (alavanca para manobrar) e porta (a chapa que fica na água).",
+    "fonte": "Simulado 4 – suportelan.com.br"
+  },
+  {
+    "id": "emb-003",
+    "tema": "embarcacao",
+    "pergunta": "Distância vertical entre o plano de flutuação de imersão máxima e a face superior do convés, a meio navio:",
+    "correta": "Borda livre",
+    "erradas": [
+      "Pontal",
+      "Comprimento",
+      "Calado",
+      "Boca"
+    ],
+    "explicacao": "Borda livre é a distância vertical da linha d'água máxima até o convés, a meio navio. Calado é da linha d'água até o fundo da quilha.",
+    "fonte": "Simulado 4 – suportelan.com.br"
+  },
+  {
+    "id": "emb-004",
+    "tema": "embarcacao",
+    "pergunta": "Distância horizontal entre os pontos extremos da proa à popa de uma embarcação:",
+    "correta": "Comprimento da embarcação",
+    "erradas": [
+      "Convés principal",
+      "Convés de borda livre",
+      "Borda livre",
+      "Pontal"
+    ],
+    "explicacao": "Comprimento é a distância horizontal da proa à popa. Boca é a largura e pontal é a altura do casco.",
+    "fonte": "Simulado 4 – suportelan.com.br"
+  },
+  {
+    "id": "emb-005",
+    "tema": "embarcacao",
+    "pergunta": "Boreste e bombordo são, respectivamente:",
+    "correta": "Lado direito e lado esquerdo (olhando para a proa)",
+    "erradas": [
+      "Lado esquerdo e lado direito (olhando para a proa)",
+      "Parte da frente e parte de trás da embarcação",
+      "Parte de trás e parte da frente da embarcação",
+      "Parte de cima (convés) e parte de baixo (fundo)"
+    ],
+    "explicacao": "Olhando para a proa, boreste é o lado direito (luz verde) e bombordo é o esquerdo (luz encarnada).",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "emb-006",
+    "tema": "embarcacao",
+    "pergunta": "Barco com muito peso a meia-nau e pouco na proa e na popa, com risco de partir ao meio:",
+    "correta": "Contra-alquebramento",
+    "erradas": [
+      "Alquebramento",
+      "Banda permanente",
+      "Compasso de proa",
+      "Adernamento lateral"
+    ],
+    "explicacao": "Contra-alquebramento: peso no meio e pontas leves, o casco \"embarriga\" para baixo. Alquebramento é o contrário (peso nas pontas).",
+    "fonte": "Dicas – suportelan.com.br",
+    "tags": [
+      "estabilidade"
+    ]
+  },
+  {
+    "id": "emb-007",
+    "tema": "embarcacao",
+    "pergunta": "O que prejudica a estabilidade da embarcação?",
+    "correta": "Peso nas partes altas e má distribuição entre os bordos",
+    "erradas": [
+      "Peso concentrado no fundo e no centro da embarcação",
+      "Tanques de combustível e de água completamente cheios",
+      "Coletes e extintores guardados em locais de fácil acesso",
+      "Pesos divididos igualmente entre boreste e bombordo"
+    ],
+    "explicacao": "Peso no alto e mal distribuído entre os bordos sobe o centro de gravidade e faz a embarcação adernar ou emborcar.",
+    "fonte": "Dicas – suportelan.com.br",
+    "tags": [
+      "estabilidade"
+    ]
+  }
+]

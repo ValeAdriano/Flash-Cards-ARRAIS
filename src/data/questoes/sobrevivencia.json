@@ -1,0 +1,198 @@
+[
+  {
+    "id": "sob-001",
+    "tema": "sobrevivencia",
+    "pergunta": "A sobrevivência do náufrago depende do período de permanência na água em função da (s):",
+    "correta": "Temperatura da água do mar",
+    "erradas": [
+      "Correntes marinhas",
+      "Quantidade de água",
+      "Distância de terra",
+      "Exposição aos raios solares"
+    ],
+    "explicacao": "O tempo de sobrevivência na água depende principalmente da temperatura da água (risco de hipotermia).",
+    "fonte": "Simulado 2 – suportelan.com.br"
+  },
+  {
+    "id": "sob-002",
+    "tema": "sobrevivencia",
+    "pergunta": "Para evitar os problemas do óleo flutuante após um naufrágio (sufocação, ardência nos olhos), devemos:",
+    "correta": "Nadar por baixo da água até sair do óleo",
+    "erradas": [
+      "Mergulhar a sotavento",
+      "Boiar e deixar a correnteza nos levar",
+      "Nadar na direção do vento",
+      "Mergulhar sobre a mancha de óleo"
+    ],
+    "explicacao": "Para escapar do óleo flutuante, nade por baixo d'água até sair da mancha, protegendo olhos e vias respiratórias.",
+    "fonte": "Simulado 3 – suportelan.com.br"
+  },
+  {
+    "id": "sob-003",
+    "tema": "sobrevivencia",
+    "pergunta": "Hipotermia se dá:",
+    "correta": "Em qualquer água fria o suficiente para baixar a temperatura do corpo a menos de 35 ºC",
+    "erradas": [
+      "Somente em água fresca",
+      "Somente em água quente",
+      "Em qualquer água",
+      "Somente em água morna"
+    ],
+    "explicacao": "Hipotermia pode ocorrer em qualquer água fria o bastante para baixar o corpo a menos de 35 ºC, não só em água gelada.",
+    "fonte": "Simulado 4 – suportelan.com.br"
+  },
+  {
+    "id": "sob-004",
+    "tema": "sobrevivencia",
+    "pergunta": "Abandono com óleo na superfície: como nadar?",
+    "correta": "Contra a correnteza, por baixo d'água até sair do óleo",
+    "erradas": [
+      "A favor da correnteza, nadando por cima do óleo",
+      "Em direção à mancha de óleo, que ajuda a boiar",
+      "Ficar parado ao lado da embarcação esperando",
+      "A favor do vento, mantendo a cabeça sobre o óleo"
+    ],
+    "explicacao": "Com óleo na superfície, nade contra a correnteza (o óleo vai com ela), por baixo d'água se preciso.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sob-005",
+    "tema": "sobrevivencia",
+    "pergunta": "Abandono sem óleo nem risco de incêndio: como se afastar?",
+    "correta": "Nadando a favor da correnteza",
+    "erradas": [
+      "Nadando contra a correnteza",
+      "Mergulhando por baixo do casco",
+      "Ficando agarrado à embarcação",
+      "Nadando perpendicular à margem, contra o vento"
+    ],
+    "explicacao": "Sem óleo nem fogo, afaste-se a favor da correnteza, que é mais fácil e poupa energia.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sob-006",
+    "tema": "sobrevivencia",
+    "pergunta": "Partes do corpo que mais perdem calor na água:",
+    "correta": "Cabeça e pescoço",
+    "erradas": [
+      "Mãos e pés",
+      "Costas e ombros",
+      "Joelhos",
+      "Abdômen"
+    ],
+    "explicacao": "Cabeça e pescoço são as partes que mais perdem calor na água: mantenha-as fora d'água e protegidas.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sob-007",
+    "tema": "sobrevivencia",
+    "pergunta": "Posição na água para náufrago sozinho e para grupo, respectivamente:",
+    "correta": "HELP e PENCA (huddle)",
+    "erradas": [
+      "PENCA e HELP",
+      "Boiar de costas e nadar em fila",
+      "Nadar sem parar e mergulhar",
+      "Posição de lado e posição em pé"
+    ],
+    "explicacao": "Sozinho: posição HELP (fetal, braços cruzados). Em grupo: PENCA (huddle), todos abraçados com feridos no centro.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sob-008",
+    "tema": "sobrevivencia",
+    "pergunta": "Principais causas de morte do náufrago:",
+    "correta": "Falta de água potável e exposição ao tempo",
+    "erradas": [
+      "Falta de comida e excesso de horas de sono",
+      "Ataques de tubarão e falta de sal no organismo",
+      "Excesso de água doce ingerida e calor da balsa",
+      "Falta de luz à noite e falta de rádio a bordo"
+    ],
+    "explicacao": "O náufrago morre principalmente por falta de água potável e exposição ao tempo (sol, vento, frio, chuva).",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sob-009",
+    "tema": "sobrevivencia",
+    "pergunta": "Consumo de água ideal e mínimo por pessoa, por dia, na balsa:",
+    "correta": "Ideal: 750 ml; mínimo: 350 ml",
+    "erradas": [
+      "Ideal: 3 litros; mínimo: 2 litros",
+      "Ideal: 100 ml; mínimo: 50 ml",
+      "Ideal: 1,5 litro; mínimo: 1 litro",
+      "Ideal: 2 litros; mínimo: 750 ml"
+    ],
+    "explicacao": "Na balsa, o ideal é 750 ml de água por pessoa por dia; o mínimo em situação extrema é 350 ml.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sob-010",
+    "tema": "sobrevivencia",
+    "pergunta": "Sem água disponível, o náufrago deve comer?",
+    "correta": "Não, pois a digestão aumenta a sede",
+    "erradas": [
+      "Sim, comer o máximo possível",
+      "Sim, principalmente peixe cru",
+      "Sim, comida salgada ajuda a hidratar",
+      "Sim, um pouco a cada hora"
+    ],
+    "explicacao": "Sem água, não coma: a digestão gasta água e aumenta a sede.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sob-011",
+    "tema": "sobrevivencia",
+    "pergunta": "Por que o náufrago nunca deve beber água do mar?",
+    "correta": "O sal causa desidratação",
+    "erradas": [
+      "Porque é muito fria",
+      "Porque tem muito oxigênio",
+      "Porque é contaminada por óleo sempre",
+      "Porque causa hipotermia"
+    ],
+    "explicacao": "A água do mar tem tanto sal que desidrata mais do que hidrata.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sob-012",
+    "tema": "sobrevivencia",
+    "pergunta": "Resgate por helicóptero: o que fazer com o equipamento que desce?",
+    "correta": "Deixá-lo tocar a água antes de pegar",
+    "erradas": [
+      "Segurá-lo no ar antes que toque na água",
+      "Amarrá-lo à balsa imediatamente, sem esperar",
+      "Afastá-lo com o remo para não bater na balsa",
+      "Ignorá-lo até o helicóptero pousar na água"
+    ],
+    "explicacao": "Deixe o cesto ou cabo do helicóptero tocar a água antes de pegá-lo: isso descarrega a eletricidade estática.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sob-013",
+    "tema": "sobrevivencia",
+    "pergunta": "Melhor forma de evitar reações de pânico entre os náufragos:",
+    "correta": "Atribuir tarefas a eles",
+    "erradas": [
+      "Deixá-los dormir o tempo todo",
+      "Proibir conversas",
+      "Dar ração extra de água",
+      "Isolar cada um em um canto"
+    ],
+    "explicacao": "Dar tarefas aos náufragos mantém a mente ocupada e evita pânico e desespero.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sob-014",
+    "tema": "sobrevivencia",
+    "pergunta": "Para que serve a esponja da balsa salva-vidas?",
+    "correta": "Manter o fundo da balsa seco",
+    "erradas": [
+      "Filtrar água do mar para beber",
+      "Fazer sinais para o resgate",
+      "Servir de apoio para a cabeça",
+      "Limpar o óleo da superfície"
+    ],
+    "explicacao": "A esponja serve para enxugar o fundo da balsa e evitar feridas na pele por contato com água salgada.",
+    "fonte": "Dicas – suportelan.com.br"
+  }
+]

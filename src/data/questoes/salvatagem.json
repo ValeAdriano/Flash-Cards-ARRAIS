@@ -1,0 +1,212 @@
+[
+  {
+    "id": "sal-001",
+    "tema": "salvatagem",
+    "pergunta": "No tocante ao uso do colete salva-vidas, convém que antes de uma viagem se faça a (o):",
+    "correta": "Demonstração de uso dos coletes salva-vidas",
+    "erradas": [
+      "Empréstimo de coletes de outro barco",
+      "Contagem das pessoas de bordo",
+      "Contagem das crianças e adultos",
+      "Improvisação de coletes salva-vidas"
+    ],
+    "explicacao": "Antes de sair, mostre a todos onde estão os coletes e como vesti-los.",
+    "fonte": "Simulado 2 – suportelan.com.br"
+  },
+  {
+    "id": "sal-002",
+    "tema": "salvatagem",
+    "pergunta": "A balsa salva-vidas rígida serve para ser utilizada:",
+    "correta": "Para abandonar a embarcação em caso de emergência",
+    "erradas": [
+      "Para lazer nas proximidades de praias",
+      "No caso de emergência a bordo",
+      "Para apoio à manutenção do casco",
+      "No caso de incêndio a bordo"
+    ],
+    "explicacao": "A balsa salva-vidas serve para abandonar a embarcação em emergência.",
+    "fonte": "Simulado 3 – suportelan.com.br"
+  },
+  {
+    "id": "sal-003",
+    "tema": "salvatagem",
+    "pergunta": "As instruções para operar, manusear e lançar os pirotécnicos (foguetes) e fumígenos estão contidas:",
+    "correta": "Nas embalagens dos mesmos",
+    "erradas": [
+      "Nos manuais",
+      "Na RLESTA",
+      "Na LESTA",
+      "Na NORMAM-03/DPC"
+    ],
+    "explicacao": "As instruções de uso dos sinais pirotécnicos vêm impressas na embalagem de cada um. Leia antes de precisar.",
+    "fonte": "Simulado 4 – suportelan.com.br"
+  },
+  {
+    "id": "sal-004",
+    "tema": "salvatagem",
+    "pergunta": "Os coletes salva-vidas infláveis devem ser enchidos:",
+    "correta": "Quando já dentro da água",
+    "erradas": [
+      "Ao iniciar a viagem",
+      "Somente depois de entrar na balsa",
+      "Antes de abandonar a embarcação",
+      "Antes de pular na água"
+    ],
+    "explicacao": "Colete inflável só é inflado já dentro da água. Inflado antes, atrapalha a saída e pode machucar no salto.",
+    "fonte": "Simulado 4 – suportelan.com.br"
+  },
+  {
+    "id": "sal-005",
+    "tema": "salvatagem",
+    "pergunta": "Quem deverá, obrigatoriamente, estar vestido com colete salva-vidas?",
+    "correta": "Condutor e passageiro da moto aquática",
+    "erradas": [
+      "Comandante das embarcações",
+      "Somente o condutor da moto aquática",
+      "Somente o passageiro da moto aquática",
+      "Todos os passageiros de embarcações de médio porte"
+    ],
+    "explicacao": "Na moto aquática, condutor e passageiro devem usar o colete o tempo todo.",
+    "fonte": "Simulado 4 – suportelan.com.br"
+  },
+  {
+    "id": "sal-006",
+    "tema": "salvatagem",
+    "pergunta": "Quantos coletes salva-vidas deve haver a bordo?",
+    "correta": "No mínimo um por pessoa (inclusive para crianças)",
+    "erradas": [
+      "Um para cada dois passageiros a bordo",
+      "Apenas um, destinado ao condutor da embarcação",
+      "Metade da lotação máxima da embarcação",
+      "Não existe quantidade mínima obrigatória"
+    ],
+    "explicacao": "Deve haver no mínimo um colete por pessoa, até a lotação máxima, incluindo tamanhos infantis.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sal-007",
+    "tema": "salvatagem",
+    "pergunta": "Classe de colete para navegação oceânica e costeira, respectivamente:",
+    "correta": "Classe I e Classe II",
+    "erradas": [
+      "Classe V e Classe III",
+      "Classe III e Classe I",
+      "Classe IV e Classe V",
+      "Classe II e Classe V"
+    ],
+    "explicacao": "Navegação oceânica usa colete Classe I (SOLAS); costeira usa Classe II.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sal-008",
+    "tema": "salvatagem",
+    "pergunta": "Colete Classe III é destinado prioritariamente a:",
+    "correta": "Navegação interior",
+    "erradas": [
+      "Navegação oceânica",
+      "Navegação de longo curso",
+      "Mergulho",
+      "Competições de vela"
+    ],
+    "explicacao": "O colete Classe III é para navegação interior.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sal-009",
+    "tema": "salvatagem",
+    "pergunta": "Classe de colete exigida para embarcações miúdas:",
+    "correta": "Classe V",
+    "erradas": [
+      "Classe I",
+      "Classe II",
+      "Classe IV",
+      "Nenhuma"
+    ],
+    "explicacao": "Embarcações miúdas usam colete Classe V.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sal-010",
+    "tema": "salvatagem",
+    "pergunta": "Classes de colete que podem ser usadas por condutor e passageiro de moto aquática:",
+    "correta": "Classe II, III ou V, homologados pela DPC",
+    "erradas": [
+      "Somente Classe I",
+      "Qualquer colete, mesmo sem homologação",
+      "Somente Classe IV",
+      "Não é obrigatório usar colete"
+    ],
+    "explicacao": "Na moto aquática valem coletes Classe II, III ou V, sempre homologados pela DPC.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sal-011",
+    "tema": "salvatagem",
+    "pergunta": "Onde guardar os coletes salva-vidas?",
+    "correta": "Em local de fácil acesso e sinalizado, nunca amarrados",
+    "erradas": [
+      "Trancados no porão, para não molharem",
+      "Amarrados firmemente ao casco da embarcação",
+      "Em terra, na marina, para não pesarem",
+      "Dentro de sacos lacrados no compartimento do motor"
+    ],
+    "explicacao": "Coletes ficam em local de fácil acesso e sinalizado, nunca trancados nem amarrados.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sal-012",
+    "tema": "salvatagem",
+    "pergunta": "Coletes e bóias salva-vidas têm prazo de validade definido em lei?",
+    "correta": "Não; a troca depende do estado do colete",
+    "erradas": [
+      "Sim, devem ser trocados a cada 1 ano de uso",
+      "Sim, devem ser trocados a cada 2 anos",
+      "Sim, devem ser trocados a cada 5 anos",
+      "Sim, devem ser trocados a cada 6 meses"
+    ],
+    "explicacao": "Coletes e bóias não têm validade fixa em lei: troque quando estiverem danificados ou gastos.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sal-013",
+    "tema": "salvatagem",
+    "pergunta": "Por quanto tempo, no mínimo, o colete deve manter uma pessoa (mesmo inconsciente) flutuando?",
+    "correta": "24 horas",
+    "erradas": [
+      "1 hora",
+      "6 horas",
+      "12 horas",
+      "48 horas"
+    ],
+    "explicacao": "O colete deve manter a pessoa, mesmo inconsciente, flutuando por no mínimo 24 horas.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sal-014",
+    "tema": "salvatagem",
+    "pergunta": "Como saltar na água vestindo colete?",
+    "correta": "Pernas esticadas e pés juntos",
+    "erradas": [
+      "De cabeça, com os braços à frente",
+      "De costas, com as pernas abertas",
+      "Agachado, abraçando os joelhos",
+      "Tirando o colete antes de pular"
+    ],
+    "explicacao": "Salte com pernas esticadas e pés juntos, segurando o colete, para entrar na água em pé e sem se machucar.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "sal-015",
+    "tema": "salvatagem",
+    "pergunta": "O que deve ser amarrado à bóia circular?",
+    "correta": "Um cabo flutuante (retinida) com alça",
+    "erradas": [
+      "Uma âncora pequena para fixá-la",
+      "Um extintor portátil de emergência",
+      "Uma corrente de metal bem pesada",
+      "Nada, ela deve ficar sempre solta"
+    ],
+    "explicacao": "A bóia circular leva presa uma retinida (cabo flutuante) com alça, para puxar a pessoa de volta.",
+    "fonte": "Dicas – suportelan.com.br"
+  }
+]

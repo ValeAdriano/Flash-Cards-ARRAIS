@@ -1,0 +1,125 @@
+# ⚓ Arrais Flashcards
+
+Flashcards de múltipla escolha com repetição espaçada (estilo Anki) para a prova de **Arrais-Amador**.
+Feito só com React, sem backend: o progresso fica salvo no próprio aparelho (`localStorage`).
+
+- 248 questões em 10 temas, todas com explicação
+- **Estudar**: repetição espaçada como no Anki (Errei · Difícil · Bom · Fácil, etapas, limites diários, desfazer)
+- **Treino**: você escolhe quantas questões, quais temas e como distribuir entre eles
+- **Prova real**: 40 questões, 2 horas, nota mínima 5,0 — igual à da Capitania
+- Questões e alternativas embaralhadas, explicação ao acertar e ao errar
+- Estatísticas, navegador de questões, backup, modo escuro, funciona offline e instala no celular
+
+O planejamento completo está em [`PLANEJAMENTO.md`](PLANEJAMENTO.md).
+
+## Rodar no computador
+
+```bash
+npm install
+npm run dev        # abre em http://localhost:5173
+npm test           # testes automáticos
+npm run validar    # confere só o banco de questões
+npm run build      # gera a versão de produção em dist/
+```
+
+Precisa do Node.js 20 ou mais novo.
+
+## Publicar na Vercel
+
+1. Crie um repositório no GitHub e envie esta pasta (`git init`, `git add .`, `git commit`, `git push`).
+2. Em [vercel.com](https://vercel.com): **Add New → Project → Import** o repositório.
+3. A Vercel detecta **Vite** sozinha (build `npm run build`, saída `dist`). Clique em **Deploy**.
+4. A cada `git push`, o site é atualizado.
+
+No celular, abra o site e use **Adicionar à tela inicial** para usar como app (funciona sem internet).
+
+## Adicionar perguntas
+
+As questões ficam em `src/data/questoes/`, um arquivo `.json` por tema. **Todos os `.json` dessa pasta são carregados automaticamente.** Para adicionar, edite um arquivo ou crie um novo (ex.: `extras.json`):
+
+```json
+[
+  {
+    "id": "ext-001",
+    "tema": "ripeam",
+    "pergunta": "Qual o significado de 3 apitos curtos?",
+    "correta": "Estou dando máquinas atrás",
+    "erradas": [
+      "Estou guinando para boreste",
+      "Estou guinando para bombordo",
+      "Não entendi suas intenções",
+      "Embarcação fundeada"
+    ],
+    "explicacao": "3 apitos curtos = máquinas atrás (dando ré).",
+    "fonte": "Minha apostila, p. 12"
+  }
+]
+```
+
+| Campo | Obrigatório | O que é |
+| --- | --- | --- |
+| `id` | sim | Único e **nunca muda** (é ele que guarda o seu progresso). Ex.: `ext-001`. |
+| `tema` | sim | Um dos ids de `src/data/temas.ts`: `legislacao`, `ripeam`, `sinalizacao`, `manobra`, `embarcacao`, `navegacao`, `incendio`, `primeiros_socorros`, `salvatagem`, `sobrevivencia`. |
+| `pergunta` | sim | Enunciado. |
+| `correta` | sim | A resposta certa (veja os formatos abaixo). |
+| `erradas` | sim | De 1 a 5 alternativas erradas. |
+| `explicacao` | sim | Aparece depois de responder, tanto no acerto quanto no erro. |
+| `porqueErradas` | não | Explicação extra para quem marcou uma errada específica: `{ "0": "texto para a 1ª errada", "2": "texto para a 3ª" }`. |
+| `fonte` | não | De onde veio a questão. |
+| `tags` | não | Etiquetas livres, ex.: `["sinais_sonoros"]`. |
+
+### Formatos de alternativa (vale para `correta` e para cada item de `erradas`)
+
+```jsonc
+// 1) Texto fixo
+"correta": "Madre, cana e porta"
+
+// 2) Várias formas da mesma resposta: o app sorteia uma a cada vez
+"correta": ["Pela marca de tope, forma e cor", "Pela cor, forma e marca de tope"]
+
+// 3) Lista de itens: o app embaralha a ordem e monta a frase ("Cana, porta e madre")
+"correta": { "itens": ["madre", "cana", "porta"] }
+
+// Com "ou" no lugar de "e": "Pilar, cônico, charuto ou cilíndrico"
+"correta": { "itens": ["cilíndrico", "cônico", "pilar", "charuto"], "juntar": "ou" }
+```
+
+Dica: quando a certa for uma lista de itens, use o formato 3 também nas erradas
+(ex.: `{ "itens": ["madre", "anete", "porta"] }`), para a ordem não denunciar a resposta.
+Escreva os itens como aparecem no meio da frase (minúsculas, exceto nomes próprios): o app põe a primeira letra maiúscula.
+
+### Depois de editar
+
+1. Rode `npm run validar`. Ele aponta id repetido, tema inexistente, explicação faltando, alternativa errada igual à certa etc.
+2. Faça commit e push. Questões novas aparecem como **novas** no estudo; o progresso das antigas é mantido.
+3. Se uma questão tiver erro no JSON, o app a ignora e mostra o problema em **Ajustes → Banco de questões**.
+
+Para criar um **tema novo**, adicione uma linha em `src/data/temas.ts` (id, nome e cor).
+
+## Como funciona o estudo (igual ao Anki)
+
+- Card **novo** → etapas de aprendizado (1 min, 10 min) → **revisão** em 1 dia → intervalos crescentes (× facilidade de 250%).
+- **Errei** numa revisão = lapso: facilidade cai 20% e o card volta a ser reaprendido.
+- Cada botão mostra quando o card volta. O dia vira às 4h.
+- Limites de novos e de revisões por dia (já vem com 90 novos/dia, por causa da prova; mude em Ajustes).
+- Errou a alternativa? Só aparece "Continuar" (conta como Errei). Acertou no chute? Toque em "Errei" para rever logo.
+
+## Onde fica cada coisa
+
+```
+src/data/questoes/*.json   banco de questões
+src/data/temas.ts          lista de temas
+src/lib/srs.ts             agendador de repetição espaçada
+src/lib/fila.ts            fila de estudo do dia
+src/lib/distribuicao.ts    divisão das questões por tema (treino e prova)
+src/lib/embaralhar.ts      embaralhamento de questões e alternativas
+src/lib/armazenamento.ts   localStorage e backup
+src/state/loja.tsx         estado global
+src/pages/                 telas
+```
+
+## Seus dados
+
+Tudo fica no navegador do aparelho. Limpar os dados do navegador apaga o progresso: use **Ajustes → Exportar backup** de vez em quando e **Importar backup** para levar a outro aparelho.
+
+Conteúdo das questões baseado no material gratuito de [suportelan.com.br](https://suportelan.com.br/). Na dúvida, confira na NORMAM-211/212 e na Capitania dos Portos.

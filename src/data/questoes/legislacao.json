@@ -1,0 +1,745 @@
+[
+  {
+    "id": "leg-001",
+    "tema": "legislacao",
+    "pergunta": "Os danos causados aos sinais náuticos sujeitam o causador a:",
+    "correta": "Repará-los",
+    "erradas": [
+      "Suspensão da habilitação por dois anos",
+      "Trabalhos comunitários",
+      "Inquérito policial",
+      "Prisão domiciliar"
+    ],
+    "explicacao": "Quem danifica sinais náuticos (bóias, faróis, balizas) é obrigado a repará-los ou pagar o reparo, além das penalidades previstas na RLESTA.",
+    "fonte": "Simulado 1 – suportelan.com.br"
+  },
+  {
+    "id": "leg-002",
+    "tema": "legislacao",
+    "pergunta": "Um infrator, após o recebimento do auto de infração, pode apresentar sua defesa num prazo de:",
+    "correta": "15 dias",
+    "erradas": [
+      "12 dias",
+      "10 dias",
+      "20 dias",
+      "5 dias"
+    ],
+    "explicacao": "Após receber o auto de infração, o infrator tem 15 dias para apresentar defesa à Autoridade Marítima. Não confunda com os 5 dias úteis do pedido de reconsideração.",
+    "fonte": "Simulado 1 – suportelan.com.br"
+  },
+  {
+    "id": "leg-003",
+    "tema": "legislacao",
+    "pergunta": "A reincidência, para efeito de gradação das penalidades, é a repetição da mesma infração em um período igual ou inferior a:",
+    "correta": "12 meses",
+    "erradas": [
+      "3 meses",
+      "18 meses",
+      "24 meses",
+      "5 meses"
+    ],
+    "explicacao": "Há reincidência quando a mesma infração se repete em até 12 meses. Ela agrava a pena.",
+    "fonte": "Simulado 1 – suportelan.com.br"
+  },
+  {
+    "id": "leg-004",
+    "tema": "legislacao",
+    "pergunta": "São circunstâncias agravantes às infrações:",
+    "correta": "Reincidência",
+    "erradas": [
+      "Pane seca",
+      "Ser estrangeiro",
+      "Danos",
+      "Poluição"
+    ],
+    "explicacao": "A reincidência é circunstância agravante. Pane seca, danos e poluição são fatos ou outras infrações, não agravantes; ser estrangeiro não muda a pena.",
+    "fonte": "Simulado 1 – suportelan.com.br"
+  },
+  {
+    "id": "leg-005",
+    "tema": "legislacao",
+    "pergunta": "É passível ocorrer interrupção da singradura (viagem) quando:",
+    "correta": "Estiver com excesso de lotação",
+    "erradas": [
+      "Estiver em péssimo estado de conservação",
+      "Trafegar em áreas de segurança",
+      "Trafegar em canais balizados",
+      "A embarcação estiver sem luzes e marcas, previstas no RIPEAM"
+    ],
+    "explicacao": "O excesso de lotação põe vidas em risco imediato, por isso a Autoridade Marítima pode interromper a viagem (singradura) na hora.",
+    "fonte": "Simulado 1 – suportelan.com.br"
+  },
+  {
+    "id": "leg-006",
+    "tema": "legislacao",
+    "pergunta": "É obrigatória sua apresentação antes de sair para navegar:",
+    "correta": "Plano de navegação",
+    "erradas": [
+      "Relatório de qualidade de combustível",
+      "Relação de passageiros",
+      "Relação de passageiros e tripulantes",
+      "Cartão de Tripulação de Segurança"
+    ],
+    "explicacao": "Pelo gabarito do simulado, o plano de navegação é o documento a apresentar antes de sair. As outras opções não são exigidas do amador a cada saída.",
+    "fonte": "Simulado 1 – suportelan.com.br"
+  },
+  {
+    "id": "leg-007",
+    "tema": "legislacao",
+    "pergunta": "Qual a validade das carteiras de Habilitação?",
+    "correta": "10 anos, renovável sem obrigatoriedade de exames",
+    "erradas": [
+      "Indeterminado",
+      "5 anos, renovável com avaliação de reciclagem",
+      "5 anos, renovável sem obrigatoriedade de exames",
+      "10 anos, renovável com avaliação de reciclagem"
+    ],
+    "explicacao": "A Carteira de Habilitação de Amador (CHA) vale 10 anos e é renovada sem novo exame.",
+    "fonte": "Simulado 1 – suportelan.com.br"
+  },
+  {
+    "id": "leg-008",
+    "tema": "legislacao",
+    "pergunta": "A distância mínima de fundeio de qualquer embarcação para unidades estacionárias de produção de petróleo é:",
+    "correta": "500 metros",
+    "erradas": [
+      "300 metros",
+      "100 metros",
+      "200 metros",
+      "400 metros"
+    ],
+    "explicacao": "Por segurança, nenhuma embarcação pode fundear a menos de 500 metros de plataformas e unidades de produção de petróleo.",
+    "fonte": "Simulado 1 – suportelan.com.br"
+  },
+  {
+    "id": "leg-009",
+    "tema": "legislacao",
+    "pergunta": "Um navegante vai de Belém para o Rio de Janeiro; ele estará realizando uma navegação de:",
+    "correta": "Cabotagem",
+    "erradas": [
+      "Alto-mar",
+      "Longo curso",
+      "Escalas",
+      "Interior"
+    ],
+    "explicacao": "Cabotagem é a navegação entre portos ou pontos do território brasileiro pela costa, como de Belém ao Rio. Entre portos brasileiros e estrangeiros é longo curso.",
+    "fonte": "Simulado 1 – suportelan.com.br",
+    "tags": [
+      "navegacao"
+    ]
+  },
+  {
+    "id": "leg-010",
+    "tema": "legislacao",
+    "pergunta": "São duas situações que geram o cancelamento da inscrição da embarcação:",
+    "correta": "O naufrágio e o abandono",
+    "erradas": [
+      "A morte de seu proprietário e a sua colisão, com morte acidental",
+      "Sua apreensão e a morte de seu proprietário",
+      "O nome igual ao de outra já inscrita e sua apreensão",
+      "O não pagamento da anuidade e envolvimento em acidente"
+    ],
+    "explicacao": "A inscrição é cancelada quando a embarcação deixa de existir ou de ter dono: naufrágio e abandono. Morte do dono ou apreensão não cancelam a inscrição.",
+    "fonte": "Simulado 1 – suportelan.com.br"
+  },
+  {
+    "id": "leg-011",
+    "tema": "legislacao",
+    "pergunta": "A penalidade por conduzir embarcação em estado de embriaguez é:",
+    "correta": "Suspensão do Certificado de Habilitação até cento e vinte dias; a reincidência sujeita ao cancelamento do Certificado",
+    "erradas": [
+      "Suspensão definitiva do Certificado de Habilitação",
+      "Suspensão do Certificado de Habilitação até noventa dias",
+      "Suspensão do Certificado de Habilitação até sessenta dias",
+      "Cancelamento do Certificado de Habilitação"
+    ],
+    "explicacao": "Embriaguez ao conduzir dá suspensão da CHA por até 120 dias. Se repetir, a CHA é cancelada.",
+    "fonte": "Simulado 1 – suportelan.com.br"
+  },
+  {
+    "id": "leg-012",
+    "tema": "legislacao",
+    "pergunta": "Qual das proposições abaixo NÃO está correta, com relação ao uso de embarcação de esporte e recreio?",
+    "correta": "O seu aluguel comercial",
+    "erradas": [
+      "O seu empréstimo a um oficial da Marinha do Brasil, do Corpo da Armada",
+      "O seu empréstimo a pessoa habilitada responsável",
+      "A sua condução por um Regional",
+      "A sua condução por qualquer profissional da Marinha Mercante"
+    ],
+    "explicacao": "Embarcação de esporte e recreio não pode ser alugada comercialmente. O uso comercial exige outra inscrição e habilitação profissional. Emprestar a pessoa habilitada é permitido.",
+    "fonte": "Simulado 1 – suportelan.com.br"
+  },
+  {
+    "id": "leg-013",
+    "tema": "legislacao",
+    "pergunta": "Qual a idade mínima e qual a condição necessária para habilitação a Veleiro?",
+    "correta": "8 anos e deverá ser filiado a um clube náutico, marina organizada ou grupo de escoteiros do mar",
+    "erradas": [
+      "16 anos e deverá ser filiado a um clube náutico, marina organizada ou grupo de escoteiros",
+      "10 anos e deve ser habilitado em exame na Capitania dos Portos",
+      "12 anos e deve ser habilitado em exame na Capitania dos Portos",
+      "18 anos, bastando apresentar certificado de conhecimentos básicos de segurança da navegação"
+    ],
+    "explicacao": "A categoria Veleiro começa aos 8 anos, mas exige vínculo com clube náutico, marina organizada ou escoteiros do mar.",
+    "fonte": "Simulado 1 – suportelan.com.br"
+  },
+  {
+    "id": "leg-014",
+    "tema": "legislacao",
+    "pergunta": "Segundo a RLESTA, a navegação realizada entre portos brasileiros e estrangeiros é:",
+    "correta": "Longo curso",
+    "erradas": [
+      "Loxodrômica",
+      "Costeira",
+      "Cabotagem",
+      "Ortodrômica"
+    ],
+    "explicacao": "Longo curso é a navegação entre portos brasileiros e estrangeiros. Cabotagem é só entre portos brasileiros.",
+    "fonte": "Simulado 1 – suportelan.com.br",
+    "tags": [
+      "navegacao"
+    ]
+  },
+  {
+    "id": "leg-015",
+    "tema": "legislacao",
+    "pergunta": "Conduzir embarcação em estado de embriaguez ou após uso de substância entorpecente ou tóxica, quando não constituir crime, acarretará a suspensão do Certificado de Habilitação em até:",
+    "correta": "Cento e vinte dias",
+    "erradas": [
+      "Noventa dias",
+      "Trinta dias",
+      "Sessenta dias",
+      "Cento e oitenta dias"
+    ],
+    "explicacao": "Embriaguez ou uso de entorpecentes ao conduzir, sem constituir crime, dá suspensão da CHA por até 120 dias.",
+    "fonte": "Simulado 1 – suportelan.com.br"
+  },
+  {
+    "id": "leg-016",
+    "tema": "legislacao",
+    "pergunta": "A NORMAM-03 (atual NORMAM-211/212) define lotação como:",
+    "correta": "Quantidade máxima de pessoas autorizadas a embarcar, incluindo a tripulação",
+    "erradas": [
+      "Quantidade de pessoas efetivamente embarcadas",
+      "Quantidade máxima de pessoas autorizadas a embarcar, incluindo a tripulação, menos 10%",
+      "Quantidade máxima de pessoas autorizadas a embarcar, excluindo a tripulação",
+      "Quantidade efetivamente embarcada, excluindo a tripulação"
+    ],
+    "explicacao": "Lotação é o número máximo de pessoas autorizadas a bordo, contando a tripulação. Não é quantas estão embarcadas no momento.",
+    "fonte": "Simulado 1 – suportelan.com.br"
+  },
+  {
+    "id": "leg-017",
+    "tema": "legislacao",
+    "pergunta": "A reincidência em conduzir embarcação em estado de embriaguez ou após uso de substância entorpecente ou tóxica, quando não constituir crime, acarreta:",
+    "correta": "Cancelamento do Certificado de Habilitação",
+    "erradas": [
+      "Suspensão do Certificado de Habilitação por dois anos",
+      "Suspensão do Certificado de Habilitação por um ano",
+      "Suspensão do Certificado de Habilitação por seis meses",
+      "Inquérito Administrativo de Fatos da Navegação"
+    ],
+    "explicacao": "A primeira infração por embriaguez suspende a CHA; a reincidência cancela a CHA.",
+    "fonte": "Simulado 1 – suportelan.com.br"
+  },
+  {
+    "id": "leg-018",
+    "tema": "legislacao",
+    "pergunta": "Toda embarcação deve ser inscrita no (na):",
+    "correta": "Capitania dos Portos ou órgãos subordinados",
+    "erradas": [
+      "Prefeitura local",
+      "Tribunal Marítimo",
+      "Diretoria de Portos e Costas (DPC)",
+      "Receita Federal"
+    ],
+    "explicacao": "A inscrição das embarcações é feita na Capitania dos Portos ou em seus órgãos subordinados (Delegacias e Agências). O Tribunal Marítimo cuida do registro das grandes.",
+    "fonte": "Simulado 1 – suportelan.com.br"
+  },
+  {
+    "id": "leg-019",
+    "tema": "legislacao",
+    "pergunta": "A repetição na prática da mesma infração, em caso de pena de multa ou suspensão do Certificado de Habilitação, se o artigo não estabelecer outro procedimento, implicará na (o):",
+    "correta": "Multiplicação da penalidade por dois, três e assim sucessivamente",
+    "erradas": [
+      "Abertura de processo civil indenizatório",
+      "Prisão do infrator",
+      "Cancelamento da inscrição da embarcação",
+      "Cassação do Certificado de Habilitação"
+    ],
+    "explicacao": "Repetir a mesma infração multiplica a pena: dobra na 2ª vez, triplica na 3ª e assim por diante.",
+    "fonte": "Simulado 1 – suportelan.com.br"
+  },
+  {
+    "id": "leg-020",
+    "tema": "legislacao",
+    "pergunta": "A NORMAM-03 (atual NORMAM-211/212) define amador como:",
+    "correta": "Todo aquele com habilitação certificada pela Autoridade Marítima para operar embarcações de esporte e/ou recreio, em caráter não profissional",
+    "erradas": [
+      "Qualquer tripulante com habilitação certificada pela Autoridade Marítima para operar embarcações, em caráter não profissional",
+      "Todo aquele com habilitação certificada pela Autoridade Marítima para operar embarcações, em caráter profissional",
+      "Todo aquele com habilitação certificada pela Autoridade Marítima para operar embarcações, em caráter não profissional",
+      "Qualquer proprietário com habilitação certificada pela Autoridade Marítima para operar embarcações, em caráter não profissional"
+    ],
+    "explicacao": "Amador é quem tem habilitação da Autoridade Marítima para conduzir embarcações de esporte e/ou recreio sem fins profissionais.",
+    "fonte": "Simulado 1 – suportelan.com.br"
+  },
+  {
+    "id": "leg-021",
+    "tema": "legislacao",
+    "pergunta": "Uma infração cometida nas áreas adjacentes às praias poderá ter pena de multa aplicada pelo (a):",
+    "correta": "Órgãos municipais",
+    "erradas": [
+      "Polícia Militar",
+      "Órgãos estaduais",
+      "Corpo de Bombeiros",
+      "Polícia Federal"
+    ],
+    "explicacao": "Nas áreas próximas às praias, órgãos municipais também podem aplicar multas, por convênio com a Autoridade Marítima.",
+    "fonte": "Simulado 2 – suportelan.com.br"
+  },
+  {
+    "id": "leg-022",
+    "tema": "legislacao",
+    "pergunta": "Qual infração é passível da mais alta penalidade (multa do grupo G) no Decreto 2.596/98 (RLESTA)?",
+    "correta": "Excesso de passageiros ou carga",
+    "erradas": [
+      "Trafegar em área de banhistas",
+      "Conduzir a embarcação em baixa velocidade",
+      "Condução de barcos sem habilitação específica",
+      "Ceder a embarcação para condução de menores"
+    ],
+    "explicacao": "Excesso de passageiros ou de carga está no grupo G, o das multas mais altas, por ser a causa clássica de naufrágios.",
+    "fonte": "Simulado 2 – suportelan.com.br"
+  },
+  {
+    "id": "leg-023",
+    "tema": "legislacao",
+    "pergunta": "Estão obrigadas a registro no Tribunal Marítimo todas as embarcações:",
+    "correta": "Com comprimento maior ou igual a 24 metros e mais de 100 AB",
+    "erradas": [
+      "Com comprimento igual a 24 metros e mais de 50 AB",
+      "De médio porte, com menos de 100 AB",
+      "Com comprimento maior ou igual a 12 metros e mais de 20 AB",
+      "De médio porte, com mais de 50 AB"
+    ],
+    "explicacao": "O registro no Tribunal Marítimo é obrigatório para embarcações de 24 metros ou mais e com mais de 100 AB. As menores só são inscritas na Capitania.",
+    "fonte": "Simulado 2 – suportelan.com.br"
+  },
+  {
+    "id": "leg-024",
+    "tema": "legislacao",
+    "pergunta": "Trafegar com embarcação em área reservada a banhistas ou exclusiva para determinado tipo de embarcação acarreta:",
+    "correta": "Multa de R$ 40,00 a R$ 1.600,00 ou suspensão da CHA até 60 dias",
+    "erradas": [
+      "Multa de R$ 40,00 a R$ 3.200,00 ou suspensão da CHA até 60 dias",
+      "Multa de R$ 40,00 a R$ 2.800,00 ou suspensão da CHA até 60 dias",
+      "Multa de R$ 40,00 a R$ 800,00 ou suspensão da CHA até 60 dias",
+      "Multa de R$ 40,00 a R$ 2.200,00 ou suspensão da CHA até 60 dias"
+    ],
+    "explicacao": "Trafegar em área de banhistas ou reservada dá multa de R$ 40,00 a R$ 1.600,00 ou suspensão da CHA por até 60 dias.",
+    "fonte": "Simulado 2 – suportelan.com.br"
+  },
+  {
+    "id": "leg-025",
+    "tema": "legislacao",
+    "pergunta": "Segundo a LESTA (Lei 9.537/97), no caso de cancelamento da CHA, o infrator poderá requerer nova habilitação após o prazo mínimo de:",
+    "correta": "2 anos",
+    "erradas": [
+      "3 anos",
+      "6 meses",
+      "90 dias",
+      "12 meses"
+    ],
+    "explicacao": "Com a CHA cancelada, só depois de 2 anos o infrator pode pedir nova habilitação.",
+    "fonte": "Simulado 2 – suportelan.com.br"
+  },
+  {
+    "id": "leg-026",
+    "tema": "legislacao",
+    "pergunta": "De acordo com a NORMAM-03/DPC, Inspeção Naval é definida como:",
+    "correta": "Atividade de cunho administrativo que consiste na fiscalização do cumprimento da LESTA, RLESTA e normas decorrentes",
+    "erradas": [
+      "Atividade de cunho técnico que consiste na fiscalização do cumprimento da LESTA, RLESTA e normas decorrentes",
+      "Ação administrativa, eventual ou periódica, que verifica requisitos só de normas nacionais sobre poluição, segurança e habitabilidade",
+      "Ação técnico-administrativa, eventual ou periódica, que verifica requisitos só de normas nacionais sobre poluição, segurança e habitabilidade",
+      "Ação técnico-administrativa, eventual ou periódica, que verifica requisitos só de normas internacionais sobre poluição, segurança e habitabilidade"
+    ],
+    "explicacao": "Inspeção Naval é atividade administrativa de fiscalização do cumprimento da LESTA, da RLESTA e das normas decorrentes. A palavra-chave é \"administrativo\".",
+    "fonte": "Simulado 2 – suportelan.com.br"
+  },
+  {
+    "id": "leg-027",
+    "tema": "legislacao",
+    "pergunta": "As motos aquáticas são definidas como embarcações do tipo:",
+    "correta": "Embarcação miúda",
+    "erradas": [
+      "Embarcação de sobrevivência",
+      "Embarcação classificada",
+      "Embarcação de grande porte",
+      "Embarcação de médio porte"
+    ],
+    "explicacao": "Motos aquáticas são embarcações miúdas, como botes e caiaques pequenos.",
+    "fonte": "Simulado 2 – suportelan.com.br"
+  },
+  {
+    "id": "leg-028",
+    "tema": "legislacao",
+    "pergunta": "A não existência de extintores a bordo de uma lancha, ou a existência de extintores vencidos, acarretará:",
+    "correta": "Multa para o comandante e interrupção da singradura",
+    "erradas": [
+      "Nenhuma medida administrativa",
+      "Repreensão para o comandante da embarcação",
+      "Suspensão da carteira de habilitação do comandante",
+      "Apreensão da embarcação"
+    ],
+    "explicacao": "Sem extintores, ou com extintores vencidos, o comandante leva multa e a viagem é interrompida até regularizar.",
+    "fonte": "Simulado 3 – suportelan.com.br",
+    "tags": [
+      "incendio"
+    ]
+  },
+  {
+    "id": "leg-029",
+    "tema": "legislacao",
+    "pergunta": "Embarcação flagrada sem a dotação completa de extintores: além da interrupção da singradura ou impedimento de saída, que sanções podem ser aplicadas?",
+    "correta": "Multa ou suspensão do Certificado de Habilitação de Amador",
+    "erradas": [
+      "Apreensão da embarcação",
+      "Não há sanções administrativas, só comerciais",
+      "Apreensão da embarcação e advertência",
+      "Apreensão da embarcação e do Certificado de Habilitação"
+    ],
+    "explicacao": "Faltando extintores, além de interromper a viagem, cabe multa ou suspensão do Certificado de Habilitação de Amador.",
+    "fonte": "Simulado 3 – suportelan.com.br",
+    "tags": [
+      "incendio"
+    ]
+  },
+  {
+    "id": "leg-030",
+    "tema": "legislacao",
+    "pergunta": "Qual das atividades abaixo NÃO pode ser praticada por um navegante amador?",
+    "correta": "Pesca profissional",
+    "erradas": [
+      "Reboque de kite-surf",
+      "Pesca amadora",
+      "Apoio a regatas à vela",
+      "Reboque de esqui aquático"
+    ],
+    "explicacao": "Amador não pode exercer atividade profissional. A pesca profissional exige habilitação de pescador.",
+    "fonte": "Simulado 3 – suportelan.com.br"
+  },
+  {
+    "id": "leg-031",
+    "tema": "legislacao",
+    "pergunta": "Ao constatar irregularidade nos sinais náuticos ou auxílios à navegação, o navegante deve:",
+    "correta": "Informar o fato ao Agente da Autoridade Marítima local",
+    "erradas": [
+      "Comparar com os últimos Avisos aos Navegantes",
+      "Informar o fato à prefeitura da cidade mais próxima",
+      "Tentar reparar ou reposicionar o sinal",
+      "Não agir, pois o assunto é da Capitania dos Portos"
+    ],
+    "explicacao": "Sinais com defeito devem ser comunicados ao Agente da Autoridade Marítima local (Capitania, Delegacia ou Agência). O navegante não deve mexer no sinal.",
+    "fonte": "Simulado 3 – suportelan.com.br",
+    "tags": [
+      "sinalizacao"
+    ]
+  },
+  {
+    "id": "leg-032",
+    "tema": "legislacao",
+    "pergunta": "De acordo com a RLESTA, a navegação realizada exclusivamente nos portos e terminais para atendimento de embarcações e instalações portuárias é:",
+    "correta": "Apoio portuário",
+    "erradas": [
+      "Praticagem",
+      "Interior",
+      "Apoio marítimo",
+      "Abrigada"
+    ],
+    "explicacao": "Apoio portuário é a navegação feita só dentro de portos e terminais para atender embarcações e instalações portuárias. Apoio marítimo atende plataformas no mar.",
+    "fonte": "Simulado 4 – suportelan.com.br",
+    "tags": [
+      "navegacao"
+    ]
+  },
+  {
+    "id": "leg-033",
+    "tema": "legislacao",
+    "pergunta": "A Lei 9.537/97 (LESTA) foi regulamentada pelo (a):",
+    "correta": "Decreto 2.596/98 - RLESTA",
+    "erradas": [
+      "Regulamento do Tráfego Marítimo - RTM",
+      "NORMAM-03 (nova NORMAM-211)",
+      "NORMAM-07 (nova NORMAM-301)",
+      "NORMAM-13 (nova NORMAM-101)"
+    ],
+    "explicacao": "A LESTA (Lei 9.537/97) foi regulamentada pelo Decreto 2.596/98, a RLESTA. As NORMAM detalham as regras, mas não são o regulamento da lei.",
+    "fonte": "Simulado 4 – suportelan.com.br"
+  },
+  {
+    "id": "leg-034",
+    "tema": "legislacao",
+    "pergunta": "Embarcações de esporte e/ou recreio (exceto miúdas): horário de içar a Bandeira Nacional na popa:",
+    "correta": "Em porto nacional, das 08:00 ao pôr do sol",
+    "erradas": [
+      "Junto com o embandeiramento de grande gala, nos dias previstos",
+      "Em porto estrangeiro, das 08:00 ao pôr do sol",
+      "Nas entradas e saídas dos portos, depois do pôr do sol",
+      "Sempre, em qualquer situação"
+    ],
+    "explicacao": "Em porto nacional, a Bandeira Nacional fica na popa das 08:00 ao pôr do sol. Embarcações miúdas estão dispensadas.",
+    "fonte": "Simulado 4 – suportelan.com.br"
+  },
+  {
+    "id": "leg-035",
+    "tema": "legislacao",
+    "pergunta": "Proprietário multado faz pedido de reconsideração à Autoridade Marítima. Qual o prazo?",
+    "correta": "5 dias úteis",
+    "erradas": [
+      "15 dias úteis",
+      "10 dias úteis",
+      "30 dias",
+      "120 dias"
+    ],
+    "explicacao": "O pedido de reconsideração da multa deve ser feito em 5 dias úteis. Não confunda com os 15 dias da defesa.",
+    "fonte": "Simulado 4 – suportelan.com.br"
+  },
+  {
+    "id": "leg-036",
+    "tema": "legislacao",
+    "pergunta": "Quem souber de vida humana em perigo no mar ou em vias navegáveis deve:",
+    "correta": "Avisar a Autoridade Marítima o mais rápido possível",
+    "erradas": [
+      "Esperar 24 horas antes de avisar alguém",
+      "Avisar apenas a família da pessoa em perigo",
+      "Comunicar somente se tiver habilitação náutica",
+      "Não fazer nada, pois isso é dever da Marinha"
+    ],
+    "explicacao": "Qualquer pessoa que saiba de vida humana em perigo na água deve avisar a Autoridade Marítima o mais rápido possível.",
+    "fonte": "Dicas – suportelan.com.br",
+    "tags": [
+      "salvatagem"
+    ]
+  },
+  {
+    "id": "leg-037",
+    "tema": "legislacao",
+    "pergunta": "Categorias de amador:",
+    "correta": {
+      "itens": [
+        "Veleiro",
+        "Motonauta",
+        "Arrais",
+        "Mestre",
+        "Capitão-Amador"
+      ]
+    },
+    "erradas": [
+      "Marinheiro, Contramestre, Mestre, Comandante e Prático",
+      "Arrais, Mestre, Prático, Piloto e Capitão de Longo Curso",
+      "Motonauta, Piloto, Oficial, Comandante e Mestre-Amador",
+      "Veleiro, Arrais, Contramestre, Prático e Capitão-Amador"
+    ],
+    "explicacao": "São 5 categorias de amador: Veleiro, Motonauta, Arrais-Amador, Mestre-Amador e Capitão-Amador. Marinheiro, Prático e Contramestre são categorias profissionais.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "leg-038",
+    "tema": "legislacao",
+    "pergunta": "Arrais-Amador: limite de navegação e idade mínima:",
+    "correta": "Navegação interior; 18 anos",
+    "erradas": [
+      "Navegação costeira; 16 anos",
+      "Sem limite de afastamento; 21 anos",
+      "Navegação interior; 16 anos",
+      "Navegação costeira; 18 anos"
+    ],
+    "explicacao": "O Arrais-Amador conduz embarcações de esporte e recreio em navegação interior (rios, lagos, baías) e precisa ter 18 anos.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "leg-039",
+    "tema": "legislacao",
+    "pergunta": "Motonauta: o que conduz e idade mínima:",
+    "correta": "Motos aquáticas (interior); 18 anos",
+    "erradas": [
+      "Veleiros sem motor; 8 anos",
+      "Lanchas em navegação costeira; 18 anos",
+      "Motos aquáticas em mar aberto; 16 anos",
+      "Qualquer embarcação; 21 anos"
+    ],
+    "explicacao": "O Motonauta conduz motos aquáticas em navegação interior. A idade mínima é 18 anos.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "leg-040",
+    "tema": "legislacao",
+    "pergunta": "Limite de navegação do Mestre-Amador:",
+    "correta": "Navegação costeira",
+    "erradas": [
+      "Apenas navegação interior",
+      "Sem limite de afastamento da costa",
+      "Apenas lagos",
+      "Apenas portos"
+    ],
+    "explicacao": "O Mestre-Amador navega na costa (navegação costeira). Sem limite de afastamento é o Capitão-Amador.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "leg-041",
+    "tema": "legislacao",
+    "pergunta": "Habilitação para navegar entre portos nacionais e estrangeiros sem limite de afastamento da costa:",
+    "correta": "Capitão-Amador",
+    "erradas": [
+      "Mestre-Amador",
+      "Arrais-Amador",
+      "Motonauta",
+      "Veleiro"
+    ],
+    "explicacao": "Só o Capitão-Amador pode navegar sem limite de afastamento da costa, inclusive para portos estrangeiros.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "leg-042",
+    "tema": "legislacao",
+    "pergunta": "Quando a habilitação do amador é cancelada?",
+    "correta": "Ao conduzir suspenso, reincidir ou ficar 24 meses vencida",
+    "erradas": [
+      "Ao deixar de navegar por mais de 6 meses seguidos",
+      "Ao vender a embarcação ou trocar de embarcação",
+      "Ao ficar 12 meses com a carteira vencida",
+      "Na primeira multa recebida, de qualquer valor"
+    ],
+    "explicacao": "A CHA é cancelada se você for pego conduzindo com ela suspensa, se reincidir em suspensão ou se ela ficar 24 meses vencida.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "leg-043",
+    "tema": "legislacao",
+    "pergunta": "Infrações passíveis de suspensão ou apreensão da CHA por até 120 dias:",
+    "correta": "Conduzir embriagado ou ceder a condução a não habilitado",
+    "erradas": [
+      "Navegar à noite com todas as luzes de navegação acesas",
+      "Fundear em local permitido e sinalizado na carta náutica",
+      "Esquecer de içar a bandeira nacional em porto estrangeiro",
+      "Navegar a menos de 3 nós ao se aproximar da praia"
+    ],
+    "explicacao": "Conduzir embriagado e entregar a condução a quem não é habilitado podem levar à suspensão ou apreensão da CHA por até 120 dias.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "leg-044",
+    "tema": "legislacao",
+    "pergunta": "Órgão responsável pelos exames de amadores:",
+    "correta": "Capitania dos Portos",
+    "erradas": [
+      "Tribunal Marítimo",
+      "Corpo de Bombeiros Militar",
+      "Prefeitura do município",
+      "Polícia Federal"
+    ],
+    "explicacao": "Os exames de amador são aplicados pela Capitania dos Portos e por seus órgãos subordinados (Delegacias e Agências).",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "leg-045",
+    "tema": "legislacao",
+    "pergunta": "Setor da Capitania que fiscaliza o cumprimento das normas:",
+    "correta": "Inspeção Naval",
+    "erradas": [
+      "Tribunal Marítimo",
+      "Praticagem",
+      "Diretoria de Hidrografia",
+      "Receita Federal"
+    ],
+    "explicacao": "A Inspeção Naval é o setor da Capitania que fiscaliza o cumprimento das normas.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "leg-046",
+    "tema": "legislacao",
+    "pergunta": "Quem é o proprietário da embarcação de esporte e recreio?",
+    "correta": "Quem a inscreveu em seu nome",
+    "erradas": [
+      "Quem estiver conduzindo no momento",
+      "O dono da marina onde fica guardada",
+      "Quem pagou o último abastecimento",
+      "O fabricante até a primeira revisão"
+    ],
+    "explicacao": "Proprietário é quem inscreveu a embarcação em seu nome, não quem está conduzindo.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "leg-047",
+    "tema": "legislacao",
+    "pergunta": "Segundo a LESTA, o tripulante responsável pela operação e segurança da embarcação, da carga e das pessoas a bordo é o:",
+    "correta": "Comandante",
+    "erradas": [
+      "Proprietário",
+      "Prático",
+      "Armador",
+      "Passageiro mais velho"
+    ],
+    "explicacao": "Pela LESTA, o comandante responde pela operação e segurança da embarcação, da carga e das pessoas a bordo.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "leg-048",
+    "tema": "legislacao",
+    "pergunta": "Todo material de segurança (salvatagem) deve ser previamente aprovado pela:",
+    "correta": "DPC",
+    "erradas": [
+      "Prefeitura",
+      "Receita Federal",
+      "ANVISA",
+      "Polícia Federal"
+    ],
+    "explicacao": "Coletes, bóias, extintores e demais itens de segurança precisam ser homologados pela DPC (Diretoria de Portos e Costas).",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "leg-049",
+    "tema": "legislacao",
+    "pergunta": "Embarcação inscrita para navegação interior flagrada em área oceânica:",
+    "correta": "Será autuada e apreendida",
+    "erradas": [
+      "Recebe apenas uma advertência verbal",
+      "Não acontece nada",
+      "Ganha nova classificação automaticamente",
+      "Só o passageiro é multado"
+    ],
+    "explicacao": "Embarcação classificada só para navegação interior não pode ir para o mar aberto. Se for flagrada lá, é autuada e apreendida.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "leg-050",
+    "tema": "legislacao",
+    "pergunta": "Velocidade máxima ao se aproximar perpendicularmente da praia:",
+    "correta": "3 nós",
+    "erradas": [
+      "10 nós",
+      "15 nós",
+      "20 nós",
+      "Não há limite"
+    ],
+    "explicacao": "Perto da praia, a aproximação deve ser perpendicular à linha de costa e a no máximo 3 nós, para proteger os banhistas.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "leg-051",
+    "tema": "legislacao",
+    "pergunta": "Embarcação miúda é obrigada a pintar o nome no costado?",
+    "correta": "Não, é facultativo",
+    "erradas": [
+      "Sim, sempre",
+      "Sim, só se for de alumínio",
+      "Sim, em letras de 1 metro",
+      "Só se navegar à noite"
+    ],
+    "explicacao": "Embarcações miúdas não são obrigadas a ter o nome pintado no costado; é opcional.",
+    "fonte": "Dicas – suportelan.com.br"
+  }
+]

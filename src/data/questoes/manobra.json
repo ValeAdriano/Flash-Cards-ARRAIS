@@ -1,0 +1,389 @@
+[
+  {
+    "id": "man-001",
+    "tema": "manobra",
+    "pergunta": "O que são espias e para que servem?",
+    "correta": "Cabos de amarração usados na faina (ação) de atracar uma embarcação",
+    "erradas": [
+      "Cabos de aço ou ferro que servem para prender as amarras às âncoras",
+      "Correntes de metal usadas para ligar à âncora",
+      "Retinidas que servem para conduzir os cabos de amarração",
+      "Cabos de fibra que servem para prender a embarcação no fundo"
+    ],
+    "explicacao": "Espias são os cabos usados para amarrar a embarcação ao cais. Amarra é o que liga a âncora; retinida é o cabo fino de arremesso.",
+    "fonte": "Simulado 2 – suportelan.com.br",
+    "tags": [
+      "marinharia"
+    ]
+  },
+  {
+    "id": "man-002",
+    "tema": "manobra",
+    "pergunta": "É o nó principalmente usado para emendar cabos de bitolas diferentes:",
+    "correta": "Nó de escota",
+    "erradas": [
+      "Lais de guia",
+      "Nó direito",
+      "Volta do fiel",
+      "Nó torto"
+    ],
+    "explicacao": "O nó de escota (o site escreve \"escolta\") emenda cabos de bitolas (grossuras) diferentes. O lais de guia faz uma alça que não corre.",
+    "fonte": "Simulado 2 – suportelan.com.br",
+    "tags": [
+      "marinharia"
+    ]
+  },
+  {
+    "id": "man-003",
+    "tema": "manobra",
+    "pergunta": "Com o barco sobre a âncora e a amarra na vertical, o ato de arrancar a âncora do fundo chama-se:",
+    "correta": "Suspender",
+    "erradas": [
+      "Desenterrar",
+      "Largar",
+      "Desatracar",
+      "Abicar"
+    ],
+    "explicacao": "Suspender é tirar a âncora do fundo e recolhê-la. O ideal é com a embarcação sobre a âncora e a amarra na vertical.",
+    "fonte": "Simulado 2 – suportelan.com.br"
+  },
+  {
+    "id": "man-004",
+    "tema": "manobra",
+    "pergunta": "Embarcação com um único hélice de rotação anti-horária, leme a meio e em movimento para vante tende a guinar para:",
+    "correta": "Boreste lentamente",
+    "erradas": [
+      "Boreste muito lentamente",
+      "Bombordo muito rapidamente",
+      "Bombordo lentamente",
+      "Boreste rapidamente"
+    ],
+    "explicacao": "Hélice de rotação anti-horária (passo esquerdo) dando avante joga a popa para bombordo, então a proa cai lentamente para boreste.",
+    "fonte": "Simulado 3 – suportelan.com.br"
+  },
+  {
+    "id": "man-005",
+    "tema": "manobra",
+    "pergunta": "Barco com dois motores (dois eixos e dois hélices): qual a tendência da proa se um hélice estiver em rotação inferior ao outro?",
+    "correta": "A proa tenderá a ir para o bordo do hélice com menor rotação",
+    "erradas": [
+      "A proa ficará instável, variando",
+      "A proa tenderá a seguir em linha reta",
+      "A proa tenderá a ir para o bordo do hélice com maior rotação",
+      "Não haverá tendência na direção da proa"
+    ],
+    "explicacao": "O hélice mais rápido empurra mais o seu bordo, então a proa vai para o bordo do hélice mais lento.",
+    "fonte": "Simulado 3 – suportelan.com.br"
+  },
+  {
+    "id": "man-006",
+    "tema": "manobra",
+    "pergunta": "Quando houver risco de mau tempo durante um fundeio, o procedimento em relação à amarra é:",
+    "correta": "Aumentar o comprimento da amarra na água",
+    "erradas": [
+      "Aumentar o peso da amarra e da âncora",
+      "Aumentar o calado da embarcação",
+      "Diminuir o comprimento da amarra na água",
+      "Dobrar a amarra (duas amarras na mesma âncora)"
+    ],
+    "explicacao": "Com mau tempo, larga-se mais amarra (cerca de 5 vezes a profundidade): o peso e o ângulo baixo da amarra seguram melhor a âncora.",
+    "fonte": "Simulado 4 – suportelan.com.br"
+  },
+  {
+    "id": "man-007",
+    "tema": "manobra",
+    "pergunta": "Qual a função do leme?",
+    "correta": "Dar direção e manter o rumo",
+    "erradas": [
+      "Impulsionar a embarcação para vante",
+      "Prender a embarcação ao fundo",
+      "Medir a profundidade",
+      "Reduzir o balanço lateral"
+    ],
+    "explicacao": "O leme dá direção à embarcação e a mantém no rumo. Quem empurra a embarcação é o hélice.",
+    "fonte": "Dicas – suportelan.com.br",
+    "tags": [
+      "embarcacao"
+    ]
+  },
+  {
+    "id": "man-008",
+    "tema": "manobra",
+    "pergunta": "Qual a função da amarra?",
+    "correta": "Ligar a âncora à embarcação",
+    "erradas": [
+      "Amarrar a embarcação ao cais",
+      "Rebocar outra embarcação",
+      "Içar a bandeira nacional",
+      "Prender a bóia circular"
+    ],
+    "explicacao": "A amarra (corrente ou cabo) liga a âncora à embarcação, presa no paiol da amarra ou no convés. Os cabos que prendem ao cais são as espias.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "man-009",
+    "tema": "manobra",
+    "pergunta": "Âncora mais comum em embarcações de esporte e recreio:",
+    "correta": "Danforth",
+    "erradas": [
+      "Almirantado",
+      "Garatéia",
+      "Cogumelo",
+      "Arado"
+    ],
+    "explicacao": "A âncora Danforth, leve e com unhas largas, é a mais comum em embarcações de esporte e recreio.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "man-010",
+    "tema": "manobra",
+    "pergunta": "Quantidade mínima de amarra a largar num fundeio normal:",
+    "correta": "3 vezes a profundidade local",
+    "erradas": [
+      "1 vez a profundidade local",
+      "2 vezes a profundidade local",
+      "10 vezes a profundidade local",
+      "Igual ao comprimento da embarcação"
+    ],
+    "explicacao": "Num fundeio normal, larga-se no mínimo 3 vezes a profundidade local em amarra.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "man-011",
+    "tema": "manobra",
+    "pergunta": "Quantidade de amarra com mau tempo ou fundeio demorado:",
+    "correta": "5 vezes a profundidade local",
+    "erradas": [
+      "2 vezes a profundidade local",
+      "3 vezes a profundidade local",
+      "1 vez a profundidade local",
+      "Metade da profundidade local"
+    ],
+    "explicacao": "Com mau tempo ou fundeio longo, aumenta-se para 5 vezes a profundidade local.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "man-012",
+    "tema": "manobra",
+    "pergunta": "Para que serve a bóia de arinque?",
+    "correta": "Marcar onde está a âncora no fundo",
+    "erradas": [
+      "Marcar a entrada do canal de acesso",
+      "Socorrer uma pessoa que caiu na água",
+      "Indicar uma área de recreação",
+      "Medir a velocidade da corrente"
+    ],
+    "explicacao": "A bóia de arinque fica presa à âncora por um cabo e mostra na superfície onde a âncora está. Ajuda a soltá-la se ficar presa.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "man-013",
+    "tema": "manobra",
+    "pergunta": "O que é tença?",
+    "correta": "O tipo (qualidade) do fundo",
+    "erradas": [
+      "Um tipo de nó usado para amarração",
+      "A parte superior do leme (cabeça)",
+      "A distância da embarcação até a margem",
+      "O peso mínimo exigido para a âncora"
+    ],
+    "explicacao": "Tença é a qualidade do fundo (areia, lama, pedra): diz se a âncora vai \"unhar\" bem.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "man-014",
+    "tema": "manobra",
+    "pergunta": "Ao fundear ou suspender, o que se deve observar?",
+    "correta": {
+      "itens": [
+        "vento",
+        "corrente",
+        "maré"
+      ]
+    },
+    "erradas": [
+      "Apenas a hora do dia e a luminosidade",
+      "Somente a profundidade indicada na carta",
+      "Apenas a posição do sol em relação à proa",
+      "Somente a temperatura e a cor da água"
+    ],
+    "explicacao": "Ao fundear ou suspender, observe vento, corrente e maré e alinhe a embarcação ao que estiver mais forte.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "man-015",
+    "tema": "manobra",
+    "pergunta": "Como atracar, em geral?",
+    "correta": "A cerca de 45º do cais, passando o cabo de proa e com leme oposto ao cais",
+    "erradas": [
+      "Aproximar-se a 90º do cais em alta velocidade e dar máquina atrás em cima dele",
+      "Aproximar-se de ré, com o leme para o bordo do cais, passando o cabo de popa",
+      "Aproximar-se paralelo ao cais com máquina toda adiante até encostar",
+      "Desligar o motor longe do cais e deixar a embarcação derivar até ele"
+    ],
+    "explicacao": "Aproxime-se a uns 45º do cais, passe logo o cabo de proa e ponha o leme para o bordo contrário ao cais: assim a popa encosta.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "man-016",
+    "tema": "manobra",
+    "pergunta": "Cabos principais de amarração:",
+    "correta": {
+      "itens": [
+        "lançantes",
+        "espringues",
+        "traveses"
+      ]
+    },
+    "erradas": [
+      {
+        "itens": [
+          "amarras",
+          "arinques",
+          "retinidas"
+        ]
+      },
+      {
+        "itens": [
+          "escotas",
+          "adriças",
+          "brandais"
+        ]
+      },
+      {
+        "itens": [
+          "correntes",
+          "manilhas",
+          "grilhões"
+        ]
+      },
+      {
+        "itens": [
+          "defensas",
+          "croques",
+          "remos"
+        ]
+      }
+    ],
+    "explicacao": "Os cabos de amarração são os lançantes (proa e popa), os espringues (cruzados) e os traveses (perpendiculares ao cais).",
+    "fonte": "Dicas – suportelan.com.br",
+    "tags": [
+      "marinharia"
+    ]
+  },
+  {
+    "id": "man-017",
+    "tema": "manobra",
+    "pergunta": "O que é o través (espia)?",
+    "correta": "Espia perpendicular ao cais",
+    "erradas": [
+      "Espia que sai da proa para vante",
+      "Espia que sai da popa para ré",
+      "Corrente que liga a âncora",
+      "Cabo usado para rebocar"
+    ],
+    "explicacao": "O través é a espia que sai perpendicular ao cais e segura a embarcação encostada.",
+    "fonte": "Dicas – suportelan.com.br",
+    "tags": [
+      "marinharia"
+    ]
+  },
+  {
+    "id": "man-018",
+    "tema": "manobra",
+    "pergunta": "Havendo correnteza no local, como atracar?",
+    "correta": "Contra a correnteza",
+    "erradas": [
+      "A favor da correnteza",
+      "Perpendicular à correnteza",
+      "De ré, a favor da correnteza",
+      "Esperar a correnteza parar"
+    ],
+    "explicacao": "Atracar contra a correnteza dá mais controle: a corrente freia a embarcação e ajuda a governar.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "man-019",
+    "tema": "manobra",
+    "pergunta": "Como apanhar uma bóia para amarrar a embarcação?",
+    "correta": "Aproado a ela, com pouco seguimento",
+    "erradas": [
+      "De popa, com máquina toda atrás",
+      "Em alta velocidade, pelo través",
+      "Com o vento e a corrente pela popa",
+      "Com o motor desligado, à deriva"
+    ],
+    "explicacao": "Apanha-se a bóia aproado a ela e com pouco seguimento, para dar tempo de passar o cabo sem passar por cima dela.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "man-020",
+    "tema": "manobra",
+    "pergunta": "Dois hélices, um dando atrás e outro adiante com a mesma rotação: a proa gira para:",
+    "correta": "O bordo do hélice que dá atrás",
+    "erradas": [
+      "O bordo do hélice que dá adiante",
+      "Não gira: segue em linha reta",
+      "Sempre para boreste",
+      "Sempre para bombordo"
+    ],
+    "explicacao": "Com um hélice dando atrás e o outro adiante, a embarcação gira no lugar, com a proa indo para o bordo do hélice que dá atrás.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "man-021",
+    "tema": "manobra",
+    "pergunta": "Hélice de passo direito, leme a meio, partindo do repouso, marcha avante: a proa guina para:",
+    "correta": "Bombordo, lentamente",
+    "erradas": [
+      "Boreste, rapidamente",
+      "Boreste, lentamente",
+      "Não guina",
+      "Depende só do vento"
+    ],
+    "explicacao": "Com hélice de passo direito, saindo do repouso em marcha avante, a popa vai para boreste e a proa cai lentamente para bombordo.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "man-022",
+    "tema": "manobra",
+    "pergunta": "Hélice de passo direito, leme a meio, partindo do repouso, marcha a ré: a proa guina para:",
+    "correta": "Boreste",
+    "erradas": [
+      "Bombordo",
+      "Não guina",
+      "Primeiro bombordo, depois boreste",
+      "Depende só do vento"
+    ],
+    "explicacao": "Com hélice de passo direito em marcha a ré, a popa vai para bombordo e a proa cai para boreste.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "man-023",
+    "tema": "manobra",
+    "pergunta": "Para suspender com a amarra tesada para vante, deve-se:",
+    "correta": "Recolher a âncora com máquina devagar adiante",
+    "erradas": [
+      "Dar máquina toda atrás e puxar a amarra com força",
+      "Soltar mais amarra",
+      "Desligar o motor e puxar à mão com força",
+      "Dar máquina toda adiante"
+    ],
+    "explicacao": "Com a amarra esticada para vante, dê máquina devagar adiante enquanto recolhe. Assim se tira o esforço da amarra e do guincho.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "man-024",
+    "tema": "manobra",
+    "pergunta": "O que é fundear?",
+    "correta": "Parar a embarcação presa a uma âncora no fundo",
+    "erradas": [
+      "Amarrar a embarcação ao cais com espias",
+      "Encalhar a embarcação de propósito na praia",
+      "Rebocar outra embarcação até o porto",
+      "Retirar a âncora do fundo para sair"
+    ],
+    "explicacao": "Fundear é parar a embarcação presa a uma âncora no fundo. Atracar é prender ao cais.",
+    "fonte": "Dicas – suportelan.com.br"
+  }
+]

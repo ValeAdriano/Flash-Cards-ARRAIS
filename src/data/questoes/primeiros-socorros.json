@@ -1,0 +1,294 @@
+[
+  {
+    "id": "pso-001",
+    "tema": "primeiros_socorros",
+    "pergunta": "No socorro de vítimas com queimaduras NÃO se deve:",
+    "correta": "Desgrudar o tecido da queimadura",
+    "erradas": [
+      "Nenhuma das alternativas",
+      "Resfriar o local com água corrente",
+      "Colocar gaze úmida após o local ter resfriado e a dor ter diminuído",
+      "Fazer um curativo com compressa limpa"
+    ],
+    "explicacao": "Nunca arranque o tecido grudado na queimadura: isso arranca a pele e aumenta a lesão e a infecção.",
+    "fonte": "Simulado 2 – suportelan.com.br"
+  },
+  {
+    "id": "pso-002",
+    "tema": "primeiros_socorros",
+    "pergunta": "Em caso de hipotermia, após os primeiros socorros, devemos deixar o paciente na posição de restabelecimento, que é:",
+    "correta": "Deitado em decúbito ventral, levemente inclinado para o lado",
+    "erradas": [
+      "Deitado em decúbito dorsal",
+      "Sentado, com a cabeça ereta e bem mais alta que o resto do corpo",
+      "Deitado de lado, com a cabeça mais baixa que o corpo",
+      "À vontade, na posição que achar mais confortável"
+    ],
+    "explicacao": "Na hipotermia, depois dos primeiros socorros, deite a vítima de lado (posição lateral de segurança), protegida do frio.",
+    "fonte": "Simulado 2 – suportelan.com.br"
+  },
+  {
+    "id": "pso-003",
+    "tema": "primeiros_socorros",
+    "pergunta": "O que vem a ser hemorragia?",
+    "correta": "A grande perda de sangue",
+    "erradas": [
+      "O aparecimento de bolhas",
+      "A queda da pressão arterial",
+      "A ruptura da pele",
+      "O desmaio temporário"
+    ],
+    "explicacao": "Hemorragia é a perda de grande quantidade de sangue.",
+    "fonte": "Simulado 2 – suportelan.com.br"
+  },
+  {
+    "id": "pso-004",
+    "tema": "primeiros_socorros",
+    "pergunta": "Para estancarmos uma hemorragia devemos:",
+    "correta": "Pressionar o local com um pano grosso",
+    "erradas": [
+      "Abaixar a parte do corpo ferida",
+      "Cobri-la com panos limpos",
+      "Preparar uma tala",
+      "Colocar água morna sobre o ferimento"
+    ],
+    "explicacao": "Para estancar hemorragia, faça compressão direta no ferimento com um pano grosso e limpo.",
+    "fonte": "Simulado 2 – suportelan.com.br"
+  },
+  {
+    "id": "pso-005",
+    "tema": "primeiros_socorros",
+    "pergunta": "A condição na qual o corpo humano perde calor mais rapidamente do que pode produzir chama-se:",
+    "correta": "Hipotermia",
+    "erradas": [
+      "Hemorragia",
+      "Choque",
+      "Hiperglicemia",
+      "Insolação"
+    ],
+    "explicacao": "Hipotermia é quando o corpo perde calor mais rápido do que produz, e a temperatura cai abaixo de 35 ºC.",
+    "fonte": "Simulado 3 – suportelan.com.br",
+    "tags": [
+      "sobrevivencia"
+    ]
+  },
+  {
+    "id": "pso-006",
+    "tema": "primeiros_socorros",
+    "pergunta": "Na intoxicação por gases, a pele assume a cor:",
+    "correta": "Azulada",
+    "erradas": [
+      "Avermelhada",
+      "Acinzentada",
+      "Amarelada",
+      "Esverdeada"
+    ],
+    "explicacao": "Na intoxicação por gases falta oxigênio no sangue, e pele e lábios ficam azulados (cianose).",
+    "fonte": "Simulado 4 – suportelan.com.br"
+  },
+  {
+    "id": "pso-007",
+    "tema": "primeiros_socorros",
+    "pergunta": "RCP em adulto: relação compressões/ventilações e frequência:",
+    "correta": "30 compressões para 2 ventilações, 100 a 120 compressões por minuto",
+    "erradas": [
+      "15 compressões para 1 ventilação, cerca de 60 compressões por minuto",
+      "8 compressões para 1 ventilação, cerca de 69 compressões por minuto",
+      "5 compressões para 1 ventilação, cerca de 40 compressões por minuto",
+      "50 compressões para 5 ventilações, cerca de 200 compressões por minuto"
+    ],
+    "explicacao": "RCP em adulto: 30 compressões para 2 ventilações, ritmo de 100 a 120 compressões por minuto.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "pso-008",
+    "tema": "primeiros_socorros",
+    "pergunta": "Profundidade da compressão torácica em adulto:",
+    "correta": "Cerca de 5 cm, no centro do peito (esterno)",
+    "erradas": [
+      "Cerca de 1 cm, no abdômen",
+      "Cerca de 10 cm, na base do pescoço",
+      "Cerca de 2 cm, na lateral do tórax",
+      "O máximo possível, sobre as costelas"
+    ],
+    "explicacao": "Comprima cerca de 5 cm no centro do peito (metade inferior do esterno), deixando o tórax voltar entre as compressões.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "pso-009",
+    "tema": "primeiros_socorros",
+    "pergunta": "Em quanto tempo deve começar o atendimento de uma parada cardiorrespiratória?",
+    "correta": "No máximo em 4 minutos",
+    "erradas": [
+      "Em até 30 minutos",
+      "Em até 1 hora",
+      "Só após a chegada do médico",
+      "Em até 15 minutos"
+    ],
+    "explicacao": "Sem circulação, o cérebro começa a sofrer lesões em cerca de 4 minutos: o atendimento tem que começar antes disso.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "pso-010",
+    "tema": "primeiros_socorros",
+    "pergunta": "Quando se pode parar a RCP?",
+    "correta": [
+      "Com socorro especializado, ordem médica, exaustão ou sinais de vida",
+      "Com sinais de vida, ordem médica, socorro especializado ou exaustão"
+    ],
+    "erradas": [
+      "Após 1 minuto de manobras sem nenhuma resposta da vítima no local",
+      "Assim que a vítima for colocada em posição lateral",
+      "Sempre que o socorrista ficar em dúvida sobre a técnica",
+      "Logo após as 5 primeiras compressões no tórax"
+    ],
+    "explicacao": "Só pare a RCP quando o socorro especializado assumir, por ordem médica, por exaustão ou se a vítima der sinais de vida.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "pso-011",
+    "tema": "primeiros_socorros",
+    "pergunta": "Antes da respiração boca a boca, o que fazer?",
+    "correta": "Desobstruir a boca e inclinar a cabeça para trás",
+    "erradas": [
+      "Dar um pouco de água para a vítima beber",
+      "Sentar a vítima com a cabeça inclinada para frente",
+      "Aplicar um torniquete no braço da vítima",
+      "Esperar alguns minutos até a vítima acordar"
+    ],
+    "explicacao": "Antes de ventilar, retire o que estiver obstruindo a boca e incline a cabeça para trás para abrir as vias aéreas.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "pso-012",
+    "tema": "primeiros_socorros",
+    "pergunta": "Como afastar uma vítima de choque elétrico?",
+    "correta": "Com material não condutor, como madeira seca",
+    "erradas": [
+      "Puxando a vítima pela mão, bem rápido",
+      "Empurrando a vítima com uma barra de metal",
+      "Jogando bastante água sobre a vítima",
+      "Usando um pano molhado para puxá-la"
+    ],
+    "explicacao": "Afaste a vítima da corrente com material que não conduz eletricidade (madeira seca, borracha), nunca com metal ou as mãos.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "pso-013",
+    "tema": "primeiros_socorros",
+    "pergunta": "Vítima com fratura e risco de incêndio ou explosão por perto: o que fazer primeiro?",
+    "correta": "Remover a vítima do local de risco",
+    "erradas": [
+      "Imobilizar a fratura antes de tudo",
+      "Esperar o resgate sem mexer na vítima",
+      "Dar água à vítima",
+      "Fazer RCP imediatamente"
+    ],
+    "explicacao": "Havendo risco de fogo ou explosão, primeiro tire a vítima do local; a imobilização vem depois.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "pso-014",
+    "tema": "primeiros_socorros",
+    "pergunta": "Para que serve a tala?",
+    "correta": "Imobilizar ossos fraturados",
+    "erradas": [
+      "Estancar hemorragias",
+      "Fazer respiração artificial",
+      "Aquecer vítimas de hipotermia",
+      "Limpar queimaduras"
+    ],
+    "explicacao": "A tala imobiliza o osso quebrado e evita que a lesão piore.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "pso-015",
+    "tema": "primeiros_socorros",
+    "pergunta": "Bolhas de queimadura devem ser furadas?",
+    "correta": "Não, elas protegem contra bactérias",
+    "erradas": [
+      "Sim, para aliviar a dor da vítima",
+      "Sim, sempre com agulha esterilizada",
+      "Sim, e depois passar pasta de dente",
+      "Só se forem maiores que uma moeda"
+    ],
+    "explicacao": "As bolhas protegem a pele queimada contra infecção. Não fure.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "pso-016",
+    "tema": "primeiros_socorros",
+    "pergunta": "Em grandes queimaduras, o que fazer com a roupa grudada na pele?",
+    "correta": "Não retirar",
+    "erradas": [
+      "Arrancar rapidamente",
+      "Cortar e puxar junto com a pele",
+      "Molhar com álcool e retirar",
+      "Queimar o tecido restante"
+    ],
+    "explicacao": "Em grandes queimaduras, não arranque a roupa grudada; só retire o que sai sem resistência.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "pso-017",
+    "tema": "primeiros_socorros",
+    "pergunta": "Cuidados com vítima de grande hemorragia:",
+    "correta": "Não dar líquidos se inconsciente e mantê-la aquecida",
+    "erradas": [
+      "Dar bastante água e deixá-la sem roupas para refrescar",
+      "Fazê-la caminhar um pouco para ativar a circulação",
+      "Dar bebida alcoólica para aquecê-la por dentro",
+      "Colocá-la sentada ao sol até o resgate chegar"
+    ],
+    "explicacao": "Vítima de grande hemorragia: não dê líquidos se estiver inconsciente (risco de engasgo) e mantenha-a aquecida para evitar choque.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "pso-018",
+    "tema": "primeiros_socorros",
+    "pergunta": "Para que serve o torniquete?",
+    "correta": "Estancar hemorragias muito graves",
+    "erradas": [
+      "Imobilizar fraturas de braço e de perna",
+      "Tratar queimaduras leves nas mãos",
+      "Aquecer a vítima de hipotermia",
+      "Desobstruir as vias aéreas da vítima"
+    ],
+    "explicacao": "Torniquete é o último recurso, só para hemorragias muito graves que a compressão não controla.",
+    "fonte": "Dicas – suportelan.com.br"
+  },
+  {
+    "id": "pso-019",
+    "tema": "primeiros_socorros",
+    "pergunta": "Consequência imediata da insolação:",
+    "correta": "Elevação da temperatura corporal",
+    "erradas": [
+      "Queda da temperatura corporal",
+      "Hemorragia",
+      "Fratura",
+      "Pele azulada"
+    ],
+    "explicacao": "Na insolação, o corpo não consegue eliminar calor e a temperatura sobe.",
+    "fonte": "Dicas – suportelan.com.br",
+    "tags": [
+      "sobrevivencia"
+    ]
+  },
+  {
+    "id": "pso-020",
+    "tema": "primeiros_socorros",
+    "pergunta": "Tratamento da insolação:",
+    "correta": "Tirar do sol, repouso e resfriar o corpo",
+    "erradas": [
+      "Manter a vítima ao sol e dar bebida alcoólica",
+      "Fazer exercícios para a vítima suar bastante",
+      "Cobrir a vítima com cobertor grosso ao sol",
+      "Aplicar um torniquete e manter a vítima em pé"
+    ],
+    "explicacao": "Na insolação: tire a pessoa do sol, deixe em repouso e resfrie o corpo.",
+    "fonte": "Dicas – suportelan.com.br",
+    "tags": [
+      "sobrevivencia"
+    ]
+  }
+]
