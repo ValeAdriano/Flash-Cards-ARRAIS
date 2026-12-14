@@ -2,6 +2,8 @@ import { useRef, useState } from 'react'
 import { PROBLEMAS, QUESTOES } from '../data/carregar'
 import { exportarDados, importarDados } from '../lib/armazenamento'
 import { CONFIG_PADRAO, intervaloMaximoEfetivo } from '../lib/srs'
+import { recomendarNovos } from '../lib/recomendacao'
+import { diarioDeHoje } from '../state/loja'
 import { navegar } from '../rotas'
 import { useLoja } from '../state/loja'
 import type { Config } from '../types'
@@ -40,6 +42,8 @@ export default function Ajustes() {
   const [passosTxt, setPassosTxt] = useState(listaParaTexto(c.passosAprendizado))
   const [passosReTxt, setPassosReTxt] = useState(listaParaTexto(c.passosReaprendizado))
   const arquivo = useRef<HTMLInputElement>(null)
+  const rec = recomendarNovos(QUESTOES, dados.cards, c, diarioDeHoje(dados, Date.now()), Date.now())
+  const novosValor = c.novosAuto && rec ? rec.porDia : c.novosPorDia
 
   const exportar = () => {
     const blob = new Blob([exportarDados(dados)], { type: 'application/json' })
@@ -98,7 +102,25 @@ export default function Ajustes() {
 
         <section className="painel">
           <h2>Estudo diário</h2>
-          <CampoNumero rotulo="Novos por dia" dica="Prova em poucos dias? Use 80–100." valor={c.novosPorDia} min={0} max={9999} aoMudar={(n) => set({ novosPorDia: n })} />
+          <CampoNumero
+            rotulo="Novos por dia"
+            dica={
+              rec
+                ? c.novosAuto
+                  ? `Automático: ${rec.porDia}/dia para ver as ${rec.faltam} que faltam em ${rec.dias} ${rec.dias === 1 ? 'dia' : 'dias'}. Digite outro número se quiser.`
+                  : `Você escolheu este número. Recomendado: ${rec.porDia}/dia (${rec.faltam} faltando, ${rec.dias} ${rec.dias === 1 ? 'dia' : 'dias'}).`
+                : 'Defina a data da prova para receber uma recomendação.'
+            }
+            valor={novosValor}
+            min={0}
+            max={9999}
+            aoMudar={(n) => set({ novosPorDia: n, novosAuto: false })}
+          />
+          {rec && !c.novosAuto && (
+            <button className="btn btn-p" onClick={() => set({ novosAuto: true })}>
+              Usar a recomendação ({rec.porDia}/dia)
+            </button>
+          )}
           <CampoNumero rotulo="Máximo de revisões por dia" valor={c.revisoesPorDia} min={0} max={9999} aoMudar={(n) => set({ revisoesPorDia: n })} />
           <label className="campo-linha">
             <span>Ordem dos novos</span>

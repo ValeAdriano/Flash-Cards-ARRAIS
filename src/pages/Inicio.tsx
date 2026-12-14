@@ -3,6 +3,7 @@ import { PROBLEMAS, QUESTOES } from '../data/carregar'
 import { TEMAS } from '../data/temas'
 import { diasAte, inicioDoDia } from '../lib/datas'
 import { contarHoje } from '../lib/fila'
+import { configEfetiva, recomendarNovos } from '../lib/recomendacao'
 import { dominado } from '../lib/srs'
 import { navegar } from '../rotas'
 import { diarioDeHoje, useLoja } from '../state/loja'
@@ -12,7 +13,9 @@ export default function Inicio() {
   const { dados, agora } = useLoja()
   const { cards, config } = dados
   const diario = diarioDeHoje(dados, agora)
-  const hoje = contarHoje({ questoes: QUESTOES, cards, cfg: config, diario, agora, temas: config.temasEstudo })
+  const rec = recomendarNovos(QUESTOES, cards, config, diario, agora)
+  const cfgDia = configEfetiva(config, rec)
+  const hoje = contarHoje({ questoes: QUESTOES, cards, cfg: cfgDia, diario, agora, temas: config.temasEstudo })
   const totalHoje = hoje.novos + hoje.aprendendo + hoje.revisar
   const dias = diasAte(config.dataProva, agora)
 
@@ -78,6 +81,16 @@ export default function Inicio() {
           <button className="btn btn-primario btn-grande" onClick={() => navegar('/estudar')}>
             {totalHoje > 0 ? 'Estudar agora' : 'Ver estudo de hoje'}
           </button>
+          {rec && rec.faltam > 0 && (
+            <p className="meta-dia">
+              Meta de hoje: <b>{Math.min(diario.novos, cfgDia.novosPorDia)}/{cfgDia.novosPorDia}</b> novos
+              {config.novosAuto ? (
+                <> · recomendado para ver as {rec.faltam} questões que faltam em {rec.dias} {rec.dias === 1 ? 'dia' : 'dias'}</>
+              ) : (
+                <> · você escolheu {config.novosPorDia}/dia; o recomendado é {rec.porDia}/dia</>
+              )}
+            </p>
+          )}
           <p className="legenda">
             <span className="c-novo">●</span> novos <span className="c-aprend">●</span> aprendendo <span className="c-rev">●</span> revisar
           </p>

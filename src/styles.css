@@ -326,3 +326,6 @@ input[type='date'].campo { width: auto; }
   .pagina { padding-top: 22px; }
   .grade-2 { grid-template-columns: repeat(4, 1fr); }
 }
+
+.meta-dia { margin: 0; font-size: 0.85rem; color: var(--sutil); text-align: center; }
+.meta-dia b { color: var(--texto); }

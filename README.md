@@ -106,7 +106,8 @@ Para criar um **tema novo**, adicione uma linha em `src/data/temas.ts` (id, nome
 - **Errei** numa revisão = lapso: facilidade cai 20% e o card volta a ser reaprendido.
 - Cada botão mostra quando o card volta. O dia vira às 4h.
 - **Ajustado à data da prova:** nenhum card fica mais que metade dos dias até a prova sem voltar (mínimo 1 dia). Com a prova em 3 dias, "Fácil" e "Bom" trazem o card de volta amanhã; com 10 dias, no máximo 5. Cards já agendados para longe também são puxados para dentro do limite. Liga/desliga em Ajustes → Prova.
-- Limites de novos e de revisões por dia (já vem com 90 novos/dia, por causa da prova; mude em Ajustes).
+- **Novos por dia recomendados automaticamente:** com a data da prova definida, o app calcula quantos novos por dia são precisos para ver todo o banco até a véspera (ex.: 372 questões, prova em 3 dias → 125/dia) e usa esse valor. É só uma recomendação: digite outro número em Ajustes e passa a valer o seu; o botão "Usar a recomendação" volta ao automático.
+- Limite de revisões por dia.
 - Errou a alternativa? Só aparece "Continuar" (conta como Errei). Acertou no chute? Toque em "Errei" para rever logo.
 
 ## Aleatoriedade

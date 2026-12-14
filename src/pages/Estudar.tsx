@@ -5,6 +5,7 @@ import { formatarIntervalo } from '../lib/datas'
 import { montarAlternativas } from '../lib/embaralhar'
 import { sacolaDoEstudo } from '../lib/aleatoriedade'
 import { contarHoje, proximoCard } from '../lib/fila'
+import { configEfetiva, recomendarNovos } from '../lib/recomendacao'
 import { estadoNovo, previsaoBotoes } from '../lib/srs'
 import { navegar } from '../rotas'
 import { diarioDeHoje, useLoja } from '../state/loja'
@@ -30,7 +31,8 @@ export default function Estudar() {
   const [buscando, setBuscando] = useState(true)
   const ultimoId = useRef<string | undefined>(undefined)
 
-  const entrada = { questoes: QUESTOES, cards, cfg: config, diario, agora: Date.now(), temas: config.temasEstudo }
+  const cfgDia = configEfetiva(config, recomendarNovos(QUESTOES, cards, config, diario, agora))
+  const entrada = { questoes: QUESTOES, cards, cfg: cfgDia, diario, agora: Date.now(), temas: config.temasEstudo }
   const contagem = contarHoje({ ...entrada, agora })
 
   const carregarProximo = useCallback(() => {
@@ -42,7 +44,7 @@ export default function Estudar() {
     setEscolhida(undefined)
     setBuscando(false)
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [cards, config, diario.novos, diario.revisoes])
+  }, [cards, config, cfgDia.novosPorDia, diario.novos, diario.revisoes])
 
   // Busca o próximo card quando não há nenhum na tela (início, após responder, ao mudar filtros, ou quando vence um em aprendizado).
   useEffect(() => {

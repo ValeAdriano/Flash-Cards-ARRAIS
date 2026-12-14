@@ -4,6 +4,7 @@ import { distribuir, montarTreino, planejarTreino } from './distribuicao'
 import { embaralhar, juntarItens, montarAlternativas, textoDe } from './embaralhar'
 import { contarHoje, proximoCard } from './fila'
 import { DIA, MINUTO, inicioDoDia } from './datas'
+import { configEfetiva, recomendarNovos } from './recomendacao'
 import type { Questao } from '../types'
 
 const cfg = { ...CONFIG_PADRAO }
@@ -153,5 +154,34 @@ describe('intervalos ajustados à data da prova', () => {
     const amanha = agora + DIA
     const fila = contarHoje({ questoes: [q('x', 'a')], cards: { x: antigo }, cfg: c, diario: { dia: '', novos: 0, revisoes: 0 }, agora: amanha })
     expect(fila.revisar).toBe(1)
+  })
+})
+
+describe('recomendação de novos por dia', () => {
+  const qs = [...Array(372)].map((_, i) => q(`n${i}`, 'a'))
+  const base = { ...cfg, dataProva: '2026-12-17', novosAuto: true, novosPorDia: 90 }
+  const zero = { dia: '', novos: 0, revisoes: 0 }
+
+  it('segunda → prova quinta: 3 dias, 372 novos → 125/dia', () => {
+    expect(recomendarNovos(qs, {}, base, zero, agora)).toEqual({ porDia: 125, faltam: 372, dias: 3 })
+  })
+  it('conta os novos já feitos hoje para manter o ritmo do dia', () => {
+    const cards = Object.fromEntries(qs.slice(0, 40).map((x) => [x.id, { ...estadoNovo(0, cfg), fase: 'aprendendo' as const }]))
+    const r = recomendarNovos(qs, cards, base, { ...zero, novos: 40 }, agora)
+    expect(r?.porDia).toBe(125)
+  })
+  it('automático: a fila usa a recomendação; manual: usa o número escolhido', () => {
+    const rec = recomendarNovos(qs, {}, base, zero, agora)
+    expect(configEfetiva(base, rec).novosPorDia).toBe(125)
+    expect(configEfetiva({ ...base, novosAuto: false }, rec).novosPorDia).toBe(90)
+    expect(contarHoje({ questoes: qs, cards: {}, cfg: configEfetiva({ ...base, novosAuto: false, novosPorDia: 300 }, rec), diario: zero, agora }).novos).toBe(300)
+  })
+  it('sem data, ou no dia da prova, não recomenda (vale o número manual)', () => {
+    expect(recomendarNovos(qs, {}, { ...base, dataProva: '' }, zero, agora)).toBeNull()
+    expect(recomendarNovos(qs, {}, { ...base, dataProva: '2026-12-14' }, zero, agora)).toBeNull()
+    expect(configEfetiva(base, null).novosPorDia).toBe(90)
+  })
+  it('na véspera, recomenda todos os que faltam', () => {
+    expect(recomendarNovos(qs.slice(0, 50), {}, { ...base, dataProva: '2026-12-15' }, zero, agora)?.porDia).toBe(50)
   })
 })

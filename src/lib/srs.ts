@@ -11,6 +11,7 @@ import { DIA, MINUTO, diasAte, inicioDiaMais } from './datas'
 
 export const CONFIG_PADRAO: Config = {
   novosPorDia: 20,
+  novosAuto: true,
   revisoesPorDia: 200,
   passosAprendizado: [1, 10],
   passosReaprendizado: [10],
