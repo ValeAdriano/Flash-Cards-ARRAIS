@@ -1,5 +1,6 @@
 import type { Distribuicao, EstadoCard, Origem, Questao } from '../types'
 import { aleatorio, embaralhar } from './embaralhar'
+import { intercalarPorTema } from './aleatoriedade'
 
 /**
  * Divide "total" questões entre os temas, proporcional aos pesos,
@@ -112,7 +113,7 @@ export function montarTreino(
 ): string[] {
   const { porTema } = planejarTreino(questoes, cards, op)
   const pool = filtrarOrigem(questoes, cards, op.origem)
-  const escolhidos: string[] = []
+  const escolhidos: Questao[] = []
   for (const [tema, qtd] of Object.entries(porTema)) {
     let doTema = embaralhar(
       pool.filter((q) => q.tema === tema),
@@ -126,7 +127,8 @@ export function montarTreino(
       }
       doTema = doTema.sort((a, b) => nota(b) - nota(a))
     }
-    escolhidos.push(...doTema.slice(0, qtd).map((q) => q.id))
+    escolhidos.push(...doTema.slice(0, qtd))
   }
-  return embaralhar(escolhidos, rnd)
+  // Ordem final: temas misturados, sem repetir o mesmo tema em sequência.
+  return intercalarPorTema(escolhidos, (q) => q.tema, rnd).map((q) => q.id)
 }

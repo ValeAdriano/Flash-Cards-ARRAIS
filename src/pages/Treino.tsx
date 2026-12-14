@@ -3,6 +3,7 @@ import { QUESTAO_POR_ID, QUESTOES } from '../data/carregar'
 import { TEMAS, temaPorId } from '../data/temas'
 import { filtrarOrigem, montarTreino, planejarTreino } from '../lib/distribuicao'
 import { montarAlternativas } from '../lib/embaralhar'
+import { criarSacola } from '../lib/aleatoriedade'
 import { navegar } from '../rotas'
 import { useLoja } from '../state/loja'
 import type { Distribuicao, Origem, Sessao } from '../types'
@@ -11,6 +12,7 @@ import { Barra, Cabecalho, Segmentado } from '../components/ui'
 const QTDS = [10, 20, 40, 60]
 
 export function criarSessao(ids: string[], tipo: Sessao['tipo'], atualizarSRS: boolean, limiteMs?: number): Sessao {
+  const sacola = criarSacola() // resposta certa distribuída por igual entre A–E nesta sessão
   return {
     tipo,
     inicio: Date.now(),
@@ -18,7 +20,7 @@ export function criarSessao(ids: string[], tipo: Sessao['tipo'], atualizarSRS: b
     atual: 0,
     atualizarSRS,
     terminada: false,
-    itens: ids.map((id) => ({ id, alternativas: montarAlternativas(QUESTAO_POR_ID.get(id)!) })),
+    itens: ids.map((id) => ({ id, alternativas: montarAlternativas(QUESTAO_POR_ID.get(id)!, undefined, sacola) })),
   }
 }
 

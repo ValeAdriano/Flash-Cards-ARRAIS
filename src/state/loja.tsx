@@ -1,8 +1,8 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useReducer, useRef, useState, type ReactNode } from 'react'
 import { QUESTOES } from '../data/carregar'
-import { carregarDados, dadosIniciais, salvarDados } from '../lib/armazenamento'
+import { VERSAO, carregarDados, dadosIniciais, salvarDados } from '../lib/armazenamento'
 import { chaveDia } from '../lib/datas'
-import { embaralhar } from '../lib/embaralhar'
+import { intercalarPorTema } from '../lib/aleatoriedade'
 import { agendar, estadoNovo } from '../lib/srs'
 import type { Config, DadosSalvos, Diario, EstadoCard, Nota, RegistroResposta, ResultadoProva, Sessao } from '../types'
 
@@ -42,10 +42,24 @@ function completarCards(d: DadosSalvos): DadosSalvos {
   if (!faltando.length) return d
   const cards = { ...d.cards }
   const base = Object.values(cards).reduce((m, c) => Math.max(m, c.ordem), 0)
-  embaralhar(faltando).forEach((q, i) => {
+  intercalarPorTema(faltando, (q) => q.tema).forEach((q, i) => {
     cards[q.id] = estadoNovo(base + i + 1, d.config)
   })
   return { ...d, cards }
+}
+
+/** Nova ordem para os cards novos: aleatória e intercalada por tema. */
+function reordenarNovos(cards: Record<string, EstadoCard>): Record<string, EstadoCard> {
+  const novos = QUESTOES.filter((q) => cards[q.id]?.fase === 'novo')
+  const r = { ...cards }
+  intercalarPorTema(novos, (q) => q.tema).forEach((q, i) => (r[q.id] = { ...r[q.id], ordem: i }))
+  return r
+}
+
+/** Atualiza dados salvos por versões antigas do app. */
+function migrar(d: DadosSalvos): DadosSalvos {
+  if (d.versao < 2) d = { ...d, cards: reordenarNovos(d.cards) } // v2: fila de novos intercalada por tema
+  return { ...d, versao: VERSAO }
 }
 
 /** Zera os contadores quando vira o dia de estudo. */
@@ -128,16 +142,14 @@ function reducer(s: Estado, a: Acao): Estado {
       return { ...s, dados: { ...d, historico: [...d.historico, a.resultado].slice(-200) } }
     case 'reembaralharNovos': {
       const cards = { ...d.cards }
-      const novos = Object.keys(cards).filter((id) => cards[id].fase === 'novo')
-      embaralhar(novos).forEach((id, i) => (cards[id] = { ...cards[id], ordem: i }))
-      return { ...s, dados: { ...d, cards } }
+      return { ...s, dados: { ...d, cards: reordenarNovos(cards) } }
     }
     case 'ampliarNovosHoje': {
       const di = diarioDeHoje(d, a.agora)
       return { ...s, dados: { ...d, diario: { ...di, novos: di.novos - a.qtd } } }
     }
     case 'substituir':
-      return { dados: completarCards(a.dados), pilhaDesfazer: [] }
+      return { dados: migrar(completarCards(a.dados)), pilhaDesfazer: [] }
     case 'apagarTudo':
       return { dados: completarCards({ ...dadosIniciais(), config: d.config }), pilhaDesfazer: [] }
   }
@@ -155,7 +167,7 @@ const Contexto = createContext<Loja | null>(null)
 
 export function ProvedorLoja({ children }: { children: ReactNode }) {
   const [estado, despachar] = useReducer(reducer, undefined, () => ({
-    dados: completarCards(carregarDados()),
+    dados: migrar(completarCards(carregarDados())),
     pilhaDesfazer: [],
   }))
   const [erroSalvar, setErroSalvar] = useState(false)

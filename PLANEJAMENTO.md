@@ -140,6 +140,45 @@ Também são salvos: configurações, contadores do dia, registro de respostas (
 - Tema claro, escuro ou automático.
 - Backup: exportar e importar o progresso em `.json`; reembaralhar novos; apagar progresso.
 
+## 4.7 Algoritmo de aleatoriedade e distribuição
+
+Só embaralhar não basta para estudar: forma blocos do mesmo tema e a resposta certa pode cair várias vezes na mesma letra (o cérebro passa a "chutar a letra"). O app usa três regras simples (`src/lib/aleatoriedade.ts`):
+
+**1. Intercalar por tema (ordem das perguntas)**
+
+```
+separe as questões por tema e embaralhe cada grupo
+enquanto houver questões:
+    se um tema tem mais questões restantes que todos os outros juntos
+        e não foi o anterior → escolha esse tema (regra de segurança)
+    senão → sorteie um tema diferente do anterior,
+            com chance proporcional às questões que ele ainda tem
+    tire uma questão desse tema
+```
+
+Resultado: a proporção de cada tema é mantida e nunca saem duas do mesmo tema seguidas (quando isso é possível).
+
+**2. Sacola de posições (ordem das alternativas)**
+
+```
+sacola = [A, B, C, D, E] embaralhada
+para cada questão:
+    se a sacola esvaziou → encha e embaralhe de novo
+                          (sem começar pela mesma letra que acabou de sair)
+    posição da certa = tire uma letra da sacola
+    embaralhe as erradas e coloque-as nas outras posições
+```
+
+Resultado: a cada 5 questões a certa passa uma vez por cada letra, e nunca repete a letra em sequência.
+
+**3. Fila de novos intercalada (estudo diário)**
+
+A ordem dos cards novos é gerada com a regra 1, e na hora de escolher o próximo novo o estudo prefere um tema diferente do card anterior.
+
+**Distribuição entre temas** (`src/lib/distribuicao.ts`): divide N questões pelos temas pelo método do maior resto (proporcional, igual ou com peso maior para a taxa de erro), sem passar do que cada tema tem; a sobra vai para os temas que ainda têm questões.
+
+Verificado com o banco real: num treino de 40, zero temas repetidos em sequência e a certa exatamente 8 vezes em cada letra.
+
 ## 5. Como adicionar perguntas
 
 1. Abra (ou crie) um arquivo em `src/data/questoes/`, por exemplo `extras.json`, com uma lista de questões no formato da seção 3.

@@ -3,6 +3,7 @@ import { QUESTAO_POR_ID, QUESTOES } from '../data/carregar'
 import { TEMAS } from '../data/temas'
 import { formatarIntervalo } from '../lib/datas'
 import { montarAlternativas } from '../lib/embaralhar'
+import { sacolaDoEstudo } from '../lib/aleatoriedade'
 import { contarHoje, proximoCard } from '../lib/fila'
 import { estadoNovo, previsaoBotoes } from '../lib/srs'
 import { navegar } from '../rotas'
@@ -36,7 +37,7 @@ export default function Estudar() {
     const prox = proximoCard({ ...entrada, agora: Date.now() }, undefined, ultimoId.current)
     if (prox.id) {
       const q = QUESTAO_POR_ID.get(prox.id)!
-      setAtual({ id: prox.id, alternativas: montarAlternativas(q), inicio: Date.now() })
+      setAtual({ id: prox.id, alternativas: montarAlternativas(q, undefined, sacolaDoEstudo), inicio: Date.now() })
     } else setAtual(null)
     setEscolhida(undefined)
     setBuscando(false)

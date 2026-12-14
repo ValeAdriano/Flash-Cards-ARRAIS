@@ -105,6 +105,14 @@ Para criar um **tema novo**, adicione uma linha em `src/data/temas.ts` (id, nome
 - Limites de novos e de revisões por dia (já vem com 90 novos/dia, por causa da prova; mude em Ajustes).
 - Errou a alternativa? Só aparece "Continuar" (conta como Errei). Acertou no chute? Toque em "Errei" para rever logo.
 
+## Aleatoriedade
+
+- **Perguntas:** intercaladas por tema (nunca duas do mesmo tema seguidas, mantendo a proporção).
+- **Alternativas:** "sacola de posições": a cada 5 questões, a resposta certa passa uma vez por A, B, C, D e E, sem repetir a mesma letra seguida.
+- **Novos no estudo:** fila intercalada por tema.
+
+Detalhes e pseudocódigo em [`PLANEJAMENTO.md`](PLANEJAMENTO.md#47-algoritmo-de-aleatoriedade-e-distribuição).
+
 ## Onde fica cada coisa
 
 ```
@@ -114,6 +122,7 @@ src/lib/srs.ts             agendador de repetição espaçada
 src/lib/fila.ts            fila de estudo do dia
 src/lib/distribuicao.ts    divisão das questões por tema (treino e prova)
 src/lib/embaralhar.ts      embaralhamento de questões e alternativas
+src/lib/aleatoriedade.ts   intercalar por tema e sacola de posições
 src/lib/armazenamento.ts   localStorage e backup
 src/state/loja.tsx         estado global
 src/pages/                 telas

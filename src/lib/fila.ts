@@ -29,7 +29,7 @@ interface Entrada {
 function candidatos({ questoes, cards, cfg, agora, temas }: Entrada) {
   const filtro = temas && temas.length ? new Set(temas) : null
   const fim = fimDoDia(agora, cfg.horaVirada)
-  const novos: { id: string; ordem: number }[] = []
+  const novos: { id: string; ordem: number; tema: string }[] = []
   const aprendendo: { id: string; vence: number }[] = []
   const revisar: { id: string; vence: number }[] = []
   questoes.forEach((q, indice) => {
@@ -37,7 +37,7 @@ function candidatos({ questoes, cards, cfg, agora, temas }: Entrada) {
     const e = cards[q.id]
     if (e?.suspenso) return
     if (!e || e.fase === 'novo') {
-      novos.push({ id: q.id, ordem: cfg.ordemNovos === 'aleatoria' && e ? e.ordem : indice })
+      novos.push({ id: q.id, ordem: cfg.ordemNovos === 'aleatoria' && e ? e.ordem : indice, tema: q.tema })
     } else if (e.fase === 'aprendendo' || e.fase === 'reaprendendo') {
       if (e.vence < fim) aprendendo.push({ id: q.id, vence: e.vence })
     } else {
@@ -94,7 +94,11 @@ export function proximoCard(entrada: Entrada, rnd: () => number = aleatorio, evi
       const qRevs = Math.min(revs.length, r.revisoes)
       usarNovo = rnd() < qNovos / (qNovos + qRevs)
     }
-    return { id: usarNovo ? novos[0].id : revs[0].id }
+    if (!usarNovo) return { id: revs[0].id }
+    // Entre os próximos novos, prefere um de tema diferente do card anterior.
+    const temaAnterior = evitar ? entrada.questoes.find((q) => q.id === evitar)?.tema : undefined
+    const novo = novos.slice(0, 8).find((x) => x.tema !== temaAnterior) ?? novos[0]
+    return { id: novo.id }
   }
 
   // 3) Aprendizado que vence em breve: adianta (como o "aprender adiantado" do Anki).

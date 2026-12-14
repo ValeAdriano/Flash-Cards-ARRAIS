@@ -2,7 +2,7 @@ import type { DadosSalvos } from '../types'
 import { CONFIG_PADRAO } from './srs'
 
 export const CHAVE = 'arrais-flashcards:v1'
-export const VERSAO = 1
+export const VERSAO = 2
 const MAX_REGISTROS = 5000
 
 export function dadosIniciais(): DadosSalvos {
@@ -24,7 +24,7 @@ export function normalizar(bruto: unknown): DadosSalvos {
   if (!bruto || typeof bruto !== 'object') return base
   const d = bruto as Partial<DadosSalvos>
   return {
-    versao: VERSAO,
+    versao: typeof d.versao === 'number' ? d.versao : VERSAO,
     cards: d.cards && typeof d.cards === 'object' ? d.cards : {},
     config: { ...base.config, ...(d.config ?? {}) },
     diario: { ...base.diario, ...(d.diario ?? {}) },

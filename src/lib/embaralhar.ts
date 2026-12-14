@@ -1,4 +1,5 @@
 import type { AlternativaExibida, Questao, TextoAlternativa } from '../types'
+import type { Sacola } from './aleatoriedade'
 
 /** Número aleatório entre 0 e 1, usando crypto quando disponível. */
 export function aleatorio(): number {
@@ -42,11 +43,18 @@ export function textoFixo(t: TextoAlternativa): string {
   return maiuscula(juntarItens(t.itens, t.juntar ?? 'e'))
 }
 
-/** Sorteia o texto de cada alternativa e embaralha a ordem. */
-export function montarAlternativas(q: Questao, rnd: () => number = aleatorio): AlternativaExibida[] {
-  const todas: AlternativaExibida[] = [
-    { texto: textoDe(q.correta, rnd), correta: true, origem: -1 },
-    ...q.erradas.map((e, i) => ({ texto: textoDe(e, rnd), correta: false, origem: i })),
-  ]
-  return embaralhar(todas, rnd)
+/**
+ * Sorteia o texto de cada alternativa e embaralha a ordem.
+ * Com uma "sacola", a posição da certa vem dela (distribuição equilibrada entre A–E);
+ * sem sacola, é um embaralhamento comum.
+ */
+export function montarAlternativas(q: Questao, rnd: () => number = aleatorio, sacola?: Sacola): AlternativaExibida[] {
+  const certa: AlternativaExibida = { texto: textoDe(q.correta, rnd), correta: true, origem: -1 }
+  const erradas = embaralhar(
+    q.erradas.map((e, i) => ({ texto: textoDe(e, rnd), correta: false, origem: i })),
+    rnd,
+  )
+  if (!sacola) return embaralhar([certa, ...erradas], rnd)
+  const pos = sacola.proxima(erradas.length + 1)
+  return [...erradas.slice(0, pos), certa, ...erradas.slice(pos)]
 }
