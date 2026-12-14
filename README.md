@@ -31,6 +31,10 @@ Precisa do Node.js 20 ou mais novo.
 3. A Vercel detecta **Vite** sozinha (build `npm run build`, saída `dist`). Clique em **Deploy**.
 4. A cada `git push`, o site é atualizado.
 
+### Vercel Analytics
+
+O app já usa o `@vercel/analytics` (componente `<Analytics />` em `src/App.tsx`, versão para React/Vite). Ative **Analytics** no painel do projeto na Vercel e publique: as visitas aparecem por tela (`/`, `/estudar`, `/treino`, `/prova`…). Bloqueadores de anúncio podem impedir a contagem.
+
 No celular, abra o site e use **Adicionar à tela inicial** para usar como app (funciona sem internet).
 
 ## Adicionar perguntas

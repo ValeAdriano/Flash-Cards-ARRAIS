@@ -1,5 +1,5 @@
 // Service worker simples: guarda o app para funcionar offline.
-const CACHE = 'arrais-v1'
+const CACHE = 'arrais-v2'
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(['/', '/index.html', '/manifest.webmanifest', '/icon.svg'])))
@@ -15,7 +15,9 @@ self.addEventListener('activate', (e) => {
 
 self.addEventListener('fetch', (e) => {
   const req = e.request
-  if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return
+  const url = new URL(req.url)
+  // Não interfere em requisições de outros sites nem no Vercel Analytics.
+  if (req.method !== 'GET' || url.origin !== location.origin || url.pathname.startsWith('/_vercel/')) return
   // Páginas: rede primeiro (pega versão nova), cache se estiver offline.
   if (req.mode === 'navigate') {
     e.respondWith(

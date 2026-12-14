@@ -1,4 +1,5 @@
 import { useEffect } from 'react'
+import { Analytics } from '@vercel/analytics/react'
 import { useRota, navegar } from './rotas'
 import { useLoja } from './state/loja'
 import { Icone } from './components/ui'
@@ -50,6 +51,8 @@ export default function App() {
 
   return (
     <div className={`app${emProva ? ' sem-abas' : ''}`}>
+      {/* Vercel Web Analytics: conta as visitas por tela (o app navega por "#", então informamos a tela atual). */}
+      <Analytics route={caminho} path={caminho} />
       {pagina}
       {!emProva && (
         <nav className="abas" aria-label="Navegação">
