@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { agendar, estadoNovo, CONFIG_PADRAO, previsaoBotoes } from './srs'
+import { agendar, estadoNovo, CONFIG_PADRAO, previsaoBotoes, intervaloMaximoEfetivo, venceEfetivo } from './srs'
 import { distribuir, montarTreino, planejarTreino } from './distribuicao'
 import { embaralhar, juntarItens, montarAlternativas, textoDe } from './embaralhar'
 import { contarHoje, proximoCard } from './fila'
@@ -115,5 +115,43 @@ describe('alternativas', () => {
     const alts = montarAlternativas(q('z', 'a'))
     expect(alts).toHaveLength(5)
     expect(alts.filter((a) => a.correta)).toHaveLength(1)
+  })
+})
+
+describe('intervalos ajustados à data da prova', () => {
+  // agora = 14/12/2026 10h
+  const comProva = (data: string) => ({ ...cfg, dataProva: data, ajustarAProva: true })
+
+  it('prova em 3 dias: Fácil num card novo volta amanhã (e não em 4 dias)', () => {
+    const c = comProva('2026-12-17')
+    expect(intervaloMaximoEfetivo(c, agora)).toBe(1)
+    const f = agendar(estadoNovo(0, c), 4, agora, c)
+    expect(f.intervalo).toBe(1)
+    expect(f.vence).toBe(inicioDoDia(agora, 4) + DIA)
+    expect(previsaoBotoes(estadoNovo(0, c), agora, c)[4]).toBe(DIA)
+  })
+  it('prova em 3 dias: revisões também voltam no dia seguinte', () => {
+    const c = comProva('2026-12-17')
+    const rev = { ...estadoNovo(0, c), fase: 'revisao' as const, intervalo: 10, vence: agora }
+    expect(agendar(rev, 3, agora, c).intervalo).toBe(1)
+    expect(agendar(rev, 4, agora, c).intervalo).toBe(1)
+  })
+  it('o limite é relativo: 10 dias → 5; 30 dias → 15', () => {
+    expect(intervaloMaximoEfetivo(comProva('2026-12-24'), agora)).toBe(5)
+    expect(intervaloMaximoEfetivo(comProva('2027-01-13'), agora)).toBe(15)
+  })
+  it('sem data, desligado ou no dia da prova: sem limite extra', () => {
+    expect(intervaloMaximoEfetivo({ ...cfg, dataProva: '' }, agora)).toBe(cfg.intervaloMaximo)
+    expect(intervaloMaximoEfetivo({ ...comProva('2026-12-17'), ajustarAProva: false }, agora)).toBe(cfg.intervaloMaximo)
+    expect(intervaloMaximoEfetivo(comProva('2026-12-14'), agora)).toBe(cfg.intervaloMaximo)
+  })
+  it('card já agendado para longe passa a vencer dentro do limite', () => {
+    const c = comProva('2026-12-17')
+    const antigo = { ...estadoNovo(0, c), fase: 'revisao' as const, intervalo: 4, ultimaVez: agora, vence: inicioDoDia(agora, 4) + 4 * DIA }
+    expect(venceEfetivo(antigo, c, agora)).toBe(inicioDoDia(agora, 4) + DIA)
+    // e entra na fila de amanhã
+    const amanha = agora + DIA
+    const fila = contarHoje({ questoes: [q('x', 'a')], cards: { x: antigo }, cfg: c, diario: { dia: '', novos: 0, revisoes: 0 }, agora: amanha })
+    expect(fila.revisar).toBe(1)
   })
 })

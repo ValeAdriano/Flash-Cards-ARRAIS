@@ -1,6 +1,7 @@
 import type { Config, Diario, EstadoCard, Questao } from '../types'
 import { MINUTO, fimDoDia } from './datas'
 import { aleatorio } from './embaralhar'
+import { venceEfetivo } from './srs'
 
 const APRENDER_ADIANTADO = 20 * MINUTO
 
@@ -39,8 +40,9 @@ function candidatos({ questoes, cards, cfg, agora, temas }: Entrada) {
       novos.push({ id: q.id, ordem: cfg.ordemNovos === 'aleatoria' && e ? e.ordem : indice })
     } else if (e.fase === 'aprendendo' || e.fase === 'reaprendendo') {
       if (e.vence < fim) aprendendo.push({ id: q.id, vence: e.vence })
-    } else if (e.vence < fim) {
-      revisar.push({ id: q.id, vence: e.vence })
+    } else {
+      const vence = venceEfetivo(e, cfg, agora)
+      if (vence < fim) revisar.push({ id: q.id, vence })
     }
   })
   novos.sort((a, b) => a.ordem - b.ordem)

@@ -3,22 +3,22 @@ import { QUESTOES } from '../data/carregar'
 import { TEMAS } from '../data/temas'
 import { formatarIntervalo, inicioDoDia } from '../lib/datas'
 import { textoFixo } from '../lib/embaralhar'
-import { dominado } from '../lib/srs'
+import { dominado, venceEfetivo } from '../lib/srs'
 import { useLoja } from '../state/loja'
-import type { EstadoCard, Questao } from '../types'
+import type { Config, EstadoCard, Questao } from '../types'
 import { Cabecalho, Icone, TemaChip } from '../components/ui'
 
 type FiltroEstado = 'todos' | 'novo' | 'aprendendo' | 'revisao' | 'dominado' | 'erradas' | 'marcado' | 'suspenso'
 
 const normalizar = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
 
-function rotuloEstado(e: EstadoCard | undefined, agora: number, horaVirada: number): { texto: string; classe: string } {
+function rotuloEstado(e: EstadoCard | undefined, agora: number, cfg: Config): { texto: string; classe: string } {
   if (!e) return { texto: 'Novo', classe: 'e-novo' }
   if (e.suspenso) return { texto: 'Suspenso', classe: 'e-susp' }
   if (e.fase === 'novo') return { texto: 'Novo', classe: 'e-novo' }
   if (e.fase !== 'revisao') return { texto: 'Aprendendo', classe: 'e-aprend' }
-  const hoje = inicioDoDia(agora, horaVirada)
-  const ms = e.vence - hoje
+  const hoje = inicioDoDia(agora, cfg.horaVirada)
+  const ms = venceEfetivo(e, cfg, agora) - hoje
   return { texto: ms <= 0 ? 'Revisar hoje' : `Revisão em ${formatarIntervalo(ms)}`, classe: dominado(e) ? 'e-dom' : 'e-rev' }
 }
 
@@ -89,7 +89,7 @@ export default function Questoes() {
               aberta={aberta === q.id}
               alternar={() => setAberta(aberta === q.id ? null : q.id)}
               agora={agora}
-              horaVirada={dados.config.horaVirada}
+              cfg={dados.config}
               acao={(tipo) => despachar(tipo === 'estudarAgora' ? { tipo, id: q.id, agora: Date.now() } : { tipo, id: q.id })}
             />
           ))}
@@ -103,17 +103,17 @@ export default function Questoes() {
 }
 
 function ItemQuestao({
-  q, e, aberta, alternar, agora, horaVirada, acao,
+  q, e, aberta, alternar, agora, cfg, acao,
 }: {
   q: Questao
   e?: EstadoCard
   aberta: boolean
   alternar: () => void
   agora: number
-  horaVirada: number
+  cfg: Config
   acao: (t: 'alternarMarcado' | 'alternarSuspenso' | 'reiniciarCard' | 'estudarAgora') => void
 }) {
-  const r = rotuloEstado(e, agora, horaVirada)
+  const r = rotuloEstado(e, agora, cfg)
   const total = e ? e.acertos + e.erros : 0
   return (
     <li className={`item-q${aberta ? ' aberto' : ''}`}>

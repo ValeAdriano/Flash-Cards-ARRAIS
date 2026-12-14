@@ -2,7 +2,7 @@ import { useMemo } from 'react'
 import { QUESTOES } from '../data/carregar'
 import { TEMAS } from '../data/temas'
 import { DIA, chaveDia, formatarDuracao, inicioDiaMais, inicioDoDia } from '../lib/datas'
-import { dominado } from '../lib/srs'
+import { dominado, venceEfetivo } from '../lib/srs'
 import { useLoja } from '../state/loja'
 import { Barra, Cabecalho } from '../components/ui'
 
@@ -38,9 +38,11 @@ export default function Estatisticas() {
     const prev = [...Array(7)].map((_, i) => {
       const a = inicioDiaMais(agora, hv, i)
       const b = a + DIA
-      const n = Object.values(cards).filter(
-        (c) => !c.suspenso && c.fase !== 'novo' && (i === 0 ? c.vence < b : c.vence >= a && c.vence < b),
-      ).length
+      const n = Object.values(cards).filter((c) => {
+        if (c.suspenso || c.fase === 'novo') return false
+        const v = venceEfetivo(c, config, agora)
+        return i === 0 ? v < b : v >= a && v < b
+      }).length
       return { rot: i === 0 ? 'Hoje' : new Date(a).toLocaleDateString('pt-BR', { weekday: 'short' }).replace('.', ''), n }
     })
 
@@ -71,7 +73,7 @@ export default function Estatisticas() {
     const totalResp = registros.length
     const totalOk = registros.filter((r) => r.acertou).length
     return { hoje: hoje.length, acertosHoje, tempoHoje, seq, ult14, prev, fases, porTema, totalResp, totalOk }
-  }, [cards, registros, agora, hv])
+  }, [cards, registros, agora, hv, config])
 
   const max14 = Math.max(1, ...st.ult14.map((d) => d.n))
   const maxPrev = Math.max(1, ...st.prev.map((d) => d.n))

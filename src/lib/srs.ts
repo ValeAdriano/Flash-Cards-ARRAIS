@@ -1,5 +1,5 @@
 import type { Config, EstadoCard, Nota } from '../types'
-import { DIA, MINUTO, inicioDiaMais } from './datas'
+import { DIA, MINUTO, diasAte, inicioDiaMais } from './datas'
 
 /**
  * Agendador de repetição espaçada no estilo do Anki (SM-2 com etapas de aprendizado).
@@ -21,6 +21,7 @@ export const CONFIG_PADRAO: Config = {
   multiplicadorDificil: 1.2,
   multiplicadorLapso: 0,
   intervaloMaximo: 36500,
+  ajustarAProva: true,
   ordemNovos: 'aleatoria',
   misturaNovos: 'misturar',
   horaVirada: 4,
@@ -50,6 +51,19 @@ export function estadoNovo(ordem: number, cfg: Config): EstadoCard {
 
 const FACILIDADE_MIN = 1.3
 
+/**
+ * Maior intervalo permitido hoje, em dias.
+ * Com "ajustar à prova" ligado, nenhum card fica mais que metade dos dias até a prova sem voltar
+ * (mínimo 1 dia). Ex.: prova em 3 dias → no máximo 1 dia; em 10 dias → 5; em 30 → 15.
+ * Assim todo card ainda é revisto antes da prova. No dia da prova (ou depois) não há limite extra.
+ */
+export function intervaloMaximoEfetivo(cfg: Config, agora: number): number {
+  if (!cfg.ajustarAProva || !cfg.dataProva) return cfg.intervaloMaximo
+  const dias = diasAte(cfg.dataProva, agora)
+  if (dias === null || dias <= 0) return cfg.intervaloMaximo
+  return Math.min(cfg.intervaloMaximo, Math.max(1, Math.floor(dias / 2)))
+}
+
 /** Pequena variação no intervalo para os cards não vencerem todos juntos (como o Anki). */
 function comVariacao(dias: number, rnd: () => number): number {
   if (dias < 3) return Math.round(dias)
@@ -65,7 +79,8 @@ export function agendar(
   rnd: () => number = Math.random,
 ): EstadoCard {
   const n: EstadoCard = { ...e, repeticoes: e.repeticoes + 1, ultimaVez: agora }
-  const limitar = (d: number) => Math.min(cfg.intervaloMaximo, Math.max(1, d))
+  const maximo = intervaloMaximoEfetivo(cfg, agora)
+  const limitar = (d: number) => Math.min(maximo, Math.max(1, d))
   const vencerEmDias = (d: number) => inicioDiaMais(agora, cfg.horaVirada, d)
 
   const graduar = (dias: number): EstadoCard => {
@@ -130,6 +145,16 @@ export function agendar(
   }
   const intervalo = limitar(comVariacao(dias, rnd))
   return { ...n, fase: 'revisao', facilidade, intervalo, vence: vencerEmDias(intervalo) }
+}
+
+/**
+ * Data em que o card vence considerando o limite de hoje: um card agendado antes
+ * para longe (ex.: 4 dias) passa a vencer dentro do limite atual a partir da última revisão.
+ */
+export function venceEfetivo(e: EstadoCard, cfg: Config, agora: number): number {
+  if (e.fase !== 'revisao' || !e.ultimaVez) return e.vence
+  const limite = inicioDiaMais(e.ultimaVez, cfg.horaVirada, intervaloMaximoEfetivo(cfg, agora))
+  return Math.min(e.vence, limite)
 }
 
 /** Quanto tempo até o card voltar, para cada botão (sem variação aleatória). */

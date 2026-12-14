@@ -84,6 +84,8 @@ export interface Config {
   multiplicadorDificil: number
   multiplicadorLapso: number
   intervaloMaximo: number // dias
+  /** Encurta os intervalos conforme a prova se aproxima (máx. = metade dos dias que faltam, mín. 1). */
+  ajustarAProva: boolean
   ordemNovos: 'aleatoria' | 'arquivo'
   misturaNovos: 'misturar' | 'depois' | 'antes'
   horaVirada: number

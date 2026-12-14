@@ -1,7 +1,7 @@
 import { useRef, useState } from 'react'
 import { PROBLEMAS, QUESTOES } from '../data/carregar'
 import { exportarDados, importarDados } from '../lib/armazenamento'
-import { CONFIG_PADRAO } from '../lib/srs'
+import { CONFIG_PADRAO, intervaloMaximoEfetivo } from '../lib/srs'
 import { navegar } from '../rotas'
 import { useLoja } from '../state/loja'
 import type { Config } from '../types'
@@ -78,6 +78,18 @@ export default function Ajustes() {
           <label className="campo-linha">
             <span>Data da prova<small>Mostra a contagem regressiva no início.</small></span>
             <input className="campo" type="date" value={c.dataProva} onChange={(e) => set({ dataProva: e.target.value })} />
+          </label>
+          <label className="interruptor">
+            <input type="checkbox" checked={c.ajustarAProva} onChange={(e) => set({ ajustarAProva: e.target.checked })} />
+            <span>
+              Ajustar os intervalos à data da prova
+              <small>
+                Nenhum card fica mais que metade dos dias até a prova sem voltar (mínimo 1 dia), então tudo é revisto antes dela.
+                {c.ajustarAProva && c.dataProva && (
+                  <> Hoje: cada card volta em no máximo <b>{intervaloMaximoEfetivo(c, Date.now())} dia(s)</b>.</>
+                )}
+              </small>
+            </span>
           </label>
           <CampoNumero rotulo="Questões da prova real" valor={c.provaQuestoes} min={5} max={200} aoMudar={(n) => set({ provaQuestoes: n })} />
           <CampoNumero rotulo="Tempo (minutos)" valor={c.provaMinutos} min={5} max={600} aoMudar={(n) => set({ provaMinutos: n })} />

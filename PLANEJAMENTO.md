@@ -95,6 +95,7 @@ Também são salvos: configurações, contadores do dia, registro de respostas (
   - Errou: o card volta em 1 minuto (**Errei**).
   - Acertou: **Difícil**, **Bom** ou **Fácil**, cada botão mostrando quando o card volta.
 - Etapas de aprendizado (padrão 1 min e 10 min), intervalo de graduação (1 dia), intervalo fácil (4 dias), facilidade inicial de 250%, ajustes de facilidade e lapsos como no Anki.
+- **Intervalos relativos à prova:** com a data da prova definida, nenhum card fica mais que metade dos dias restantes sem voltar (mínimo 1 dia). Prova em 3 dias → tudo volta no dia seguinte, inclusive o "Fácil"; em 10 dias → até 5 dias. Vale também para cards já agendados. Pode ser desligado.
 - Limites diários de novos e de revisões; o dia vira às 4h.
 - Pode filtrar por temas.
 - **Desfazer** a última resposta, **marcar** (estrela) e **suspender** o card.

@@ -101,6 +101,7 @@ Para criar um **tema novo**, adicione uma linha em `src/data/temas.ts` (id, nome
 - Card **novo** → etapas de aprendizado (1 min, 10 min) → **revisão** em 1 dia → intervalos crescentes (× facilidade de 250%).
 - **Errei** numa revisão = lapso: facilidade cai 20% e o card volta a ser reaprendido.
 - Cada botão mostra quando o card volta. O dia vira às 4h.
+- **Ajustado à data da prova:** nenhum card fica mais que metade dos dias até a prova sem voltar (mínimo 1 dia). Com a prova em 3 dias, "Fácil" e "Bom" trazem o card de volta amanhã; com 10 dias, no máximo 5. Cards já agendados para longe também são puxados para dentro do limite. Liga/desliga em Ajustes → Prova.
 - Limites de novos e de revisões por dia (já vem com 90 novos/dia, por causa da prova; mude em Ajustes).
 - Errou a alternativa? Só aparece "Continuar" (conta como Errei). Acertou no chute? Toque em "Errei" para rever logo.
 
