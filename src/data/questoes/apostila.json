@@ -1,0 +1,1744 @@
+[
+  {
+    "id": "ap-g001",
+    "tema": "primeiros_socorros",
+    "pergunta": "O que é uma entorse?",
+    "correta": "Torção de uma junta ou articulação",
+    "erradas": [
+      "Deslocamento de um ou mais ossos",
+      "É o mesmo que fratura",
+      "Quebra parcial de ossos da costela",
+      "Quando os ossos saem do lugar"
+    ],
+    "explicacao": "Entorse é a torção de uma articulação (ligamentos). Deslocamento dos ossos é luxação; quebra é fratura.",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 1"
+  },
+  {
+    "id": "ap-g002",
+    "tema": "sobrevivencia",
+    "pergunta": "Assinale abaixo a informação INCORRETA sobre os aspectos médicos:",
+    "correta": "A reação do náufrago em se exercitar ou agitar vigorosamente na tentativa de se manter aquecido, aumenta consideravelmente o tempo de sobrevivência",
+    "erradas": [
+      "Os efeitos da hipotermia variam de pessoa para pessoa",
+      "Um náufrago imerso em uma água fria deve procurar manter-se calmo, sem agitar-se desnecessariamente",
+      "O tipo de vestimenta é um fator que influi na perda de calor",
+      "Se o náufrago estiver com colete salva-vidas, deve adotar a posição HELP"
+    ],
+    "explicacao": "Correção: a apostila marca \"a\", mas a INCORRETA é a \"e\". Agitar-se na água fria faz perder calor mais rápido e DIMINUI o tempo de sobrevivência.",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 2"
+  },
+  {
+    "id": "ap-g004",
+    "tema": "primeiros_socorros",
+    "pergunta": "Assinale a alternativa CORRETA dentre os princípios gerais de primeiros socorros:",
+    "correta": "Se a vítima deixar de respirar, fazer respiração artificial",
+    "erradas": [
+      "Se houver hemorragia, procure não estancar",
+      "Não imobilizar as fraturas da vítima e tratar o estado de choque",
+      "Não remover nenhuma roupa da vítima",
+      "Se a vítima começar a vomitar, levantar sua cabeça e virar de lado"
+    ],
+    "explicacao": "Se a vítima parar de respirar, faça respiração artificial. Hemorragia deve ser estancada, fraturas imobilizadas, e quem vomita é virado de lado sem levantar a cabeça.",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 4"
+  },
+  {
+    "id": "ap-g005",
+    "tema": "ripeam",
+    "pergunta": "De acordo com a Regra do RIPEAM, assinale qual opção NÃO corresponde a um fator que deve ser considerado ao determinar-se a velocidade de segurança:",
+    "correta": "A potência máxima do motor da embarcação",
+    "erradas": [
+      "A capacidade de manobra da embarcação, com atenção especial quanto à sua distância de parada e as suas qualidades de giro nas condições predominantes",
+      "Densidade do tráfego, inclusive as concentrações de pesqueiros ou quaisquer outras embarcações",
+      "A presença, à noite de luzes, tais como luzes da costa ou reflexos das luzes da própria embarcação",
+      "Grau de visibilidade"
+    ],
+    "explicacao": "Velocidade de segurança considera visibilidade, tráfego, manobrabilidade, luzes de fundo etc. A potência máxima do motor não entra nessa conta.",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 5"
+  },
+  {
+    "id": "ap-g006",
+    "tema": "legislacao",
+    "pergunta": "Conduzir uma embarcação sem habilitação acarretará na seguinte penalidade:",
+    "correta": "Multa",
+    "erradas": [
+      "Suspensão da carteira de habilitação por até sessenta dias",
+      "Retenção da embarcação",
+      "Suspensão da carteira de habilitação por até doze meses",
+      "Apreensão da embarcação"
+    ],
+    "explicacao": "Conduzir sem habilitação gera multa ao infrator (e quem entregou a condução também é punido).",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 6"
+  },
+  {
+    "id": "ap-g007",
+    "tema": "legislacao",
+    "pergunta": "Assinale abaixo a alternativa CORRETA sobre autorização e alteração de nomes de embarcações:",
+    "correta": "Deverão ser autorizados apenas nomes diferentes daqueles já cadastrados no SISGEMB",
+    "erradas": [
+      "Os nomes das embarcações somente poderão ser autorizados ou alterados, a pedido do proprietário, independente da anuência das CP, DL ou AG",
+      "Poderão ser autorizados todos os nomes, independente de causar constrangimentos, tais como nomes obscenos e/ou ofensivos a pessoas ou instituições",
+      "Para autorização ou alteração de nomes das embarcações, as CP, DL e AG não precisarão consultar o SISGEMB",
+      "Caso seja constatada existência de embarcação com o mesmo nome, a autorização deverá ser concedida, devendo o proprietário informar o novo nome a ser utilizado"
+    ],
+    "explicacao": "Só são autorizados nomes que não existam no SISGEMB (cadastro de embarcações), e nomes ofensivos são proibidos.",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 7"
+  },
+  {
+    "id": "ap-g008",
+    "tema": "legislacao",
+    "pergunta": "É vedada às embarcações miúdas a navegação em mar aberto, exceto:",
+    "correta": "As embarcações de socorro",
+    "erradas": [
+      "As de propulsão mecânica",
+      "As embarcações com boa estabilidade e flutuabilidade",
+      "As embarcações que possuem habitabilidade",
+      "As embarcações de bandeira estrangeira"
+    ],
+    "explicacao": "Embarcações miúdas não podem navegar em mar aberto, com exceção das embarcações de socorro.",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 8"
+  },
+  {
+    "id": "ap-g009",
+    "tema": "legislacao",
+    "pergunta": "Qual a exigência para que uma Motoaquática possa fazer reboque de dispositivos flutuantes?",
+    "correta": "Ser de 3 lugares",
+    "erradas": [
+      "Ser de 2 lugares",
+      "Ter potência mínima de 90hp",
+      "Que o condutor seja habilitado",
+      "Ter potência mínima de 100hp"
+    ],
+    "explicacao": "Para rebocar dispositivos flutuantes (boia, esqui), a moto aquática precisa ter 3 lugares: condutor, observador e espaço para o rebocado.",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 9"
+  },
+  {
+    "id": "ap-g011",
+    "tema": "legislacao",
+    "pergunta": "Não se deve utilizar a moto aquática (Jet-ski) nas situações abaixo exceto:",
+    "correta": "Quando empregadas no serviço salvamento de vida humana",
+    "erradas": [
+      "Quando precisamos rebocar uma embarcação",
+      "Em atividade comercial",
+      "Para reboque de pessoas que estão praticando esqui aquático ou atividades similares",
+      "Quando precisamos rebocar outro Jet-ski"
+    ],
+    "explicacao": "Moto aquática não pode rebocar embarcações, outro jet ou esquiador, nem fazer atividade comercial; a exceção é o serviço de salvamento.",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 11"
+  },
+  {
+    "id": "ap-g014",
+    "tema": "legislacao",
+    "pergunta": "Quando uma embarcação classificada na navegação de mar aberto (alto-mar) estiver navegando em águas interiores, qual sua dotação mínima exigida quanto a salvatagem e equipagem de navegação?",
+    "correta": "A da navegação de alto-mar",
+    "erradas": [
+      "A de navegação de cabotagem",
+      "A da navegação de interior de porto",
+      "Dependerá do comprimento da embarcação",
+      "A da navegação costeira"
+    ],
+    "explicacao": "A dotação de salvatagem e equipamentos é a da classificação da embarcação: classificada para alto-mar, mantém a dotação de alto-mar mesmo em águas interiores.",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 14"
+  },
+  {
+    "id": "ap-g015",
+    "tema": "primeiros_socorros",
+    "pergunta": "Para uma pessoa com hipotermia que tipo de bebida deverá ser oferecida?",
+    "correta": "Bebida quente e doce",
+    "erradas": [
+      "Bebida gelada",
+      "Água",
+      "Soro caseiro",
+      "Energético"
+    ],
+    "explicacao": "Para quem está com hipotermia (e consciente), ofereça bebida quente e doce. Nunca álcool.",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 15"
+  },
+  {
+    "id": "ap-g016",
+    "tema": "ripeam",
+    "pergunta": "Uma embarcação exibindo três luzes encarnadas no mastro principal exposta em linha vertical significa:",
+    "correta": "Embarcação restrita devido seu calado",
+    "erradas": [
+      "Embarcação com capacidade de manobra restrita",
+      "Embarcação engajada na pesca",
+      "Embarcação fundeada",
+      "Embarcação transportando cargas perigosas"
+    ],
+    "explicacao": "Três luzes encarnadas circulares em linha vertical = embarcação restrita devido ao seu calado (só navega no canal mais fundo).",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 16"
+  },
+  {
+    "id": "ap-g019",
+    "tema": "legislacao",
+    "pergunta": "Um iate (embarcação de grande porte) deverá ser regularizado a onde?",
+    "correta": "Tribunal Marítimo",
+    "erradas": [
+      "Diretoria de Porto e Costas",
+      "Capitania dos Portos",
+      "Capitania dos Portos, suas Delegacias e Agências",
+      "DHN"
+    ],
+    "explicacao": "Iates e embarcações de grande porte (24 m ou mais e mais de 100 AB) são registrados no Tribunal Marítimo, além de inscritos na Capitania.",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 19"
+  },
+  {
+    "id": "ap-g020",
+    "tema": "navegacao",
+    "pergunta": "Quando uma frente fria se aproxima o que significa?",
+    "correta": "O tempo vai piorar",
+    "erradas": [
+      "Que o tempo está bom",
+      "Que vai chover",
+      "Que teremos uma excelente navegação",
+      "Que teremos aumento de vento nordeste"
+    ],
+    "explicacao": "A aproximação de uma frente fria traz piora do tempo: vento forte, chuva, mar agitado e queda de temperatura.",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 20"
+  },
+  {
+    "id": "ap-g021",
+    "tema": "sobrevivencia",
+    "pergunta": "Em um naufrágio o que mais mata o náufrago é a:",
+    "correta": "Hipotermia",
+    "erradas": [
+      "Desidratação",
+      "Fadiga",
+      "Fome",
+      "Estado psicológico"
+    ],
+    "explicacao": "Segundo a apostila, a hipotermia (perda de calor do corpo na água) é o que mais mata em naufrágios.",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 21"
+  },
+  {
+    "id": "ap-g022",
+    "tema": "incendio",
+    "pergunta": "Qual o melhor local para guardamos materiais inflamáveis na embarcação?",
+    "correta": "Acima da linha d’água",
+    "erradas": [
+      "Abaixo da linha d’água",
+      "Em locais fechados",
+      "Na popa",
+      "Em qualquer lugar"
+    ],
+    "explicacao": "Guarde inflamáveis acima da linha d'água, em local ventilado: vapores de combustível se acumulam embaixo, no porão, e podem explodir.",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 22"
+  },
+  {
+    "id": "ap-g025",
+    "tema": "salvatagem",
+    "pergunta": "Qual canal de frequência de radio é utilizado para chamadas de emergência nas grandes embarcações?",
+    "correta": "16",
+    "erradas": [
+      "14",
+      "18",
+      "24",
+      "25"
+    ],
+    "explicacao": "O canal 16 de VHF (156,8 MHz) é o de chamada e socorro. Depois do contato, a conversa passa para outro canal.",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 25"
+  },
+  {
+    "id": "ap-g026",
+    "tema": "manobra",
+    "pergunta": "O que significa Matroca?",
+    "correta": "Embarcação à deriva sem rumo",
+    "erradas": [
+      "Embarcação com Trim desregulado",
+      "Manter a embarcação com a proa direcionada ao vento",
+      "Embarcação em mau estado de conservação",
+      "Pedido de socorro"
+    ],
+    "explicacao": "Matroca é a embarcação à deriva, sem governo e sem rumo.",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 26"
+  },
+  {
+    "id": "ap-g027",
+    "tema": "salvatagem",
+    "pergunta": "O que utilizamos para resgatar o náufrago?",
+    "correta": "Uma bóia circular com retinida flutuante",
+    "erradas": [
+      "Um colete salva-vidas",
+      "Uma balsa-inflável",
+      "Qualquer objeto flutuante",
+      "Todas as alternativas estão corretas"
+    ],
+    "explicacao": "Para resgatar um náufrago, lance a bóia circular com retinida flutuante: a pessoa se segura e é puxada de volta.",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 27"
+  },
+  {
+    "id": "ap-g029",
+    "tema": "primeiros_socorros",
+    "pergunta": "Uma pessoa mareada (enjoada) deve ser acompanhada com cuidado para que seu estado não piore. Convém, nesse caso:",
+    "correta": "Deixá-la no convés, tomando ar fresco",
+    "erradas": [
+      "Deixá-la dormir",
+      "Forçar para que ela vomite",
+      "Dar bastante água",
+      "Não fazer nada"
+    ],
+    "explicacao": "Pessoa mareada fica melhor no convés, ao ar livre, olhando o horizonte. Fechada na cabine, piora.",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 29"
+  },
+  {
+    "id": "ap-g030",
+    "tema": "primeiros_socorros",
+    "pergunta": "Em caso de fratura exposta NÃO deveremos:",
+    "correta": "Colocar o osso fraturado no lugar",
+    "erradas": [
+      "Cobrir o ferimento",
+      "Removê-la do local caso exista risco de incêndio",
+      "Dar bebida ao vitimado",
+      "Todas as alternativas estão corretas"
+    ],
+    "explicacao": "Na fratura exposta, nunca tente colocar o osso no lugar: cubra o ferimento, imobilize e procure socorro.",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 30"
+  },
+  {
+    "id": "ap-g031",
+    "tema": "manobra",
+    "pergunta": "Em um barco atracado, em que situação nós precisamos manter alguém cuidando das espias para ir aumentando ou diminuindo seu comprimento:",
+    "correta": "Quando estiver em locais de grande amplitude de maré",
+    "erradas": [
+      "Em situação de mau tempo",
+      "Em situação de ventos fortes",
+      "Nunca devemos fazer isso",
+      "Quando houver um tráfego intenso de embarcações próximo a nossa"
+    ],
+    "explicacao": "Em locais de grande amplitude de maré, o nível sobe e desce muito: alguém precisa ir folgando ou recolhendo as espias.",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 31"
+  },
+  {
+    "id": "ap-g032",
+    "tema": "manobra",
+    "pergunta": "Quando uma âncora está bem firme e bem presa ao fundo diz-se que ela está:",
+    "correta": "Unhada",
+    "erradas": [
+      "Garrando",
+      "Presa",
+      "Cravada",
+      "Firmada"
+    ],
+    "explicacao": "Âncora bem presa ao fundo está \"unhada\". Quando arrasta pelo fundo, está \"garrando\".",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 32"
+  },
+  {
+    "id": "ap-g033",
+    "tema": "incendio",
+    "pergunta": "A temperatura do combustível, acima da qual, ele desprende gases em quantidade suficiente para serem inflamados por uma fonte externa de calor e continuarem queimando, mesmo quando retirada esta fonte chama-se:",
+    "correta": "Ponto de combustão",
+    "erradas": [
+      "Ponto de ignição",
+      "Ponto de ebulição",
+      "Explosão",
+      "Combustão"
+    ],
+    "explicacao": "Correção: a apostila marca \"ponto de ignição\", mas a definição é de ponto de combustão (continua queimando sem a fonte). Ignição é quando os gases pegam fogo só com o ar, sem chama.",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 33"
+  },
+  {
+    "id": "ap-g034",
+    "tema": "embarcacao",
+    "pergunta": "Como é chamado o invólucro do casco abaixo da linha d’água:",
+    "correta": "Carena",
+    "erradas": [
+      "Borda-livre",
+      "Pontal",
+      "Obras mortas",
+      "Quilha"
+    ],
+    "explicacao": "Carena (obras vivas) é a parte do casco abaixo da linha d'água. Acima dela ficam as obras mortas.",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 34"
+  },
+  {
+    "id": "ap-g036",
+    "tema": "navegacao",
+    "pergunta": "Quando citamos a expressão “vento nordeste” significa que o vento:",
+    "correta": "Vem da direção nordeste",
+    "erradas": [
+      "Vai para a direção nordeste",
+      "É bom para a pesca",
+      "É perigoso para a navegação",
+      "Vai mudar de lado"
+    ],
+    "explicacao": "O vento recebe o nome da direção de onde VEM: vento nordeste sopra do nordeste.",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 36"
+  },
+  {
+    "id": "ap-g037",
+    "tema": "embarcacao",
+    "pergunta": "Se carregarmos uma embarcação miúda com excesso de peso:",
+    "correta": "A borda livre diminuirá",
+    "erradas": [
+      "A borda livre aumentará",
+      "O pontal aumentará",
+      "O pontal diminuirá",
+      "A boca aumentará"
+    ],
+    "explicacao": "Com excesso de peso, a embarcação afunda mais (o calado aumenta) e a borda livre diminui, aumentando o risco de embarcar água.",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 37"
+  },
+  {
+    "id": "ap-g038",
+    "tema": "salvatagem",
+    "pergunta": "Quando praticando navegação interior, em águas abrigadas, uma unidade de facho manual de luz vermelha será obrigatória:",
+    "correta": "Para embarcações de grande porte",
+    "erradas": [
+      "Para todas as embarcações",
+      "Para embarcações de médio e grande porte",
+      "Não é obrigatória para nenhuma das embarcações",
+      "Para as embarcações miúdas"
+    ],
+    "explicacao": "Em navegação interior abrigada, o facho manual de luz vermelha só é obrigatório para embarcações de grande porte.",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 38"
+  },
+  {
+    "id": "ap-g039",
+    "tema": "sinalizacao",
+    "pergunta": "No sistema de balizamento “B”, na entrada ou acesso de um porto você se depara com uma bóia totalmente verde, neste caso você deixará esta bóia:",
+    "correta": "Por bombordo de sua embarcação",
+    "erradas": [
+      "Por qualquer um dos bordos",
+      "Pelo lado norte da boia",
+      "Pelo lado nordeste da embarcação",
+      "Por boreste de sua embarcação"
+    ],
+    "explicacao": "No sistema B (Brasil), entrando no porto, a bóia verde fica por bombordo (à esquerda) e a encarnada por boreste.",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 39"
+  },
+  {
+    "id": "ap-g040",
+    "tema": "legislacao",
+    "pergunta": "A vistoria que se realiza durante e/ou após a construção, modificação ou transformação da embarcação é chamada de:",
+    "correta": "Vistoria inicial",
+    "erradas": [
+      "Vistoria de renovação",
+      "Vistoria de reclassificação",
+      "Vistoria agendada",
+      "Vistoria de alteração"
+    ],
+    "explicacao": "Vistoria inicial é a feita durante e/ou após a construção, modificação ou transformação da embarcação.",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 40"
+  },
+  {
+    "id": "ap-g041",
+    "tema": "legislacao",
+    "pergunta": "Todas as pessoas a bordo estão sujeitas a autoridade:",
+    "correta": "Do comandante",
+    "erradas": [
+      "Da autoridade marítima",
+      "Do armador",
+      "Do proprietário da embarcação",
+      "Da polícia Federal"
+    ],
+    "explicacao": "Todas as pessoas a bordo estão sujeitas à autoridade do comandante.",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 41"
+  },
+  {
+    "id": "ap-g043",
+    "tema": "legislacao",
+    "pergunta": "São aplicáveis ao comandante, em caso de descumprimento das suas competências estabelecidas, a suspensão do certificado de habilitação em até:",
+    "correta": "12 meses",
+    "erradas": [
+      "24 meses",
+      "18 meses",
+      "4 meses",
+      "6 meses"
+    ],
+    "explicacao": "O comandante que descumpre suas competências pode ter o certificado de habilitação suspenso por até 12 meses.",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 43"
+  },
+  {
+    "id": "ap-g049",
+    "tema": "legislacao",
+    "pergunta": "Qual o modelo de insígnia de Arrais Amador que poderá ser de uso facultativo com distintivos ou bordados, nas lapelas, camisetas ou bonés?",
+    "correta": "Uma estrela dourada",
+    "erradas": [
+      "Duas estrelas douradas",
+      "Três estrelas douradas",
+      "Quatro estrelas douradas",
+      "Cinco estrelas douradas"
+    ],
+    "explicacao": "A insígnia do Arrais-Amador é uma estrela dourada. Mestre-Amador tem duas; Capitão-Amador, três.",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 49"
+  },
+  {
+    "id": "ap-g050",
+    "tema": "salvatagem",
+    "pergunta": "Os coletes salva-vidas classe V são exigidos nas embarcações de esporte e recreio:",
+    "correta": "Empregadas nas atividades esportivas e embarcações miúdas",
+    "erradas": [
+      "Empregadas na navegação interior",
+      "Empregadas na navegação oceânica",
+      "Envolvidas em atividades realizadas próximo à borda a embarcação",
+      "Empregadas na navegação costeira"
+    ],
+    "explicacao": "Colete classe V é exigido nas atividades esportivas e nas embarcações miúdas.",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 50"
+  },
+  {
+    "id": "ap-g053",
+    "tema": "embarcacao",
+    "pergunta": "Qual o nome da peça que é usada pelo condutor da embarcação para manobrar:",
+    "correta": "Timão",
+    "erradas": [
+      "Volante",
+      "Guidon",
+      "Leme",
+      "Hélice"
+    ],
+    "explicacao": "O condutor manobra pelo timão (a \"roda\" do leme). O leme é a peça na água que ele comanda.",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 53"
+  },
+  {
+    "id": "ap-g055",
+    "tema": "legislacao",
+    "pergunta": "A vistoria que se realiza no processo de alteração da área de navegação da embarcação é chamada de:",
+    "correta": "Vistoria de reclassificação",
+    "erradas": [
+      "Vistoria de renovação",
+      "Vistoria agendada",
+      "Vistoria de alteração",
+      "Vistoria inicial"
+    ],
+    "explicacao": "Vistoria de reclassificação é a feita quando muda a área de navegação da embarcação.",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 55"
+  },
+  {
+    "id": "ap-g056",
+    "tema": "manobra",
+    "pergunta": "Quando uma âncora não está firme e bem presa, e começa a arrastar no fundo diz-se que ela está:",
+    "correta": "Garrando",
+    "erradas": [
+      "Unhada",
+      "Presa",
+      "Cravada",
+      "Firmada"
+    ],
+    "explicacao": "Âncora que se solta e arrasta pelo fundo está \"garrando\". Presa firme, está \"unhada\".",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 56"
+  },
+  {
+    "id": "ap-g057",
+    "tema": "manobra",
+    "pergunta": "O nome do nó que liga dois cabos de bitolas iguais é:",
+    "correta": "Nó direito",
+    "erradas": [
+      "Nó de Escota",
+      "Nó torto",
+      "Lais de guia",
+      "Nó de forca"
+    ],
+    "explicacao": "O nó direito une dois cabos de mesma bitola. Para bitolas diferentes, usa-se o nó de escota.",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 57"
+  },
+  {
+    "id": "ap-g058",
+    "tema": "manobra",
+    "pergunta": "O nome do nó que faz uma alça é o mais usado em embarcações é:",
+    "correta": "Lais de guia",
+    "erradas": [
+      "Nó de Escota",
+      "Nó torto",
+      "Nó de forca",
+      "Nó direito"
+    ],
+    "explicacao": "O lais de guia faz uma alça que não corre nem aperta: é o nó mais usado a bordo.",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 58"
+  },
+  {
+    "id": "ap-g059",
+    "tema": "navegacao",
+    "pergunta": "A Brisa Marítima acontece em que período?",
+    "correta": "Durante o dia",
+    "erradas": [
+      "Pela manhã",
+      "À noite",
+      "De madrugada",
+      "Ao amanhecer"
+    ],
+    "explicacao": "A brisa marítima sopra do mar para a terra durante o dia, quando a terra está mais quente. À noite inverte (brisa terrestre).",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 59"
+  },
+  {
+    "id": "ap-g060",
+    "tema": "legislacao",
+    "pergunta": "O ordenamento do uso das praias ou margem, demarcando as áreas para diferentes usos é de competência do (a):",
+    "correta": "Municípios",
+    "erradas": [
+      "Marinha do Brasil",
+      "DPC",
+      "União",
+      "Capitania dos Portos"
+    ],
+    "explicacao": "Cabe aos municípios ordenar o uso das praias e margens, demarcando áreas de banho, esportes e tráfego.",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 60"
+  },
+  {
+    "id": "ap-g061",
+    "tema": "legislacao",
+    "pergunta": "A prerrogativa de estabelecer o valor da multa e o período de suspensão do certificado de habilitação, respeitando os limites estipulados na Rlesta, é de competência do(a):",
+    "correta": "Representante da autoridade marítima",
+    "erradas": [
+      "Inspetor naval",
+      "Tribunal Marítimo",
+      "Capitão-dos-Portos",
+      "Comandante da DPC"
+    ],
+    "explicacao": "Quem define o valor da multa e o tempo de suspensão, dentro dos limites da RLESTA, é o representante da Autoridade Marítima.",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 61"
+  },
+  {
+    "id": "ap-g065",
+    "tema": "salvatagem",
+    "pergunta": "Qual o nome da Convenção internacional que padroniza as exigências para homologação de um colete salva-vidas comprado no exterior?",
+    "correta": "SOLAS",
+    "erradas": [
+      "RIPEAM",
+      "DPC",
+      "DHN",
+      "IMO"
+    ],
+    "explicacao": "A Convenção SOLAS (Salvaguarda da Vida Humana no Mar) padroniza os equipamentos de salvatagem, inclusive coletes comprados no exterior.",
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 65"
+  },
+  {
+    "id": "ap-q001",
+    "tema": "legislacao",
+    "pergunta": "Uma embarcação de esporte e recreio classificada para navegação em mar aberto/ longo curso é conduzida por:",
+    "correta": "Capitão Amador",
+    "erradas": [
+      "Arrais Amador",
+      "Mestre Amador",
+      "Veleiro experiente",
+      "Aquaviário"
+    ],
+    "explicacao": "Mar aberto sem limite de afastamento (inclusive longo curso) exige Capitão-Amador. Mestre-Amador vai até a navegação costeira; Arrais, só interior.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 1"
+  },
+  {
+    "id": "ap-q002",
+    "tema": "manobra",
+    "pergunta": "Uma embarcação com seguimento e hélice em marcha avante, com um eixo de rotação direita e leme a bombordo, a proa guinará para:",
+    "correta": "Bombordo",
+    "erradas": [
+      "Boreste",
+      "Bombordo lentamente",
+      "Boreste rapidamente",
+      "Boreste lentamente"
+    ],
+    "explicacao": "Com seguimento avante, o leme manda: leme a bombordo faz a proa guinar para bombordo. O efeito do hélice só é notado com leme a meio ou saindo do repouso.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 2"
+  },
+  {
+    "id": "ap-q004",
+    "tema": "manobra",
+    "pergunta": "A espia que serve para evitar que a embarcação abra do cais é chamada de:",
+    "correta": "Través",
+    "erradas": [
+      "Lançante de proa",
+      "Lançante de popa",
+      "Espringue de proa",
+      "Espringue de popa"
+    ],
+    "explicacao": "O través sai perpendicular ao cais e segura a embarcação encostada, evitando que ela \"abra\" (se afaste) do cais.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 4"
+  },
+  {
+    "id": "ap-q005",
+    "tema": "manobra",
+    "pergunta": "Para desatracar uma embarcação, com vento e corrente pela proa, devemos executar a seguinte manobra:",
+    "correta": "Largar todas as espias, exceto a que diz para vante na popa, mantendo o leme contrário ao cais",
+    "erradas": [
+      "Largar todas as espias e manter o leme a meio",
+      "Largar todas as espias, exceto a que diz para vante na proa, mantendo o leme a meio",
+      "Largar todas as espias, exceto a que diz para ré na popa, mantendo o leme contrário ao cais",
+      "Largar todas as espias e sair"
+    ],
+    "explicacao": "Com vento e corrente pela proa, larga-se tudo menos a espia da popa que diz para vante, com leme contrário ao cais: a proa abre e a embarcação sai.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 5"
+  },
+  {
+    "id": "ap-q006",
+    "tema": "manobra",
+    "pergunta": "A espia que serve para evitar que a embarcação caia avante é chamada de:",
+    "correta": "Espringue de proa",
+    "erradas": [
+      "Través de proa",
+      "Través de popa",
+      "Través de meio navio",
+      "Espringue de popa"
+    ],
+    "explicacao": "O espringue de proa sai da proa e \"diz\" para ré, segurando a embarcação para que ela não caia (ande) para vante.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 6"
+  },
+  {
+    "id": "ap-q007",
+    "tema": "manobra",
+    "pergunta": "Para desatracar uma embarcação, sem vento e sem corrente, devemos executar a seguinte manobra:",
+    "correta": "Com leme contrário ao cais e máquina devagar adiante, largar todas as espias, exceto a de ré, que esteja dizendo para avante",
+    "erradas": [
+      "Largar todas as espias do cais e dar máquina adiante devagar",
+      "Com leme a meio e máquina devagar a ré, largar todas as espias exceto a de avante",
+      "Largar todas as espias e dar máquina atrás, com leme a meio",
+      "Soltar as espias e sair"
+    ],
+    "explicacao": "Sem vento nem corrente: leme contrário ao cais, máquina devagar adiante e mantém só a espia de ré que diz para vante; a popa segura e a proa abre.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 7"
+  },
+  {
+    "id": "ap-q009",
+    "tema": "manobra",
+    "pergunta": "Devemos evitar fundear em área:",
+    "correta": "Onde o espaço de giro da embarcação seja limitado",
+    "erradas": [
+      "Com pouca profundidade",
+      "Com fundo de lama",
+      "Com possibilidades de ventos e correntes",
+      "Profundas"
+    ],
+    "explicacao": "Ao fundear, a embarcação gira em torno da âncora com vento e maré. Se o espaço de giro for pequeno, ela pode bater em outras embarcações ou pedras.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 9"
+  },
+  {
+    "id": "ap-q011",
+    "tema": "manobra",
+    "pergunta": "Deve-se fundear a embarcação de esporte e recreio, com a âncora Danforth, evitando os fundeadouros de tença de:",
+    "correta": "Areia dura",
+    "erradas": [
+      "Lama",
+      "Lodo mole",
+      "Areia mole",
+      "Cascalho"
+    ],
+    "explicacao": "A Danforth tem unhas finas que penetram bem em areia e lama, mas não conseguem \"unhar\" em areia dura.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 11"
+  },
+  {
+    "id": "ap-q015",
+    "tema": "manobra",
+    "pergunta": "Para se largar de um cais, com vento e corrente pela popa, deverei:",
+    "correta": "Largar todas as espias, exceto a que diz para ré, na proa, mantendo o leme na direção do cais",
+    "erradas": [
+      "Largar todas as espias, exceto a que diz para vante, na popa, mantendo o leme contrário ao cais",
+      "Largar todas as espias e manter o leme a meio",
+      "Largar todas as espias, exceto a que diz para vante, na proa, mantendo o leme na direção do cais",
+      "Soltar as espias e sair"
+    ],
+    "explicacao": "Com vento e corrente pela popa, larga-se tudo menos a espia da proa que diz para ré, com leme na direção do cais: a popa abre.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 15"
+  },
+  {
+    "id": "ap-q016",
+    "tema": "legislacao",
+    "pergunta": "A navegação entre o porto de Manaus e Santos, realizada por uma embarcação é considerada uma navegação de:",
+    "correta": "Mar aberto de cabotagem",
+    "erradas": [
+      "Mar aberto de longo curso",
+      "Mar aberto de apoio marítimo",
+      "Apoio portuário",
+      "Interior"
+    ],
+    "explicacao": "Manaus–Santos é entre portos brasileiros, passando pelo mar: cabotagem (mar aberto). Longo curso seria para porto estrangeiro.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 16"
+  },
+  {
+    "id": "ap-q017",
+    "tema": "manobra",
+    "pergunta": "É um fator que não altera as condições de manobra da embarcação:",
+    "correta": "Temperatura da água",
+    "erradas": [
+      "Tipo de leme",
+      "Condições do vento",
+      "Número de propulsores",
+      "Tipo de embarcação"
+    ],
+    "explicacao": "Tipo de leme, vento, número de propulsores e tipo de embarcação mudam a manobra; a temperatura da água, não.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 17"
+  },
+  {
+    "id": "ap-q019",
+    "tema": "embarcacao",
+    "pergunta": "Com relação ao hélice, podemos dizer que é uma:",
+    "correta": "Estrutura metálica, que possui pás e serve para movimentar a embarcação através de seu próprio giro, acoplado através de um eixo longitudinal a um motor",
+    "erradas": [
+      "Estrutura metálica, que possui pás e serve para impulsionar a embarcação, através de seu eixo longitudinal",
+      "Estrutura metálica, que possui pás laterais, que formam uma cavitação longitudinal, que impulsiona o leme para movimentar a embarcação",
+      "Estrutura metálica, capaz de girar no seu eixo, e movimentar a embarcação no sentido dos bordos, para atracá-la ou desatracá-la",
+      "Estrutura geralmente de ferro, que possui alhetas que direcionam a embarcação, num rumo determinado"
+    ],
+    "explicacao": "O hélice tem pás e, ao girar acoplado ao motor por um eixo longitudinal, empurra a embarcação. Quem dá direção é o leme.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 19"
+  },
+  {
+    "id": "ap-q022",
+    "tema": "legislacao",
+    "pergunta": "A embarcação de navegação interior pode ser conduzida por:",
+    "correta": "Qualquer Arrais Amador",
+    "erradas": [
+      "Um Veleiro experiente",
+      "Somente por Arrais Amador",
+      "Somente por motonauta",
+      "Qualquer amador"
+    ],
+    "explicacao": "Navegação interior é a área do Arrais-Amador. Habilitações superiores (Mestre, Capitão) também podem, mas Veleiro e Motonauta não conduzem lancha.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 22"
+  },
+  {
+    "id": "ap-q026",
+    "tema": "manobra",
+    "pergunta": "Numa atracação, com vento ou corrente perpendicular ao cais, com aproximação a barlavento, deverei aproximar com a embarcação:",
+    "correta": "Paralela ao cais com pouco seguimento",
+    "erradas": [
+      "Paralela ao cais, com muito seguimento",
+      "Com ângulo de 90º com o cais",
+      "Com muito seguimento e pouca inclinação ao cais",
+      "Com um ângulo de 30º como cais"
+    ],
+    "explicacao": "Aproximando a barlavento (o vento empurra você para o cais), chegue paralelo ao cais e com pouco seguimento: o próprio vento te encosta.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 26"
+  },
+  {
+    "id": "ap-q027",
+    "tema": "manobra",
+    "pergunta": "Numa atracação, com vento ou corrente perpendicular ao cais, com aproximação a sotavento, deverei aproximar com a embarcação:",
+    "correta": "Com um ângulo aproximado de 45º com o cais",
+    "erradas": [
+      "Paralela ao cais, com muito seguimento",
+      "Paralela ao cais, com pouco seguimento",
+      "Com um ângulo de 90º com o cais",
+      "Com um ângulo de 30º como cais"
+    ],
+    "explicacao": "Aproximando a sotavento (o vento te afasta do cais), chegue em ângulo de uns 45º, para passar o cabo de proa antes de ser afastado.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 27"
+  },
+  {
+    "id": "ap-q030",
+    "tema": "navegacao",
+    "pergunta": "Uma milha náutica mede:",
+    "correta": "1852 m",
+    "erradas": [
+      "1825 m",
+      "1528 m",
+      "1285 m",
+      "1582 m"
+    ],
+    "explicacao": "1 milha náutica = 1852 metros (equivale a 1 minuto de latitude). Cuidado com as trocas de dígitos: 1825, 1528…",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 30"
+  },
+  {
+    "id": "ap-q034",
+    "tema": "legislacao",
+    "pergunta": "Qual a habilitação mínima necessária para um navegante amador que pretende navegar de águas brasileiras para as águas argentinas?",
+    "correta": "Mestre Amador",
+    "erradas": [
+      "Capitão Amador",
+      "Arrais Amador",
+      "Motonauta",
+      "Veleiro"
+    ],
+    "explicacao": "Ir do Brasil a um país vizinho pela costa (navegação costeira entre portos nacionais e estrangeiros) exige no mínimo Mestre-Amador.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 34"
+  },
+  {
+    "id": "ap-q035",
+    "tema": "manobra",
+    "pergunta": "Qual o efeito das águas rasas sobre a propulsão do barco?",
+    "correta": "Aumentam a resistência da água à propulsão do barco",
+    "erradas": [
+      "Aumentam a estabilidade do barco",
+      "Diminuem a resistência da água à propulsão do barco",
+      "Diminuem a estabilidade do barco",
+      "Dificultam a navegação"
+    ],
+    "explicacao": "Em águas rasas a água tem menos espaço para escoar sob o casco: aumenta a resistência, a embarcação perde velocidade e responde pior ao leme.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 35"
+  },
+  {
+    "id": "ap-q041",
+    "tema": "ripeam",
+    "pergunta": "As luzes determinadas pelo RIPEAM:",
+    "correta": "Devem ser exibidas durante períodos de visibilidade restrita e durante todo o período do pôr ao nascer do sol",
+    "erradas": [
+      "Ajudam o navegante a ver para onde está indo",
+      "Necessitam estar permanentemente ligadas",
+      "Podem ser exibidas do pôr ao nascer do sol",
+      "Devem ser exibidas somente durante períodos de visibilidade restrita"
+    ],
+    "explicacao": "Luzes de navegação são obrigatórias do pôr ao nascer do sol e também durante o dia em visibilidade restrita (nevoeiro, chuva forte).",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 41"
+  },
+  {
+    "id": "ap-q045",
+    "tema": "ripeam",
+    "pergunta": "Uma embarcação, à noite, exibindo três luzes circulares verdes, formando um triângulo, será uma embarcação:",
+    "correta": "Em operações de remoção de minas",
+    "erradas": [
+      "Em operações submarinas",
+      "Em operações de dragagem",
+      "Engajada na pesca",
+      "Transportando cargas perigosas"
+    ],
+    "explicacao": "Três luzes verdes circulares em triângulo indicam navio em remoção de minas (caça-minas): mantenha 1.000 m de distância.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 45"
+  },
+  {
+    "id": "ap-q059",
+    "tema": "ripeam",
+    "pergunta": "Se eu avistar uma embarcação de grande porte, à noite, exibindo uma luz encarnada (vermelha) no alto do mastro, devo tomar mais cuidado com qualquer possibilidade de aproximação pois:",
+    "correta": "Ela carrega cargas perigosas",
+    "erradas": [
+      "Ela está fundeada",
+      "Ela está sem governo",
+      "Ela tem preferência, pois está com capacidade de manobra restrita",
+      "É um varredor de minas"
+    ],
+    "explicacao": "Luz encarnada no alto do mastro (de dia, bandeira \"B\") indica embarcação carregando cargas perigosas, como combustível ou explosivos.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 59"
+  },
+  {
+    "id": "ap-q063",
+    "tema": "ripeam",
+    "pergunta": "As luzes de bordos, de mastro e de alcançado são:",
+    "correta": "Setorizadas para melhor identificar o movimento da embarcação, à noite",
+    "erradas": [
+      "Circulares",
+      "Circulares brancas",
+      "De acordo com o tipo de embarcação",
+      "Coloridas para melhor identificar o tipo de embarcação"
+    ],
+    "explicacao": "Luzes de bordos, de mastro e de alcançado têm setores definidos: pela combinação que você vê, sabe para onde a outra embarcação está indo.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 63"
+  },
+  {
+    "id": "ap-q064",
+    "tema": "ripeam",
+    "pergunta": "O holofote pode ser utilizado:",
+    "correta": "Em rios estreitos para, à noite, iluminar curvas",
+    "erradas": [
+      "Em canais de tráfego intenso, para evitar colisão, à noite",
+      "Para sinalizar que a embarcação encontra-se em perigo",
+      "Para se navegar no porto quando estiver com visibilidade restrita",
+      "Em qualquer lugar à noite"
+    ],
+    "explicacao": "O holofote pode ser usado em rios estreitos à noite para iluminar curvas, sem ofuscar quem vem em sentido contrário.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 64"
+  },
+  {
+    "id": "ap-q066",
+    "tema": "ripeam",
+    "pergunta": "Embarcações de comprimento de 12m, deverão ter suas luzes de bordos com alcance de:",
+    "correta": "2 milhas",
+    "erradas": [
+      "3 milhas",
+      "1 milha",
+      "4 milhas",
+      "5 milhas"
+    ],
+    "explicacao": "Embarcações de 12 m a 50 m: luzes de bordos com alcance de 2 milhas. Abaixo de 12 m, basta 1 milha.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 66"
+  },
+  {
+    "id": "ap-q067",
+    "tema": "ripeam",
+    "pergunta": "Uma embarcação exibindo três esferas dispostas em linha vertical estará:",
+    "correta": "Encalhada",
+    "erradas": [
+      "Fundeada",
+      "Atracada",
+      "Sem governo",
+      "Transportando cargas perigosas"
+    ],
+    "explicacao": "Três esferas pretas em linha vertical = embarcação encalhada. Uma esfera = fundeada.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 67"
+  },
+  {
+    "id": "ap-q084",
+    "tema": "sinalizacao",
+    "pergunta": "O balizamento de interior de porto obedecerá a regras definidas e deverá ser utilizado, pelo navegante, como:",
+    "correta": "Orientação para uma navegação segura",
+    "erradas": [
+      "Uma rota a ser seguida, obrigatoriamente, por qualquer embarcação",
+      "Uma separação de locais e zonas de tráfego, dos canais",
+      "Apenas um auxílio nas manobras de socorro de embarcações, em águas restritas",
+      "Uma rota a ser seguida, obrigatoriamente, por grandes embarcações"
+    ],
+    "explicacao": "O balizamento do interior do porto segue regras definidas e serve de orientação para navegar com segurança.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 84"
+  },
+  {
+    "id": "ap-q087",
+    "tema": "sinalizacao",
+    "pergunta": "Qual a cor da luz das bóias de sinais especiais?",
+    "correta": "Amarela",
+    "erradas": [
+      "Encarnada",
+      "Verde",
+      "Branca",
+      "Azul"
+    ],
+    "explicacao": "Sinais especiais são amarelos e, quando luminosos, têm luz amarela.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 87"
+  },
+  {
+    "id": "ap-q088",
+    "tema": "sinalizacao",
+    "pergunta": "O vão principal de uma ponte fixa, sob a qual deve ser conduzida a navegação, deve exibir no centro, sob a ponte:",
+    "correta": "Uma luz rápida branca",
+    "erradas": [
+      "Uma luz vermelha intermitente",
+      "Duas luzes verdes",
+      "Duas luzes brancas no vão central",
+      "Duas luzes, uma encarnada e outra verde"
+    ],
+    "explicacao": "O vão principal de uma ponte fixa, por onde deve passar a navegação, é marcado no centro com uma luz rápida branca.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 88"
+  },
+  {
+    "id": "ap-q091",
+    "tema": "sinalizacao",
+    "pergunta": "A marca de tope do sinal cardinal oeste é:",
+    "correta": "Dois cones pretos, um sobre o outro, ponta a ponta",
+    "erradas": [
+      "Dois cones pretos, um sobre o outro, base a base",
+      "Dois cones pretos, um ao lado do outro",
+      "Dois cones pretos, ambos com vértice para cima",
+      "Duas esferas pretas"
+    ],
+    "explicacao": "Cardinal oeste: dois cones pretos ponta a ponta (lembra uma \"cintura\", W de woman). Leste é base a base; norte, pontas para cima; sul, pontas para baixo.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 91"
+  },
+  {
+    "id": "ap-q092",
+    "tema": "sinalizacao",
+    "pergunta": "A numeração de canais é uma só para todo o balizamento, o balizamento encarnado e o verde receberão, respectivamente, números:",
+    "correta": "Ímpares e pares",
+    "erradas": [
+      "Pares e ímpares",
+      "Sequenciais iniciando de zero",
+      "Crescentes a partir do interior do canal",
+      "Não existe tal numeração"
+    ],
+    "explicacao": "Resposta segundo a apostila: encarnados com números ímpares e verdes com pares. Atenção: há materiais que usam a convenção inversa; confira na sua apostila oficial.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 92"
+  },
+  {
+    "id": "ap-q093",
+    "tema": "sinalizacao",
+    "pergunta": "Numa ponte que atravessava o rio observou-se um triângulo vermelho no pilar da ponte, isto significa que o:",
+    "correta": "Tráfego está à direita do pilar",
+    "erradas": [
+      "Tráfego está proibido",
+      "Tráfego é permitido com sentido único",
+      "Tráfego está à esquerda do pilar",
+      "Tráfego é permitido nos dois sentidos"
+    ],
+    "explicacao": "Triângulo vermelho no pilar da ponte: o tráfego passa à direita desse pilar.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 93"
+  },
+  {
+    "id": "ap-q094",
+    "tema": "primeiros_socorros",
+    "pergunta": "A exposição ao calor radiante ou ambiental, apresenta os seguintes sintomas:",
+    "correta": "Pulso fraco, temperatura baixa",
+    "erradas": [
+      "Dor de cabeça, pulso forte e rápido",
+      "Temperatura elevada, rosto afogueado",
+      "Pele quente e seca, geralmente desacordado",
+      "Pulso forte e temperatura alta"
+    ],
+    "explicacao": "Na exaustão pelo calor (exposição ao calor ambiental), o corpo entra em colapso circulatório: pulso fraco e temperatura baixa, pele fria e suada.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 94"
+  },
+  {
+    "id": "ap-q095",
+    "tema": "primeiros_socorros",
+    "pergunta": "Em qualquer acidente a bordo, ocorrendo o fato de o acidentado não conseguir respirar, deve-se iniciar rapidamente:",
+    "correta": "Respiração artificial",
+    "erradas": [
+      "Aquecimento no corpo da vítima",
+      "Exame do acidentado, retirando o necessário de suas roupas",
+      "Compressão manual no ferimento para estancar a hemorragia",
+      "O chamamento de socorro"
+    ],
+    "explicacao": "Se o acidentado não respira, inicie a respiração artificial imediatamente: sem oxigênio, o cérebro sofre lesão em poucos minutos.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 95"
+  },
+  {
+    "id": "ap-q096",
+    "tema": "primeiros_socorros",
+    "pergunta": "Se um indivíduo ficar muito tempo exposto a raios solares, na praia ou no campo, ele poderá ser vitimado por uma:",
+    "correta": "Insolação",
+    "erradas": [
+      "Hipotermia",
+      "Internação",
+      "Fadiga",
+      "Entorse"
+    ],
+    "explicacao": "Exposição prolongada aos raios solares causa insolação. Intermação é por ambiente muito quente; hipotermia é o contrário (frio).",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 96"
+  },
+  {
+    "id": "ap-q100",
+    "tema": "primeiros_socorros",
+    "pergunta": "Qual a frequência de sopros por minuto, numa respiração boca a boca?",
+    "correta": "10 a 15",
+    "erradas": [
+      "15 a 20",
+      "20 a 30",
+      "Mais de 30",
+      "Mais de 40"
+    ],
+    "explicacao": "Resposta da apostila: 10 a 15 sopros por minuto. Na RCP atual, com compressões, são 2 ventilações a cada 30 compressões.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 100"
+  },
+  {
+    "id": "ap-q101",
+    "tema": "primeiros_socorros",
+    "pergunta": "Qual é o outro sintoma que acompanha a parada cardíaca?",
+    "correta": "Menina dos olhos dilatada",
+    "erradas": [
+      "Palidez",
+      "Abaixamento rápido da temperatura do corpo",
+      "Ruborização da face",
+      "Vômitos"
+    ],
+    "explicacao": "Na parada cardíaca, falta oxigênio no cérebro e a pupila (\"menina dos olhos\") fica dilatada e não reage à luz.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 101"
+  },
+  {
+    "id": "ap-q102",
+    "tema": "primeiros_socorros",
+    "pergunta": "Qual a frequência ideal de compressão e descompressão do peito, na massagem cardíaca externa?",
+    "correta": "69 vezes por minuto",
+    "erradas": [
+      "30 vezes por minuto",
+      "60 vezes por minuto",
+      "69 vezes por segundo",
+      "79 vezes por minuto"
+    ],
+    "explicacao": "Resposta da apostila: 69 vezes por minuto. Atenção: a diretriz atual de RCP é de 100 a 120 compressões por minuto; se a prova trouxer essa opção, marque-a.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 102"
+  },
+  {
+    "id": "ap-q103",
+    "tema": "primeiros_socorros",
+    "pergunta": "Para imobilizar o braço, eu devo deixá-lo:",
+    "correta": "Dobrado",
+    "erradas": [
+      "Esticado",
+      "Na posição que quebrou",
+      "Em qualquer posição",
+      "Não devo imobilizar"
+    ],
+    "explicacao": "Imobiliza-se o braço dobrado (posição natural, apoiado em tipoia). A perna é imobilizada esticada.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 103"
+  },
+  {
+    "id": "ap-q104",
+    "tema": "primeiros_socorros",
+    "pergunta": "Como se deve aplicar o torniquete?",
+    "correta": "Utilizando um pano largo e um pedaço de madeira que se fixará ao pano, por meio de um nó e torcendo a madeira, a pressão interromperá a hemorragia",
+    "erradas": [
+      "Utilizando um pano grande sobre pressão, no local da hemorragia",
+      "Utilizando uma madeira amarrada no local, por tiras de pano grosso",
+      "Utilizando qualquer material isolante, para ser aplicado, juntamente com uma pomada anti-inflamatória",
+      "Utilizando um pano grosso, no local da hemorragia até estancar"
+    ],
+    "explicacao": "Torniquete: pano largo amarrado acima do ferimento, com um pedaço de madeira preso por um nó; girando a madeira, a pressão interrompe o sangramento.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 104"
+  },
+  {
+    "id": "ap-q105",
+    "tema": "primeiros_socorros",
+    "pergunta": "Os primeiros socorros são:",
+    "correta": "Medidas emergenciais de prestação de socorro, antes do encaminhamento médico",
+    "erradas": [
+      "Medidas preventivas de acidentes",
+      "Tratamento médico nas emergências de bordo",
+      "Operações de emergência a vítimas, em acidentes de trânsito",
+      "Métodos de auxílio a vítimas de acidentes"
+    ],
+    "explicacao": "Primeiros socorros são as medidas de emergência feitas no local, antes de a vítima receber atendimento médico.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 105"
+  },
+  {
+    "id": "ap-q106",
+    "tema": "primeiros_socorros",
+    "pergunta": "O que deve ser tentado no caso de parada cardíaca, e que às vezes funciona, de imediato?",
+    "correta": "Murro forte no peito",
+    "erradas": [
+      "Respiração boca a boca",
+      "Massagem nos punhos",
+      "Aquecimento do corpo",
+      "Choque elétrico"
+    ],
+    "explicacao": "Resposta da apostila: murro forte no peito. Hoje isso não é recomendado para leigos: o certo é chamar ajuda, iniciar compressões e usar o DEA se houver.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 106"
+  },
+  {
+    "id": "ap-q108",
+    "tema": "primeiros_socorros",
+    "pergunta": "Quantos litros de sangue temos no organismo?",
+    "correta": "6 litros",
+    "erradas": [
+      "4 litros",
+      "8 litros",
+      "10 litros",
+      "7 litros"
+    ],
+    "explicacao": "Um adulto tem cerca de 5 a 6 litros de sangue (a apostila usa 6). Perder grande parte disso leva ao choque.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 108"
+  },
+  {
+    "id": "ap-q109",
+    "tema": "primeiros_socorros",
+    "pergunta": "A saída de um líquido claro de um ferimento do ouvido significa:",
+    "correta": "Fratura de crânio",
+    "erradas": [
+      "Fratura de mandíbula",
+      "Ruptura do tímpano",
+      "Oclusão das vias aéreas",
+      "Hemorragia cerebral"
+    ],
+    "explicacao": "Líquido claro saindo do ouvido após pancada na cabeça pode ser líquor: sinal de fratura de crânio. Não tampe o ouvido.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 109"
+  },
+  {
+    "id": "ap-q110",
+    "tema": "primeiros_socorros",
+    "pergunta": "A vítima de hemorragia deve ser aquecida para:",
+    "correta": "Evitar o choque",
+    "erradas": [
+      "Evitar sangramento",
+      "Melhorar o seu conforto",
+      "Alimentar o calor",
+      "Evitar hipotermia"
+    ],
+    "explicacao": "Manter a vítima de hemorragia aquecida ajuda a evitar o estado de choque.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 110"
+  },
+  {
+    "id": "ap-q112",
+    "tema": "primeiros_socorros",
+    "pergunta": "A posição do pé de uma perna quebrada deve ser:",
+    "correta": "O mais natural possível",
+    "erradas": [
+      "Inclinada",
+      "Esticada",
+      "Tanto faz",
+      "Dobrado"
+    ],
+    "explicacao": "Na fratura de perna, o pé deve ficar na posição mais natural possível durante a imobilização.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 112"
+  },
+  {
+    "id": "ap-q114",
+    "tema": "primeiros_socorros",
+    "pergunta": "Quais as principais complicações de uma ferida?",
+    "correta": "Hemorragia e infecção",
+    "erradas": [
+      "Gangrena",
+      "Hemólise",
+      "Estado de choque",
+      "Gangrena e estado de choque"
+    ],
+    "explicacao": "As principais complicações de uma ferida são a hemorragia (perda de sangue) e a infecção.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 114"
+  },
+  {
+    "id": "ap-q116",
+    "tema": "primeiros_socorros",
+    "pergunta": "Quando não for possível realizar a respiração boca a boca por qualquer motivo podemos ventilar a vítima:",
+    "correta": "Pelo nariz",
+    "erradas": [
+      "Pelo ouvido",
+      "Com massagem cardíaca",
+      "Através de murros na boca e nariz",
+      "Fazemos apenas massagem cardíaca neste caso"
+    ],
+    "explicacao": "Se não der para ventilar boca a boca (lesão na boca, por exemplo), sopra-se pelo nariz, mantendo a boca da vítima fechada.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 116"
+  },
+  {
+    "id": "ap-q117",
+    "tema": "primeiros_socorros",
+    "pergunta": "Uma queimadura de 3º grau se caracteriza por:",
+    "correta": "Destruição completa da derme",
+    "erradas": [
+      "Bolhas de água",
+      "Vermelhidão na pele",
+      "Ausência de dor",
+      "Muita dor"
+    ],
+    "explicacao": "Queimadura de 3º grau destrói todas as camadas da pele (incluindo a derme). Bolhas são de 2º grau; vermelhidão, de 1º.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 117"
+  },
+  {
+    "id": "ap-q118",
+    "tema": "primeiros_socorros",
+    "pergunta": "O que fazer em caso de hipotermia?",
+    "correta": "Aquecê-lo de forma lenta e gradual",
+    "erradas": [
+      "Aquecê-lo rapidamente",
+      "Fazer massagens",
+      "Dar bebidas alcoólicas",
+      "Dar bastante líquidos"
+    ],
+    "explicacao": "Na hipotermia, reaqueça de forma lenta e gradual (roupas secas, cobertores, contato corporal). Nunca dê álcool nem esfregue o corpo.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 118"
+  },
+  {
+    "id": "ap-q119",
+    "tema": "primeiros_socorros",
+    "pergunta": "No caso de ingestão de substâncias corrosivas, diluir ou neutralizar essas substâncias pela ingestão de:",
+    "correta": "Água ou leite",
+    "erradas": [
+      "Remédios para enjoo",
+      "Bebidas geladas",
+      "Chocolate ou derivados de leite",
+      "Glicose"
+    ],
+    "explicacao": "Na ingestão de substâncias corrosivas, não provoque vômito: dê água ou leite para diluir e procure socorro.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 119"
+  },
+  {
+    "id": "ap-q120",
+    "tema": "primeiros_socorros",
+    "pergunta": "Qual a característica da queimadura de 4º grau?",
+    "correta": "São indolores",
+    "erradas": [
+      "São extremamente doloridas",
+      "Causam rápida destruição dos tecidos",
+      "Não podem ser tratadas por socorristas",
+      "Causam vermelhidão na pele"
+    ],
+    "explicacao": "Na queimadura de 4º grau a destruição chega a músculos e ossos; os nervos também são destruídos, por isso ela é indolor.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 120"
+  },
+  {
+    "id": "ap-q121",
+    "tema": "primeiros_socorros",
+    "pergunta": "Uma pessoa que passou longo tempo em ambientes muito aquecidos poderá ser vítima de:",
+    "correta": "Intermação",
+    "erradas": [
+      "Insolação",
+      "Hipotermia",
+      "Hemostasia",
+      "Hemorragia"
+    ],
+    "explicacao": "Intermação é causada por longa permanência em ambiente muito quente e abafado. Insolação é pela exposição direta ao sol.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 121"
+  },
+  {
+    "id": "ap-q123",
+    "tema": "incendio",
+    "pergunta": "Os sistemas fixos de combate a incêndio são:",
+    "correta": "Sistemas com difusores fixos",
+    "erradas": [
+      "Sistemas acoplados à rede de aguada",
+      "Sistemas com mangueira e esguichos",
+      "Sistema existente apenas em navios de grande porte",
+      "Úteis em qualquer embarcação"
+    ],
+    "explicacao": "Sistemas fixos de combate a incêndio têm difusores (bicos) instalados no local, usados onde o acesso é difícil, como a praça de máquinas.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 123"
+  },
+  {
+    "id": "ap-q126",
+    "tema": "incendio",
+    "pergunta": "São equipamentos de combate a incêndio mais comumente encontrados a bordo das embarcações de esporte e recreio:",
+    "correta": "Extintores portáteis",
+    "erradas": [
+      "Mangueira e esguichos",
+      "Sistemas fixos de co2",
+      "Ampolas de halon",
+      "Sistemas com difusores fixos"
+    ],
+    "explicacao": "Em embarcações de esporte e recreio, o equipamento mais comum de combate a incêndio são os extintores portáteis.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 126"
+  },
+  {
+    "id": "ap-q131",
+    "tema": "incendio",
+    "pergunta": "O incêndio da classe B é o:",
+    "correta": "Que ocorre em líquidos inflamáveis",
+    "erradas": [
+      "Que ocorre na presença de agente extintor",
+      "Que ocorre em materiais sólidos inflamáveis",
+      "Que ocorre em materiais elétricos",
+      "Que ocorre em metais combustíveis"
+    ],
+    "explicacao": "Classe B = líquidos inflamáveis (gasolina, óleo, tintas). Queima na superfície e não deixa resíduo.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 131"
+  },
+  {
+    "id": "ap-q132",
+    "tema": "incendio",
+    "pergunta": "Para se utilizar o extintor de CO2 deve-se:",
+    "correta": "Retirar o pino de segurança, segurar o difusor e apertar o gatilho, direcionando o jato, para a base do fogo",
+    "erradas": [
+      "Retirar o gatilho e apertar a trava de segurança",
+      "Direcioná-lo contra as chamas, invertendo sua posição",
+      "Pressionar o gatilho e dirigir o jato contra as chamas",
+      "Virá-lo de cabeça para baixo para misturar o gás"
+    ],
+    "explicacao": "Extintor de CO2: retire o pino de segurança, segure o difusor (ele gela) e aperte o gatilho, mirando na base do fogo.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 132"
+  },
+  {
+    "id": "ap-q133",
+    "tema": "incendio",
+    "pergunta": "Para se utilizar o extintor de espuma, deve-se:",
+    "correta": "Virar o extintor, com a tampa para baixo, e dirigir o jato sobre a base das chamas",
+    "erradas": [
+      "Apertar o gatilho e direcionar o jato para as chamas",
+      "Retirar o pino de segurança e direcioná-lo sobre os equipamentos elétricos",
+      "Apertar o gatilho e direcioná-lo sobre os líquidos inflamáveis",
+      "Apertar o gatilho e direcioná-lo sobre qualquer tipo de incêndio"
+    ],
+    "explicacao": "O extintor de espuma (modelo antigo, de inversão) é virado com a tampa para baixo para misturar os produtos; dirija o jato à base das chamas.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 133"
+  },
+  {
+    "id": "ap-q137",
+    "tema": "incendio",
+    "pergunta": "São agentes extintores:",
+    "correta": {
+      "itens": [
+        "água",
+        "CO2",
+        "espuma"
+      ]
+    },
+    "erradas": [
+      "Cobertores, gás hélio e CO2",
+      "Gás hélio e gasolina",
+      "Gases em geral",
+      "CO2 e líquidos em geral"
+    ],
+    "explicacao": "Agentes extintores são substâncias que apagam o fogo: água, CO2 e espuma (além do pó químico). Gasolina e gás hélio não.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 137"
+  },
+  {
+    "id": "ap-q139",
+    "tema": "legislacao",
+    "pergunta": "O registro da embarcação é feito no(a):",
+    "correta": "Tribunal Marítimo, com a expedição da Provisão de Registro de Propriedade Marítima",
+    "erradas": [
+      "Capitania dos Portos ou órgãos subordinados, com a emissão do Registro de Propriedade (RP)",
+      "DPC, com a emissão do Certificado de Registro de Embarcação (CRE)",
+      "Órgão de inscrição onde será emitido, além do Certificado de Inscrição, o Certificado de Registro de Propriedade Marítima (CRPM)",
+      "DHN"
+    ],
+    "explicacao": "O registro de propriedade é feito no Tribunal Marítimo, que expede a Provisão de Registro de Propriedade Marítima. A inscrição é que é feita na Capitania.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 139"
+  },
+  {
+    "id": "ap-q141",
+    "tema": "legislacao",
+    "pergunta": "Considerando as áreas seletivas para navegação, definidas pela NORMAM 03, as embarcações de propulsão a motor, reboque de esqui aquático, pára-quedas e painéis de publicidade poderão trafegar a partir de:",
+    "correta": "200 metros da linha base",
+    "erradas": [
+      "100 metros da linha base",
+      "300 metros da linha base",
+      "500 metros da linha base",
+      "600 metros da linha base"
+    ],
+    "explicacao": "Embarcações a motor, reboque de esqui aquático, paraquedas e painéis de publicidade só podem trafegar a partir de 200 m da linha base (praia).",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 141"
+  },
+  {
+    "id": "ap-q144",
+    "tema": "legislacao",
+    "pergunta": "O responsável pelo julgamento da infração é:",
+    "correta": "Autoridade Marítima Local",
+    "erradas": [
+      "Tribunal Marítimo",
+      "DPC",
+      "Inspetor Naval",
+      "DHN"
+    ],
+    "explicacao": "Quem julga a infração administrativa é a Autoridade Marítima local (Capitania, Delegacia ou Agência).",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 144"
+  },
+  {
+    "id": "ap-q145",
+    "tema": "legislacao",
+    "pergunta": "O prazo máximo da suspensão da habilitação é de:",
+    "correta": "12 meses",
+    "erradas": [
+      "30 dias",
+      "90 dias",
+      "120 dias",
+      "60 dias"
+    ],
+    "explicacao": "A suspensão do Certificado de Habilitação pode durar no máximo 12 meses, conforme a LESTA.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 145"
+  },
+  {
+    "id": "ap-q148",
+    "tema": "legislacao",
+    "pergunta": "O comandante, no exercício de suas funções e para garantia da segurança das pessoas, da embarcação e da sua carga, pode:",
+    "correta": "Ordenar o desembarque de qualquer pessoa",
+    "erradas": [
+      "Abandonar o barco",
+      "Encalhar a embarcação",
+      "Dispensar o prático",
+      "Cancelar a navegação"
+    ],
+    "explicacao": "Pela LESTA, o comandante pode ordenar o desembarque de qualquer pessoa para garantir a segurança de pessoas, embarcação e carga.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 148"
+  },
+  {
+    "id": "ap-q149",
+    "tema": "legislacao",
+    "pergunta": "Qual documento o proprietário de um barco de lazer assina assumindo a responsabilidade pelas condições de operação da embarcação?",
+    "correta": "Termo de Responsabilidade",
+    "erradas": [
+      "Plano de navegação",
+      "Aviso de Saída",
+      "Certificado de Isenção",
+      "Título de Inscrição"
+    ],
+    "explicacao": "No Termo de Responsabilidade, o proprietário assume a responsabilidade pelas condições de operação e segurança da embarcação de lazer.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 149"
+  },
+  {
+    "id": "ap-q150",
+    "tema": "legislacao",
+    "pergunta": "Qual o limite de aproximação máximo das praias para embarcações a vela e a remo?",
+    "correta": "100m da linha base",
+    "erradas": [
+      "200m da linha base",
+      "300m da linha base",
+      "400m da linha base",
+      "500m da linha base"
+    ],
+    "explicacao": "Embarcações a vela e a remo podem se aproximar até 100 m da linha base. As a motor só trafegam a partir de 200 m.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 150"
+  },
+  {
+    "id": "ap-q151",
+    "tema": "legislacao",
+    "pergunta": "Como se chama a linha de arrebentação das ondas ou, no caso de lagoas, onde se inicia o espelho d’água?",
+    "correta": "Linha base",
+    "erradas": [
+      "Linha de aproximação",
+      "Linha máxima",
+      "Linha de fundeio",
+      "Loxodrômica"
+    ],
+    "explicacao": "Linha base é a linha de arrebentação das ondas (ou, em lagoas e rios, onde começa o espelho d'água): é a referência das distâncias da praia.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 151"
+  },
+  {
+    "id": "ap-q152",
+    "tema": "salvatagem",
+    "pergunta": "As balsas salva-vidas devem ser revisadas a cada:",
+    "correta": "18 meses",
+    "erradas": [
+      "12 meses",
+      "24 meses",
+      "36 meses",
+      "48 meses"
+    ],
+    "explicacao": "Segundo a apostila, as balsas salva-vidas devem ser revisadas a cada 18 meses, em estação de manutenção credenciada.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 152"
+  },
+  {
+    "id": "ap-q153",
+    "tema": "legislacao",
+    "pergunta": "A infração a Rlesta e seu autor material serão constatados:",
+    "correta": "No momento em que for praticada a infração, mediante apuração ou por inquérito administrativo",
+    "erradas": [
+      "Somente no momento em que for praticada a infração",
+      "Até 24 horas depois de praticada a infração",
+      "Até 7 dias depois de praticada a infração",
+      "No dia que o infrator se apresentar a CP, DL ou AG"
+    ],
+    "explicacao": "A infração e o autor são constatados no momento da infração, ou depois, mediante apuração ou inquérito administrativo.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 153"
+  },
+  {
+    "id": "ap-q154",
+    "tema": "legislacao",
+    "pergunta": "Caso a irregularidade causadora da apreensão de uma embarcação não seja sanada no prazo devido, a embarcação:",
+    "correta": "Será leiloada ou incorporada aos bens da União",
+    "erradas": [
+      "Será desmanchada",
+      "Terá sua inscrição cancelada",
+      "Não poderá mais navegar",
+      "Será doada"
+    ],
+    "explicacao": "Se a irregularidade que causou a apreensão não for sanada no prazo, a embarcação pode ser leiloada ou incorporada aos bens da União.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 154"
+  },
+  {
+    "id": "ap-q155",
+    "tema": "legislacao",
+    "pergunta": "A irregularidade determinante da apreensão da embarcação deve ser sanada em um prazo de:",
+    "correta": "90 dias",
+    "erradas": [
+      "30 dias",
+      "60 dias",
+      "120 dias",
+      "15 dias"
+    ],
+    "explicacao": "O proprietário tem 90 dias para sanar a irregularidade que levou à apreensão da embarcação.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 155"
+  },
+  {
+    "id": "ap-q156",
+    "tema": "salvatagem",
+    "pergunta": "Uma embarcação em faina de \"homem ao mar\", deve içar a bandeira:",
+    "correta": "Oscar",
+    "erradas": [
+      "Zulu",
+      "Bravo",
+      "Charlie",
+      "Alfa"
+    ],
+    "explicacao": "Bandeira Oscar (O) = homem ao mar. Bandeira Alfa (A) = mergulhador na água, mantenha-se afastado.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 156"
+  },
+  {
+    "id": "ap-q157",
+    "tema": "salvatagem",
+    "pergunta": "Uma embarcação que estiver com mergulhadores içará uma bandeira que significa “estou com mergulhadores a bordo, mantenha-se afastado” essa bandeira é a :",
+    "correta": "Alfa",
+    "erradas": [
+      "Zulu",
+      "Oscar",
+      "Charlie",
+      "Bravo"
+    ],
+    "explicacao": "Bandeira Alfa (azul e branca) = estou com mergulhadores, mantenha-se afastado e passe devagar. Oscar é homem ao mar.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 157"
+  },
+  {
+    "id": "ap-q158",
+    "tema": "salvatagem",
+    "pergunta": "São equipamentos de salvatagem, exigidos em embarcações de esporte e recreio, exceto:",
+    "correta": "Baleeira",
+    "erradas": [
+      "Balsa salva-vidas",
+      "Colete salva-vidas",
+      "Bóia circular",
+      "Fogos pirotécnicos"
+    ],
+    "explicacao": "Baleeira é a embarcação salva-vidas de navios grandes; não é exigida em esporte e recreio. Balsa, coletes, bóia e pirotécnicos podem ser.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 158"
+  },
+  {
+    "id": "ap-q159",
+    "tema": "salvatagem",
+    "pergunta": "Colete salva-vidas deve ser:",
+    "correta": "Amarrado ao corpo, com a parte flutuante para frente",
+    "erradas": [
+      "Amarrado ao corpo, com a parte flutuante para as costas",
+      "Conduzido pelo náufrago, na mão",
+      "Jogado na água, para o náufrago se apoiar",
+      "Usado para o náufrago sentar"
+    ],
+    "explicacao": "O colete deve ser vestido e amarrado ao corpo, com a parte flutuante para a frente, para manter o rosto fora d'água.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 159"
+  },
+  {
+    "id": "ap-q160",
+    "tema": "sobrevivencia",
+    "pergunta": "As cobras podem ser identificadas como venenosas, ou não, através de:",
+    "correta": "Suas pupilas e seu rabo",
+    "erradas": [
+      "Seu rabo e sua coloração",
+      "Suas pupilas e sua coloração",
+      "Seu rabo e seu comprimento",
+      "Suas presas e cor"
+    ],
+    "explicacao": "Segundo o material de estudo, identifica-se a cobra venenosa pelas pupilas (em fenda) e pelo rabo (que afina de repente).",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 160"
+  },
+  {
+    "id": "ap-q164",
+    "tema": "sobrevivencia",
+    "pergunta": "São perigos à embarcação, em águas interiores, exceto:",
+    "correta": "Correnteza dos rios e marolas",
+    "erradas": [
+      "Toras de madeira flutuando",
+      "Troncos de árvores flutuando",
+      "Pedras e bancos de areia",
+      "Locais rasos"
+    ],
+    "explicacao": "Toras, troncos, pedras, bancos de areia e locais rasos são perigos em águas interiores. Correnteza e marolas são condições normais de navegação.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 164"
+  },
+  {
+    "id": "ap-q165",
+    "tema": "embarcacao",
+    "pergunta": "Nunca devemos:",
+    "correta": "Exceder o limite permitido de pessoas a bordo",
+    "erradas": [
+      "Deixar que as pessoas se concentrem na proa ou na popa da embarcação",
+      "Colocar pesos no fundo da embarcação",
+      "Permitir que pessoas sem colete embarquem a bordo",
+      "Navegar com segurança"
+    ],
+    "explicacao": "Nunca exceda a lotação: excesso de pessoas compromete a estabilidade e a borda livre, e é infração grave.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 165"
+  },
+  {
+    "id": "ap-q166",
+    "tema": "sobrevivencia",
+    "pergunta": "São perigos ao náufrago nos rios, exceto:",
+    "correta": "Tubarão",
+    "erradas": [
+      "Piranha",
+      "Candirú",
+      "Jacaré",
+      "Cobras"
+    ],
+    "explicacao": "Nos rios, os perigos são piranha, candiru, jacaré e cobras. Tubarão vive no mar.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 166"
+  },
+  {
+    "id": "ap-q167",
+    "tema": "sobrevivencia",
+    "pergunta": "As ______ ficam na lama, nas beiras dos rios e têm um ferrão venenoso, na ponta do rabo:",
+    "correta": "Arraias",
+    "erradas": [
+      "Cobras",
+      "Piranhas",
+      "Rãs",
+      "Pedras"
+    ],
+    "explicacao": "As arraias ficam escondidas na lama das margens e têm um ferrão venenoso no rabo. Ao entrar no rio, arraste os pés.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 167"
+  },
+  {
+    "id": "ap-q168",
+    "tema": "sobrevivencia",
+    "pergunta": "A pessoa deve procurar abandonar a embarcação:",
+    "correta": "Com roupas adequadas e material de salvatagem",
+    "erradas": [
+      "Com seus pertences pessoais e muita roupa",
+      "Com roupas de mergulho e seus pertences pessoais",
+      "Com material de salvatagem e roupas pesadas",
+      "Com seus pertences pessoais e pouca roupa"
+    ],
+    "explicacao": "Abandone a embarcação com roupas adequadas (que protegem do frio) e material de salvatagem, nunca com pertences pesados.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 168"
+  },
+  {
+    "id": "ap-q169",
+    "tema": "salvatagem",
+    "pergunta": "Em caso de “homem ao mar”, qualquer pessoa que veja o fato deve gritar imediatamente, informando:",
+    "correta": "O bordo",
+    "erradas": [
+      "O nome da pessoa",
+      "O nome do local",
+      "Ao Comandante o fato",
+      "O nome da embarcação"
+    ],
+    "explicacao": "Ao ver alguém cair, grite \"homem ao mar por boreste/bombordo\": o bordo diz para que lado manobrar, e não tire os olhos da pessoa.",
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 169"
+  }
+]

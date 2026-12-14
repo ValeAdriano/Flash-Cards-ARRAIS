@@ -3,7 +3,7 @@
 Flashcards de múltipla escolha com repetição espaçada (estilo Anki) para a prova de **Arrais-Amador**.
 Feito só com React, sem backend: o progresso fica salvo no próprio aparelho (`localStorage`).
 
-- 248 questões em 10 temas, todas com explicação
+- 372 questões em 10 temas, todas com explicação (248 do site suportelan.com.br + 124 da Apostila Arrais Amador e Motonauta)
 - **Estudar**: repetição espaçada como no Anki (Errei · Difícil · Bom · Fácil, etapas, limites diários, desfazer)
 - **Treino**: você escolhe quantas questões, quais temas e como distribuir entre eles
 - **Prova real**: 40 questões, 2 horas, nota mínima 5,0 — igual à da Capitania
@@ -136,4 +136,4 @@ src/pages/                 telas
 
 Tudo fica no navegador do aparelho. Limpar os dados do navegador apaga o progresso: use **Ajustes → Exportar backup** de vez em quando e **Importar backup** para levar a outro aparelho.
 
-Conteúdo das questões baseado no material gratuito de [suportelan.com.br](https://suportelan.com.br/). Na dúvida, confira na NORMAM-211/212 e na Capitania dos Portos.
+Conteúdo das questões baseado no material gratuito de [suportelan.com.br](https://suportelan.com.br/) e na Apostila Arrais Amador e Motonauta (arquivo `src/data/questoes/apostila.json`, ids `ap-…`). Na dúvida, confira na NORMAM-211/212 e na Capitania dos Portos.
