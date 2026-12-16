@@ -2,7 +2,7 @@ import type { DadosSalvos } from '../types'
 import { CONFIG_PADRAO } from './srs'
 
 export const CHAVE = 'arrais-flashcards:v1'
-export const VERSAO = 2
+export const VERSAO = 3
 const MAX_REGISTROS = 5000
 
 export function dadosIniciais(): DadosSalvos {

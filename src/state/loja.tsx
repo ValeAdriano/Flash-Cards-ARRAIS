@@ -3,6 +3,7 @@ import { QUESTOES } from '../data/carregar'
 import { VERSAO, carregarDados, dadosIniciais, salvarDados } from '../lib/armazenamento'
 import { chaveDia } from '../lib/datas'
 import { intercalarPorTema } from '../lib/aleatoriedade'
+import { EQUIVALENCIAS } from '../data/equivalencias'
 import { agendar, estadoNovo } from '../lib/srs'
 import type { Config, DadosSalvos, Diario, EstadoCard, Nota, RegistroResposta, ResultadoProva, Sessao } from '../types'
 
@@ -56,9 +57,26 @@ function reordenarNovos(cards: Record<string, EstadoCard>): Record<string, Estad
   return r
 }
 
+/**
+ * Leva o progresso de questões do site para a equivalente da apostila (mesmo conteúdo),
+ * quando a da apostila ainda não foi respondida. O card do site continua salvo como estava.
+ */
+export function herdarProgresso(cards: Record<string, EstadoCard>): Record<string, EstadoCard> {
+  const r = { ...cards }
+  for (const [idApostila, idSite] of Object.entries(EQUIVALENCIAS)) {
+    const site = cards[idSite]
+    const apostila = cards[idApostila]
+    if (!site || site.acertos + site.erros === 0) continue
+    if (apostila && apostila.acertos + apostila.erros > 0) continue
+    r[idApostila] = { ...site, ordem: apostila?.ordem ?? site.ordem, marcado: apostila?.marcado || site.marcado, suspenso: apostila?.suspenso }
+  }
+  return r
+}
+
 /** Atualiza dados salvos por versões antigas do app. */
 function migrar(d: DadosSalvos): DadosSalvos {
   if (d.versao < 2) d = { ...d, cards: reordenarNovos(d.cards) } // v2: fila de novos intercalada por tema
+  if (d.versao < 3) d = { ...d, cards: herdarProgresso(d.cards) } // v3: progresso do site → apostila
   return { ...d, versao: VERSAO }
 }
 

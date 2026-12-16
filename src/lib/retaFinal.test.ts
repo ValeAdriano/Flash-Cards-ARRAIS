@@ -76,3 +76,18 @@ describe('modo reta final', () => {
     expect(contarRetaFinal({ questoes: qs, cards: {}, cfg, diario: { dia: '', novos: 500, revisoes: 0 }, agora }).novos).toBe(231)
   })
 })
+
+describe('herança de progresso site → apostila', async () => {
+  const { herdarProgresso } = await import('../state/loja')
+  const { EQUIVALENCIAS } = await import('../data/equivalencias')
+  const [idAp, idSite] = Object.entries(EQUIVALENCIAS)[0]
+  it('copia o progresso do site quando a da apostila não foi respondida', () => {
+    const r = herdarProgresso({ [idSite]: card({ fase: 'revisao', acertos: 3, erros: 1, ordem: 9 }), [idAp]: card({ ordem: 2 }) })
+    expect(r[idAp]).toMatchObject({ fase: 'revisao', acertos: 3, erros: 1, ordem: 2 })
+    expect(r[idSite].acertos).toBe(3)
+  })
+  it('não mexe na da apostila se ela já tem respostas', () => {
+    const r = herdarProgresso({ [idSite]: card({ acertos: 3 }), [idAp]: card({ acertos: 1, erros: 2 }) })
+    expect(r[idAp]).toMatchObject({ acertos: 1, erros: 2 })
+  })
+})
