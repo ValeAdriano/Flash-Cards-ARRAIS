@@ -126,17 +126,19 @@ Para criar um **tema novo**, adicione uma linha em `src/data/temas.ts` (id, nome
 
 Liga sozinho na véspera e no dia da prova (ou force em Ajustes → Prova). O estudo passa a misturar:
 
-1. **60% das vezes**, um erro recente que já venceu (volta em minutos);
-2. o resto, **metade revisões vencidas** e **metade a questão de maior prioridade**:
+1. **35%**: uma questão **nunca vista** (enquanto houver), para cobrir o banco todo antes da prova;
+2. **40%**: um **erro recente** que já venceu (volta em minutos) — inclui o que você marcou como **"Chutei"**;
+3. o resto: **metade revisões vencidas** e **metade a questão de maior prioridade**:
 
 ```
 vistas     = acertos + erros
 taxaErro   = (erros + 1) / (vistas + 2)
 poucoVista = 1 / (1 + vistas)
-prioridade = 0,6 × taxaErro + 0,4 × poucoVista (+0,15 se errou nas últimas 24 h, + pequeno sorteio)
+prioridade = 0,6 × taxaErro + 0,4 × poucoVista
+             (+0,15 se errou nas últimas 24 h, +0,12/+0,20 se acertou mas levou mais de 20 s/40 s, + pequeno sorteio)
 ```
 
-Quem você mais erra e quem você menos viu vem antes; o que acabou de responder (10 min) fica de fora e o tema não se repete em seguida. Não há limite de novos neste modo. Código em `src/lib/retaFinal.ts`.
+Quem você mais erra, menos viu ou acertou com dúvida vem antes. Ao acertar, o botão **"Chutei"** conta a resposta como erro e traz a questão de volta em 1 min; o que acabou de responder (10 min) fica de fora e o tema não se repete em seguida. Não há limite de novos neste modo. Código em `src/lib/retaFinal.ts`.
 
 ## Aleatoriedade
 

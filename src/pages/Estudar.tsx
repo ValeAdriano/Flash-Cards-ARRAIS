@@ -64,8 +64,10 @@ export default function Estudar() {
       if (!atual || escolhida === undefined) return
       const certa = atual.alternativas[escolhida].correta
       const n: Nota = certa ? nota : 1
+      // "Chutei" (nota 1 numa resposta certa) conta como erro: a questão ainda não está sabida.
+      const sabia = certa && n !== 1
       ultimoId.current = atual.id
-      despachar({ tipo: 'responder', id: atual.id, nota: n, acertou: certa, ms: Date.now() - atual.inicio, modo: 'estudo', contarLimite: true, agora: Date.now() })
+      despachar({ tipo: 'responder', id: atual.id, nota: n, acertou: sabia, ms: Date.now() - atual.inicio, modo: 'estudo', contarLimite: true, agora: Date.now() })
       setAtual(null)
     },
     [atual, escolhida, despachar],
@@ -181,7 +183,7 @@ export default function Estudar() {
   }
 
   const botoes: { nota: Nota; rotulo: string; classe: string }[] = [
-    { nota: 1, rotulo: 'Errei', classe: 'b-errei' },
+    { nota: 1, rotulo: 'Chutei', classe: 'b-errei' },
     { nota: 2, rotulo: 'Difícil', classe: 'b-dificil' },
     { nota: 3, rotulo: 'Bom', classe: 'b-bom' },
     { nota: 4, rotulo: 'Fácil', classe: 'b-facil' },
@@ -223,7 +225,7 @@ export default function Estudar() {
           <p className="faixa-reta">
             🔥 <b>Reta final:</b> revisões misturadas com as que você mais erra e menos viu
             {estado && estado.acertos + estado.erros > 0
-              ? ` · esta: ${estado.acertos} acerto(s), ${estado.erros} erro(s)`
+              ? ` · esta: ${estado.acertos} acerto(s), ${estado.erros} erro(s)${estado.ultimaCerta && (estado.ultimoMs ?? 0) > 20_000 ? ', último acerto lento' : ''}`
               : ' · esta: nunca vista'}
           </p>
         )}
@@ -253,7 +255,7 @@ export default function Estudar() {
               Continuar <small>· volta em {formatarIntervalo(previsao[1])}</small>
             </button>
           )}
-          {acertou && <p className="dica-botoes">Acertou no chute? Toque em "Errei" para rever logo.</p>}
+          {acertou && <p className="dica-botoes">Acertou no chute ou ficou em dúvida? Toque em "Chutei": a questão volta logo.</p>}
         </div>
       )}
     </>

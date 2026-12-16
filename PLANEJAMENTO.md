@@ -183,8 +183,9 @@ Verificado com o banco real: num treino de 40, zero temas repetidos em sequênci
 ## 4.8 Modo reta final
 
 Na véspera e no dia da prova (automático, ou forçado em Ajustes), o estudo deixa de seguir só o agendamento:
-60% das vezes traz um erro recente já vencido; no restante, alterna meio a meio entre revisões vencidas e a questão de maior
-prioridade, com `prioridade = 0,6 × (erros+1)/(vistas+2) + 0,4 × 1/(1+vistas) + 0,15 se errou nas últimas 24 h + sorteio(0–0,05)`.
+35% nunca vistas (cobertura), 40% erros recentes já vencidos (inclui "Chutei", que conta como erro); no restante, meio a meio
+revisões vencidas e maior prioridade: `0,6 × (erros+1)/(vistas+2) + 0,4 × 1/(1+vistas) + 0,15 se errou nas últimas 24 h
++ 0,12 (20 s) / 0,20 (40 s) se o último acerto foi lento + sorteio(0–0,05)`.
 Respondidas há menos de 10 min ficam de fora; evita repetir o tema; sem limite de novos (`src/lib/retaFinal.ts`).
 
 ## 5. Como adicionar perguntas

@@ -6,11 +6,10 @@ import { venceEfetivo } from './srs'
 /**
  * MODO RETA FINAL (véspera e dia da prova)
  *
- * Em vez de seguir só o agendamento, o estudo mistura:
- *   1) 60% das vezes, se houver: um card em aprendizado que já venceu (o que você acabou de errar
- *      volta em minutos). Nos outros 40% segue para a mistura abaixo, para não travar só nos erros;
- *   2) da mistura, metade das vezes: uma REVISÃO VENCIDA (o que o agendamento manda rever hoje);
- *   3) a outra metade: a questão de MAIOR PRIORIDADE.
+ * Em vez de seguir só o agendamento, o estudo sorteia o que vem a seguir:
+ *   35%  uma questão NUNCA VISTA (enquanto houver), para cobrir todo o banco antes da prova;
+ *   40%  um ERRO RECENTE que já venceu (o que você errou ou chutou volta em minutos);
+ *   o resto (ou quando faltar o anterior): metade REVISÃO VENCIDA, metade MAIOR PRIORIDADE.
  *
  * Prioridade de uma questão (quanto maior, mais cedo ela vem):
  *
@@ -19,6 +18,7 @@ import { venceEfetivo } from './srs'
  *   poucoVista = 1 / (1 + vistas)                → nunca vista = 1; vista 1 vez = 0,5; vista 4 vezes = 0,2
  *   prioridade = 0,6 × taxaErro + 0,4 × poucoVista
  *                + 0,15 se errou nas últimas 24 h
+ *                + 0,12 se acertou mas demorou mais de 20 s (+0,20 se mais de 40 s): acerto lento = dúvida
  *                + sorteio de 0 a 0,05 (para variar entre questões empatadas)
  *
  * Questões respondidas nos últimos 10 minutos ficam de fora, para não repetir em seguida,
@@ -43,7 +43,15 @@ export function prioridade(e: EstadoCard | undefined, agora: number, rnd: () => 
   const taxaErro = (erros + 1) / (vistas + 2)
   const poucoVista = 1 / (1 + vistas)
   const errouRecente = e?.ultimoErro && agora - e.ultimoErro < DIA_MS ? 0.15 : 0
-  return 0.6 * taxaErro + 0.4 * poucoVista + errouRecente + rnd() * 0.05
+  return 0.6 * taxaErro + 0.4 * poucoVista + errouRecente + bonusLento(e) + rnd() * 0.05
+}
+
+/** Acertou, mas demorou: provavelmente ficou em dúvida. */
+export function bonusLento(e: EstadoCard | undefined): number {
+  if (!e?.ultimaCerta || !e.ultimoMs) return 0
+  if (e.ultimoMs > 40_000) return 0.2
+  if (e.ultimoMs > 20_000) return 0.12
+  return 0
 }
 
 interface Entrada {
@@ -96,12 +104,12 @@ export function proximoRetaFinal(
   entrada: Entrada,
   rnd: () => number = aleatorio,
   evitar?: string,
-): { id: string | null; motivo?: 'aprendizado' | 'revisao' | 'prioridade' } {
+): { id: string | null; motivo?: 'nova' | 'aprendizado' | 'revisao' | 'prioridade' } {
   const { agora, cards, questoes } = entrada
   const { aprendendo, revisar, livres } = separar(entrada)
   const temaAnterior = evitar ? questoes.find((q) => q.id === evitar)?.tema : undefined
 
-  // 1) O que você acabou de errar e já venceu (60% das vezes; sempre, se não houver outra opção).
+  // Erros recentes já vencidos (40%; sempre, se não houver outra opção).
   const vencidos = aprendendo.filter((x) => x.vence <= agora && x.q.id !== evitar)
   const sorteio = rnd()
 
@@ -116,7 +124,17 @@ export function proximoRetaFinal(
     .sort((a, b) => b.p - a.p)
   const revs = revisar.filter((x) => x.q.id !== evitar)
 
-  if (vencidos.length && (sorteio < 0.6 || (revs.length === 0 && candidatos.length === 0)))
+  // Nunca vistas: garantem 35% das escolhas enquanto houver (cobertura do banco).
+  const nuncaVistas = candidatos.filter((x) => {
+    const e = cards[x.q.id]
+    return !e || e.acertos + e.erros === 0
+  })
+  if (nuncaVistas.length && sorteio < 0.35) {
+    const topo = nuncaVistas.slice(0, 5)
+    const n = topo.find((x) => x.q.tema !== temaAnterior) ?? topo[0]
+    return { id: n.q.id, motivo: 'nova' }
+  }
+  if (vencidos.length && (sorteio < 0.75 || (revs.length === 0 && candidatos.length === 0)))
     return { id: vencidos[0].q.id, motivo: 'aprendizado' }
 
   // 2) e 3) Metade revisão vencida, metade prioridade.

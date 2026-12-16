@@ -54,6 +54,9 @@ export interface EstadoCard {
   erros: number
   ultimaVez?: number
   ultimoErro?: number
+  /** Tempo da última resposta (ms) e se ela foi certa: acerto lento conta como ponto fraco. */
+  ultimoMs?: number
+  ultimaCerta?: boolean
   suspenso?: boolean
   marcado?: boolean
   /** Posição sorteada na fila de novos. */

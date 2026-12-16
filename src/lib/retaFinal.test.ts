@@ -32,14 +32,14 @@ describe('modo reta final', () => {
     expect(prioridade(card({ acertos: 1, erros: 1 }), agora, fixo)).toBeGreaterThan(prioridade(card({ acertos: 5, erros: 5 }), agora, fixo))
   })
 
-  it('o que acabou de errar e venceu vem primeiro na maioria das vezes (60%)', () => {
+  it('erro recente vencido vem em ~40% (35% vão para nunca vistas)', () => {
     const qs = [q('a1'), q('a2'), q('a3')]
     const cards = { a2: card({ fase: 'reaprendendo', vence: agora - 1000, erros: 1 }) }
     expect(proximoRetaFinal({ questoes: qs, cards, cfg, diario: zero, agora }, fixo).id).toBe('a2')
     let n = 0
     for (let k = 0; k < 1000; k++) if (proximoRetaFinal({ questoes: qs, cards, cfg, diario: zero, agora }).id === 'a2') n++
-    expect(n).toBeGreaterThan(520)
-    expect(n).toBeLessThan(680)
+    expect(n).toBeGreaterThan(330)
+    expect(n).toBeLessThan(470)
   })
   it('se só sobrou aprendizado vencido, ele sempre vem', () => {
     const qs = [q('a2')]
@@ -47,7 +47,7 @@ describe('modo reta final', () => {
     for (let k = 0; k < 50; k++) expect(proximoRetaFinal({ questoes: qs, cards, cfg, diario: zero, agora }).id).toBe('a2')
   })
 
-  it('mistura revisões vencidas (~metade) com prioridade (resto)', () => {
+  it('mistura revisões vencidas (~1/3) com nunca vistas e prioridade', () => {
     const qs = [...Array(20)].map((_, i) => q(`r${i}`, i % 2 ? 'a' : 'b')).concat([...Array(20)].map((_, i) => q(`p${i}`, i % 2 ? 'a' : 'b')))
     const cards: Record<string, EstadoCard> = {}
     for (let i = 0; i < 20; i++) cards[`r${i}`] = card({ fase: 'revisao', intervalo: 1, vence: agora - DIA, ultimaVez: agora - 2 * DIA, acertos: 3 })
@@ -56,8 +56,9 @@ describe('modo reta final', () => {
       const r = proximoRetaFinal({ questoes: qs, cards, cfg, diario: zero, agora })
       if (r.motivo === 'revisao') revisoes++
     }
-    expect(revisoes).toBeGreaterThan(150)
-    expect(revisoes).toBeLessThan(250)
+    // 35% vão para as nunca vistas; das outras 65%, metade revisão → ~32%
+    expect(revisoes).toBeGreaterThan(95)
+    expect(revisoes).toBeLessThan(165)
   })
 
   it('prioridade escolhe a que mais erra e ignora as respondidas há menos de 10 min', () => {
@@ -74,6 +75,24 @@ describe('modo reta final', () => {
   it('sem limite de novos: conta as nunca vistas', () => {
     const qs = [...Array(231)].map((_, i) => q(`n${i}`))
     expect(contarRetaFinal({ questoes: qs, cards: {}, cfg, diario: { dia: '', novos: 500, revisoes: 0 }, agora }).novos).toBe(231)
+  })
+})
+
+describe('cobertura e acerto lento', () => {
+  it('nunca vistas ficam com ~35% das escolhas enquanto existirem', () => {
+    const qs = [...Array(30)].map((_, i) => q(`v${i}`, i % 2 ? 'a' : 'b')).concat([...Array(30)].map((_, i) => q(`n${i}`, i % 2 ? 'a' : 'b')))
+    const cards: Record<string, EstadoCard> = {}
+    for (let i = 0; i < 30; i++) cards[`v${i}`] = card({ fase: 'revisao', vence: agora + 3 * DIA, acertos: 1, erros: 2, ultimoErro: agora - 2 * DIA })
+    let novas = 0
+    for (let k = 0; k < 1000; k++) if (proximoRetaFinal({ questoes: qs, cards, cfg, diario: zero, agora }).motivo === 'nova') novas++
+    expect(novas).toBeGreaterThan(300)
+  })
+  it('acerto lento sobe a prioridade; acerto rápido não', () => {
+    const rapido = card({ fase: 'revisao', acertos: 2, erros: 0, ultimaCerta: true, ultimoMs: 6_000 })
+    const lento = { ...rapido, ultimoMs: 30_000 }
+    const muitoLento = { ...rapido, ultimoMs: 55_000 }
+    expect(prioridade(lento, agora, fixo)).toBeCloseTo(prioridade(rapido, agora, fixo) + 0.12)
+    expect(prioridade(muitoLento, agora, fixo)).toBeCloseTo(prioridade(rapido, agora, fixo) + 0.2)
   })
 })
 

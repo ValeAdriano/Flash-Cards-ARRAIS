@@ -73,10 +73,24 @@ export function herdarProgresso(cards: Record<string, EstadoCard>): Record<strin
   return r
 }
 
+/** Preenche tempo e resultado da última resposta de cada card a partir do histórico (também para as herdadas do site). */
+function ultimaRespostaDoHistorico(cards: Record<string, EstadoCard>, registros: DadosSalvos['registros']) {
+  const ultima = new Map<string, { ms: number; certa: boolean }>()
+  for (const r of registros) ultima.set(r.id, { ms: r.ms, certa: r.acertou })
+  const r = { ...cards }
+  for (const id of Object.keys(r)) {
+    if (r[id].ultimoMs !== undefined) continue
+    const u = ultima.get(id) ?? (EQUIVALENCIAS[id] ? ultima.get(EQUIVALENCIAS[id]) : undefined)
+    if (u) r[id] = { ...r[id], ultimoMs: u.ms, ultimaCerta: u.certa }
+  }
+  return r
+}
+
 /** Atualiza dados salvos por versões antigas do app. */
 function migrar(d: DadosSalvos): DadosSalvos {
   if (d.versao < 2) d = { ...d, cards: reordenarNovos(d.cards) } // v2: fila de novos intercalada por tema
   if (d.versao < 3) d = { ...d, cards: herdarProgresso(d.cards) } // v3: progresso do site → apostila
+  if (d.versao < 4) d = { ...d, cards: ultimaRespostaDoHistorico(d.cards, d.registros) } // v4: acerto lento
   return { ...d, versao: VERSAO }
 }
 
@@ -86,10 +100,9 @@ export function diarioDeHoje(d: DadosSalvos, agora: number): Diario {
   return d.diario.dia === dia ? d.diario : { dia, novos: 0, revisoes: 0 }
 }
 
-function contarResposta(e: EstadoCard, acertou: boolean, agora: number): EstadoCard {
-  return acertou
-    ? { ...e, acertos: e.acertos + 1 }
-    : { ...e, erros: e.erros + 1, ultimoErro: agora }
+function contarResposta(e: EstadoCard, acertou: boolean, agora: number, ms: number): EstadoCard {
+  const base = { ...e, ultimoMs: ms, ultimaCerta: acertou }
+  return acertou ? { ...base, acertos: e.acertos + 1 } : { ...base, erros: e.erros + 1, ultimoErro: agora }
 }
 
 function reducer(s: Estado, a: Acao): Estado {
@@ -103,7 +116,7 @@ function reducer(s: Estado, a: Acao): Estado {
     case 'responder': {
       const antes = d.cards[a.id] ?? estadoNovo(0, d.config)
       let novo = agendar(antes, a.nota, a.agora, d.config)
-      novo = contarResposta(novo, a.acertou, a.agora)
+      novo = contarResposta(novo, a.acertou, a.agora, a.ms)
       const diarioAtual = diarioDeHoje(d, a.agora)
       const diario = { ...diarioAtual }
       if (a.contarLimite) {
@@ -125,7 +138,7 @@ function reducer(s: Estado, a: Acao): Estado {
       }
       return {
         ...s,
-        dados: { ...setCard(a.id, (c) => contarResposta(c, a.acertou, a.agora)), registros: [...d.registros, registro] },
+        dados: { ...setCard(a.id, (c) => contarResposta(c, a.acertou, a.agora, a.ms)), registros: [...d.registros, registro] },
       }
     }
     case 'desfazer': {
