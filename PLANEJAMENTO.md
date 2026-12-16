@@ -180,6 +180,13 @@ A ordem dos cards novos é gerada com a regra 1, e na hora de escolher o próxim
 
 Verificado com o banco real: num treino de 40, zero temas repetidos em sequência e a certa exatamente 8 vezes em cada letra.
 
+## 4.8 Modo reta final
+
+Na véspera e no dia da prova (automático, ou forçado em Ajustes), o estudo deixa de seguir só o agendamento:
+60% das vezes traz um erro recente já vencido; no restante, alterna meio a meio entre revisões vencidas e a questão de maior
+prioridade, com `prioridade = 0,6 × (erros+1)/(vistas+2) + 0,4 × 1/(1+vistas) + 0,15 se errou nas últimas 24 h + sorteio(0–0,05)`.
+Respondidas há menos de 10 min ficam de fora; evita repetir o tema; sem limite de novos (`src/lib/retaFinal.ts`).
+
 ## 5. Como adicionar perguntas
 
 1. Abra (ou crie) um arquivo em `src/data/questoes/`, por exemplo `extras.json`, com uma lista de questões no formato da seção 3.

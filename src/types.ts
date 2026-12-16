@@ -76,6 +76,8 @@ export interface Config {
   novosPorDia: number
   /** Usa a recomendação calculada pela data da prova no lugar de novosPorDia. */
   novosAuto: boolean
+  /** Modo reta final: 'auto' liga na véspera e no dia da prova. */
+  retaFinal: 'auto' | 'ligado' | 'desligado'
   revisoesPorDia: number
   passosAprendizado: number[] // minutos
   passosReaprendizado: number[] // minutos

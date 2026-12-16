@@ -122,6 +122,22 @@ Para criar um **tema novo**, adicione uma linha em `src/data/temas.ts` (id, nome
 - Limite de revisões por dia.
 - Errou a alternativa? Só aparece "Continuar" (conta como Errei). Acertou no chute? Toque em "Errei" para rever logo.
 
+## Modo reta final (véspera e dia da prova)
+
+Liga sozinho na véspera e no dia da prova (ou force em Ajustes → Prova). O estudo passa a misturar:
+
+1. **60% das vezes**, um erro recente que já venceu (volta em minutos);
+2. o resto, **metade revisões vencidas** e **metade a questão de maior prioridade**:
+
+```
+vistas     = acertos + erros
+taxaErro   = (erros + 1) / (vistas + 2)
+poucoVista = 1 / (1 + vistas)
+prioridade = 0,6 × taxaErro + 0,4 × poucoVista (+0,15 se errou nas últimas 24 h, + pequeno sorteio)
+```
+
+Quem você mais erra e quem você menos viu vem antes; o que acabou de responder (10 min) fica de fora e o tema não se repete em seguida. Não há limite de novos neste modo. Código em `src/lib/retaFinal.ts`.
+
 ## Aleatoriedade
 
 - **Perguntas:** intercaladas por tema (nunca duas do mesmo tema seguidas, mantendo a proporção).

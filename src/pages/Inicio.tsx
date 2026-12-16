@@ -4,6 +4,7 @@ import { TEMAS } from '../data/temas'
 import { diasAte, inicioDoDia } from '../lib/datas'
 import { contarHoje } from '../lib/fila'
 import { configEfetiva, recomendarNovos } from '../lib/recomendacao'
+import { retaFinalAtiva } from '../lib/retaFinal'
 import { dominado } from '../lib/srs'
 import { navegar } from '../rotas'
 import { diarioDeHoje, useLoja } from '../state/loja'
@@ -81,7 +82,11 @@ export default function Inicio() {
           <button className="btn btn-primario btn-grande" onClick={() => navegar('/estudar')}>
             {totalHoje > 0 ? 'Estudar agora' : 'Ver estudo de hoje'}
           </button>
-          {rec && rec.faltam > 0 && (
+          {retaFinalAtiva(config, agora) ? (
+            <p className="meta-dia">
+              🔥 <b>Modo reta final</b>: revisões vencidas misturadas com as questões que você mais erra e menos viu. Sem limite de novos.
+            </p>
+          ) : rec && rec.faltam > 0 && (
             <p className="meta-dia">
               Meta de hoje: <b>{Math.min(diario.novos, cfgDia.novosPorDia)}/{cfgDia.novosPorDia}</b> novos
               {config.novosAuto ? (

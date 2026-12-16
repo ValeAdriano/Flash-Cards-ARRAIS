@@ -6,6 +6,7 @@ import { montarAlternativas } from '../lib/embaralhar'
 import { sacolaDoEstudo } from '../lib/aleatoriedade'
 import { contarHoje, proximoCard } from '../lib/fila'
 import { configEfetiva, recomendarNovos } from '../lib/recomendacao'
+import { retaFinalAtiva } from '../lib/retaFinal'
 import { estadoNovo, previsaoBotoes } from '../lib/srs'
 import { navegar } from '../rotas'
 import { diarioDeHoje, useLoja } from '../state/loja'
@@ -218,6 +219,14 @@ export default function Estudar() {
           </div>
         </div>
 
+        {retaFinalAtiva(config, agora) && (
+          <p className="faixa-reta">
+            🔥 <b>Reta final:</b> revisões misturadas com as que você mais erra e menos viu
+            {estado && estado.acertos + estado.erros > 0
+              ? ` · esta: ${estado.acertos} acerto(s), ${estado.erros} erro(s)`
+              : ' · esta: nunca vista'}
+          </p>
+        )}
         <CartaoQuestao
           questao={questao}
           alternativas={atual.alternativas}

@@ -96,6 +96,17 @@ export default function Ajustes() {
               </small>
             </span>
           </label>
+          <label className="campo-linha">
+            <span>
+              Modo reta final
+              <small>Mistura revisões vencidas com as questões que você mais erra e menos viu, sem limite de novos. No automático, liga na véspera e no dia da prova.</small>
+            </span>
+            <Segmentado
+              valor={c.retaFinal}
+              aoMudar={(v) => set({ retaFinal: v })}
+              opcoes={[{ v: 'auto', rotulo: 'Automático' }, { v: 'ligado', rotulo: 'Ligado' }, { v: 'desligado', rotulo: 'Desligado' }]}
+            />
+          </label>
           <CampoNumero rotulo="Questões da prova real" valor={c.provaQuestoes} min={5} max={200} aoMudar={(n) => set({ provaQuestoes: n })} />
           <CampoNumero rotulo="Tempo (minutos)" valor={c.provaMinutos} min={5} max={600} aoMudar={(n) => set({ provaMinutos: n })} />
           <CampoNumero rotulo="Nota mínima (0–10)" valor={c.provaNotaMinima} min={0} max={10} passo={0.5} aoMudar={(n) => set({ provaNotaMinima: n })} />

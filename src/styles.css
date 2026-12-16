@@ -329,3 +329,5 @@ input[type='date'].campo { width: auto; }
 
 .meta-dia { margin: 0; font-size: 0.85rem; color: var(--sutil); text-align: center; }
 .meta-dia b { color: var(--texto); }
+
+.faixa-reta { margin: 0; font-size: 0.82rem; background: color-mix(in srgb, #ea580c 12%, var(--cartao)); border: 1px solid color-mix(in srgb, #ea580c 40%, var(--borda)); border-radius: 10px; padding: 8px 10px; }

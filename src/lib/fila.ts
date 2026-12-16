@@ -2,6 +2,7 @@ import type { Config, Diario, EstadoCard, Questao } from '../types'
 import { MINUTO, fimDoDia } from './datas'
 import { aleatorio } from './embaralhar'
 import { venceEfetivo } from './srs'
+import { contarRetaFinal, proximoRetaFinal, retaFinalAtiva } from './retaFinal'
 
 const APRENDER_ADIANTADO = 20 * MINUTO
 
@@ -60,6 +61,7 @@ function restantes(cfg: Config, diario: Diario) {
 
 /** Os três números do topo, como no Anki: novos · aprendendo · revisar. */
 export function contarHoje(entrada: Entrada): Contagem {
+  if (retaFinalAtiva(entrada.cfg, entrada.agora)) return contarRetaFinal(entrada)
   const c = candidatos(entrada)
   const r = restantes(entrada.cfg, entrada.diario)
   return {
@@ -72,6 +74,7 @@ export function contarHoje(entrada: Entrada): Contagem {
 /** Escolhe o próximo card da fila do dia. */
 export function proximoCard(entrada: Entrada, rnd: () => number = aleatorio, evitar?: string): ProximoCard {
   const { agora, cfg, diario } = entrada
+  if (retaFinalAtiva(cfg, agora)) return { id: proximoRetaFinal(entrada, rnd, evitar).id }
   const c = candidatos(entrada)
   const r = restantes(cfg, diario)
 
