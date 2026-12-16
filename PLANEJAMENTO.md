@@ -232,3 +232,11 @@ Respondidas há menos de 10 min ficam de fora; evita repetir o tema; sem limite 
 | Terça | **Estudar** (revisões + 90 novos). À noite, um **Treino** de 20 focado nos erros. |
 | Quarta | **Estudar** (revisões + o restante). Depois uma **Prova real** completa. Revise os erros. |
 | Quinta (manhã) | **Treino** só com "as que errei" e a revisão rápida. Nada de matéria nova. |
+
+## Diagramas nas explicações (v1.6)
+
+- Campo opcional `diagrama` (id ou lista) na questão; validado contra `src/data/diagramasIds.ts`.
+- 19 diagramas SVG próprios em `src/components/diagramas/` (sinalização, manobra, RIPEAM, incêndio, primeiros socorros),
+  sempre sobre fundo claro para ler bem nos dois temas.
+- Aparecem abertos no feedback do Estudar/Treino; recolhidos ("Ver diagrama") na correção da prova e na lista de Questões.
+- Tela `#/resumos` com a galeria e quantas questões usam cada diagrama. 96 questões da apostila mapeadas.

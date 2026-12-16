@@ -21,6 +21,8 @@ export interface QuestaoJSON {
   porqueErradas?: Record<string, string>
   fonte?: string
   tags?: string[]
+  /** Opcional: id(s) de diagrama mostrados junto da explicação (ver src/data/diagramasIds.ts). */
+  diagrama?: string | string[]
 }
 
 export type Questao = QuestaoJSON

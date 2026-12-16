@@ -11,6 +11,7 @@ import Sessao from './pages/Sessao'
 import Questoes from './pages/Questoes'
 import Estatisticas from './pages/Estatisticas'
 import Ajustes from './pages/Ajustes'
+import Resumos from './pages/Resumos'
 
 const ABAS = [
   { rota: '/', rotulo: 'Início', icone: 'inicio' },
@@ -42,6 +43,7 @@ export default function App() {
     case '/questoes': pagina = <Questoes />; break
     case '/estatisticas': pagina = <Estatisticas />; break
     case '/ajustes': pagina = <Ajustes />; break
+    case '/resumos': pagina = <Resumos />; break
     default: pagina = <Inicio />
   }
 

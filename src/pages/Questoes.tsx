@@ -7,6 +7,7 @@ import { dominado, venceEfetivo } from '../lib/srs'
 import { useLoja } from '../state/loja'
 import type { Config, EstadoCard, Questao } from '../types'
 import { Cabecalho, Icone, TemaChip } from '../components/ui'
+import { Diagramas } from '../components/diagramas'
 
 type FiltroEstado = 'todos' | 'novo' | 'aprendendo' | 'revisao' | 'dominado' | 'erradas' | 'marcado' | 'suspenso'
 
@@ -135,6 +136,12 @@ function ItemQuestao({
             {q.erradas.map((x, i) => <li key={i}>✕ {textoFixo(x)}</li>)}
           </ul>
           <p className="fb-explicacao"><span className="fb-rot">Por quê?</span> {q.explicacao}</p>
+          {q.diagrama && (
+            <details className="dg-recolhido">
+              <summary>📐 Ver diagrama</summary>
+              <Diagramas ids={q.diagrama} />
+            </details>
+          )}
           <p className="sutil">
             id: <code>{q.id}</code>
             {e && e.fase !== 'novo' && <> · facilidade {Math.round(e.facilidade * 100)}% · intervalo {e.intervalo} d · lapsos {e.lapsos}</>}

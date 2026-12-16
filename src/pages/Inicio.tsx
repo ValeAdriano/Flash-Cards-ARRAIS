@@ -122,6 +122,11 @@ export default function Inicio() {
             <b>Questões</b>
             <small>{QUESTOES.length} no banco</small>
           </button>
+          <button className="atalho" onClick={() => navegar('/resumos')}>
+            <span className="atalho-emoji">📐</span>
+            <b>Resumos visuais</b>
+            <small>Bóias, luzes, espias…</small>
+          </button>
         </section>
 
         <section className="painel">

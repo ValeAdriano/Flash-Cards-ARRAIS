@@ -1,3 +1,4 @@
+import { IDS_DIAGRAMAS } from './diagramasIds'
 import type { QuestaoJSON, TextoAlternativa } from '../types'
 
 export interface Problema {
@@ -26,6 +27,8 @@ function formas(t: TextoAlternativa): string[] {
 const norm = (s: string) => s.trim().toLowerCase()
 
 /** Confere uma lista de questões e devolve as válidas e os problemas encontrados. */
+const DIAGRAMAS_VALIDOS = new Set<string>(IDS_DIAGRAMAS)
+
 export function validarQuestoes(
   entradas: { arquivo: string; dados: unknown }[],
   temasValidos: Set<string>,
@@ -53,6 +56,12 @@ export function validarQuestoes(
       if (!q.erradas.every(textoValido)) return erro('Alguma alternativa em "erradas" está vazia ou inválida.')
       if (typeof q.explicacao !== 'string' || !q.explicacao.trim())
         return erro('Falta a "explicacao" (obrigatória: aparece ao acertar e ao errar).')
+      if (q.diagrama !== undefined) {
+        const lista = Array.isArray(q.diagrama) ? q.diagrama : [q.diagrama]
+        const desconhecido = lista.find((d) => !DIAGRAMAS_VALIDOS.has(d))
+        if (desconhecido !== undefined)
+          return erro(`Diagrama "${desconhecido}" não existe (veja src/data/diagramasIds.ts).`)
+      }
       const certas = new Set(formas(q.correta).map(norm))
       const todasErradas = q.erradas.flatMap(formas).map(norm)
       if (todasErradas.some((e) => certas.has(e))) return erro('Uma alternativa errada é igual à correta.')

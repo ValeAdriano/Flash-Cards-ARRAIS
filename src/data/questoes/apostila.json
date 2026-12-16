@@ -39,7 +39,8 @@
       "As duas deveriam ter guinado para os bordos opostos conforme manda a regra"
     ],
     "explicacao": "Ter preferência não autoriza a colisão: se a outra não manobra, a preferencial também deve manobrar para evitar o acidente.",
-    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 3"
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 3",
+    "diagrama": "regras-manobra"
   },
   {
     "id": "ap-g004",
@@ -53,7 +54,8 @@
       "Se a vítima começar a vomitar, levantar sua cabeça e virar de lado"
     ],
     "explicacao": "Se a vítima parar de respirar, faça respiração artificial. Hemorragia deve ser estancada, fraturas imobilizadas, e quem vomita é virado de lado sem levantar a cabeça.",
-    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 4"
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 4",
+    "diagrama": "rcp"
   },
   {
     "id": "ap-g005",
@@ -207,7 +209,8 @@
       "Embarcação transportando cargas perigosas"
     ],
     "explicacao": "Três luzes encarnadas circulares em linha vertical = embarcação restrita devido ao seu calado (só navega no canal mais fundo).",
-    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 16"
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 16",
+    "diagrama": "luzes"
   },
   {
     "id": "ap-g017",
@@ -221,7 +224,8 @@
       "500m"
     ],
     "explicacao": "Embarcações a vela e a remo podem chegar até 100 m da linha base (praia ou margem). As a motor só trafegam a partir de 200 m.",
-    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 17"
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 17",
+    "diagrama": "linha-base"
   },
   {
     "id": "ap-g018",
@@ -235,7 +239,8 @@
       "De forma a resfriar o ambiente e quantidade de oxigênio no ambiente"
     ],
     "explicacao": "A água apaga o fogo principalmente por resfriamento: tira o calor do triângulo do fogo.",
-    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 18"
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 18",
+    "diagrama": "triangulo-fogo"
   },
   {
     "id": "ap-g019",
@@ -417,7 +422,8 @@
       "Quando houver um tráfego intenso de embarcações próximo a nossa"
     ],
     "explicacao": "Em locais de grande amplitude de maré, o nível sobe e desce muito: alguém precisa ir folgando ou recolhendo as espias.",
-    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 31"
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 31",
+    "diagrama": "amarracao"
   },
   {
     "id": "ap-g032",
@@ -431,7 +437,8 @@
       "Firmada"
     ],
     "explicacao": "Âncora bem presa ao fundo está \"unhada\". Quando arrasta pelo fundo, está \"garrando\".",
-    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 32"
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 32",
+    "diagrama": "fundeio"
   },
   {
     "id": "ap-g033",
@@ -445,7 +452,8 @@
       "Combustão"
     ],
     "explicacao": "Correção: a apostila marca \"ponto de ignição\", mas a definição é de ponto de combustão (continua queimando sem a fonte). Ignição é quando os gases pegam fogo só com o ar, sem chama.",
-    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 33"
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 33",
+    "diagrama": "triangulo-fogo"
   },
   {
     "id": "ap-g034",
@@ -459,7 +467,8 @@
       "Quilha"
     ],
     "explicacao": "Carena (obras vivas) é a parte do casco abaixo da linha d'água. Acima dela ficam as obras mortas.",
-    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 34"
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 34",
+    "diagrama": "partes-embarcacao"
   },
   {
     "id": "ap-g035",
@@ -473,7 +482,8 @@
       "Verde"
     ],
     "explicacao": "No RIPEAM, as marcas diurnas (esferas, cones, cilindros, losangos) são sempre pretas.",
-    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 35"
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 35",
+    "diagrama": "marcas-diurnas"
   },
   {
     "id": "ap-g036",
@@ -501,7 +511,8 @@
       "A boca aumentará"
     ],
     "explicacao": "Com excesso de peso, a embarcação afunda mais (o calado aumenta) e a borda livre diminui, aumentando o risco de embarcar água.",
-    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 37"
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 37",
+    "diagrama": "partes-embarcacao"
   },
   {
     "id": "ap-g038",
@@ -529,7 +540,8 @@
       "Por boreste de sua embarcação"
     ],
     "explicacao": "No sistema B (Brasil), entrando no porto, a bóia verde fica por bombordo (à esquerda) e a encarnada por boreste.",
-    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 39"
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 39",
+    "diagrama": "boias-laterais"
   },
   {
     "id": "ap-g040",
@@ -627,7 +639,8 @@
       "Paralela ao cais e com velocidade não superior a 3 nós"
     ],
     "explicacao": "Perto da praia, a aproximação deve ser perpendicular à linha de costa e a no máximo 3 nós, para proteger os banhistas.",
-    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 46"
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 46",
+    "diagrama": "linha-base"
   },
   {
     "id": "ap-g047",
@@ -725,7 +738,8 @@
       "Sinais Laterais"
     ],
     "explicacao": "Perigo isolado tem marca de tope de duas esferas pretas, uma sobre a outra.",
-    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 54"
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 54",
+    "diagrama": "sinais-isolados"
   },
   {
     "id": "ap-g055",
@@ -753,7 +767,8 @@
       "Firmada"
     ],
     "explicacao": "Âncora que se solta e arrasta pelo fundo está \"garrando\". Presa firme, está \"unhada\".",
-    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 56"
+    "fonte": "Apostila Arrais Amador e Motonauta – assuntos gerais, questão 56",
+    "diagrama": "fundeio"
   },
   {
     "id": "ap-g057",
@@ -893,7 +908,8 @@
       "Boreste lentamente"
     ],
     "explicacao": "Com seguimento avante, o leme manda: leme a bombordo faz a proa guinar para bombordo. O efeito do hélice só é notado com leme a meio ou saindo do repouso.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 2"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 2",
+    "diagrama": "helice"
   },
   {
     "id": "ap-q003",
@@ -907,7 +923,8 @@
       "8 ou mais vezes a profundidade local"
     ],
     "explicacao": "Num fundeio normal, larga-se no mínimo 3 vezes a profundidade local em amarra.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 3"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 3",
+    "diagrama": "fundeio"
   },
   {
     "id": "ap-q004",
@@ -921,7 +938,8 @@
       "Espringue de popa"
     ],
     "explicacao": "O través sai perpendicular ao cais e segura a embarcação encostada, evitando que ela \"abra\" (se afaste) do cais.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 4"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 4",
+    "diagrama": "amarracao"
   },
   {
     "id": "ap-q005",
@@ -935,7 +953,8 @@
       "Largar todas as espias e sair"
     ],
     "explicacao": "Com vento e corrente pela proa, larga-se tudo menos a espia da popa que diz para vante, com leme contrário ao cais: a proa abre e a embarcação sai.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 5"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 5",
+    "diagrama": "amarracao"
   },
   {
     "id": "ap-q006",
@@ -949,7 +968,8 @@
       "Espringue de popa"
     ],
     "explicacao": "O espringue de proa sai da proa e \"diz\" para ré, segurando a embarcação para que ela não caia (ande) para vante.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 6"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 6",
+    "diagrama": "amarracao"
   },
   {
     "id": "ap-q007",
@@ -991,7 +1011,8 @@
       "Profundas"
     ],
     "explicacao": "Ao fundear, a embarcação gira em torno da âncora com vento e maré. Se o espaço de giro for pequeno, ela pode bater em outras embarcações ou pedras.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 9"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 9",
+    "diagrama": "fundeio"
   },
   {
     "id": "ap-q010",
@@ -1075,7 +1096,8 @@
       "Soltar as espias e sair"
     ],
     "explicacao": "Com vento e corrente pela popa, larga-se tudo menos a espia da proa que diz para ré, com leme na direção do cais: a popa abre.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 15"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 15",
+    "diagrama": "amarracao"
   },
   {
     "id": "ap-q016",
@@ -1117,7 +1139,8 @@
       "Estrutura metálica que gira em torno do seu próprio eixo"
     ],
     "explicacao": "O leme dá direção à embarcação e a mantém no rumo. Quem empurra a embarcação é o hélice.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 18"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 18",
+    "diagrama": "helice"
   },
   {
     "id": "ap-q019",
@@ -1159,7 +1182,8 @@
       "Tende a seguir em marcha ré"
     ],
     "explicacao": "Com um hélice dando atrás e o outro adiante, a embarcação gira no lugar, com a proa indo para o bordo do hélice que dá atrás.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 21"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 21",
+    "diagrama": "helice"
   },
   {
     "id": "ap-q022",
@@ -1187,7 +1211,8 @@
       "São cabos de amarração usados na faina (atividade) de atracar uma embarcação"
     ],
     "explicacao": "A amarra (corrente ou cabo) liga a âncora à embarcação, presa no paiol da amarra ou no convés. Os cabos que prendem ao cais são as espias.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 23"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 23",
+    "diagrama": "fundeio"
   },
   {
     "id": "ap-q024",
@@ -1201,7 +1226,8 @@
       "Elos que servem para prender a âncora ao anete"
     ],
     "explicacao": "Espias são os cabos usados para amarrar a embarcação ao cais. Amarra é o que liga a âncora; retinida é o cabo fino de arremesso.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 24"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 24",
+    "diagrama": "amarracao"
   },
   {
     "id": "ap-q025",
@@ -1215,7 +1241,8 @@
       "Para amarrar a embarcação num local próximo ao cais"
     ],
     "explicacao": "A bóia de arinque fica presa à âncora por um cabo e mostra na superfície onde a âncora está. Ajuda a soltá-la se ficar presa.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 25"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 25",
+    "diagrama": "fundeio"
   },
   {
     "id": "ap-q026",
@@ -1271,7 +1298,8 @@
       "Boreste - lado esquerdo da embarcação, bombordo - lado direito da embarcação, popa - fica na frente, proa - fica atrás"
     ],
     "explicacao": "Olhando para a proa, boreste é o lado direito (luz verde) e bombordo é o esquerdo (luz encarnada).",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 29"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 29",
+    "diagrama": "partes-embarcacao"
   },
   {
     "id": "ap-q030",
@@ -1383,7 +1411,8 @@
       "Três apitos curtos"
     ],
     "explicacao": "Em canal estreito, 2 longos + 2 curtos = \"pretendo ultrapassá-lo por bombordo\". Com 1 curto no fim, é por boreste.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 37"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 37",
+    "diagrama": "apitos"
   },
   {
     "id": "ap-q038",
@@ -1397,7 +1426,8 @@
       "Motoaquática"
     ],
     "explicacao": "No RIPEAM, a embarcação sem governo fica no topo da hierarquia de preferência: veleiros, pesqueiros e embarcações a motor devem se afastar dela.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 38"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 38",
+    "diagrama": "regras-manobra"
   },
   {
     "id": "ap-q039",
@@ -1425,7 +1455,8 @@
       "Ambas devem manobrar"
     ],
     "explicacao": "Quem ultrapassa (alcançadora) é sempre quem manobra e se mantém afastada da outra. A alcançada mantém rumo e velocidade.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 40"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 40",
+    "diagrama": "regras-manobra"
   },
   {
     "id": "ap-q041",
@@ -1439,7 +1470,8 @@
       "Devem ser exibidas somente durante períodos de visibilidade restrita"
     ],
     "explicacao": "Luzes de navegação são obrigatórias do pôr ao nascer do sol e também durante o dia em visibilidade restrita (nevoeiro, chuva forte).",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 41"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 41",
+    "diagrama": "luzes"
   },
   {
     "id": "ap-q042",
@@ -1453,7 +1485,8 @@
       "Aproximando-se de uma curva ou de uma área onde outras embarcações podem estar ocultas devido a obstáculos"
     ],
     "explicacao": "3 apitos curtos = máquinas atrás (dando ré).",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 42"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 42",
+    "diagrama": "apitos"
   },
   {
     "id": "ap-q043",
@@ -1467,7 +1500,8 @@
       "Transportando cargas perigosas"
     ],
     "explicacao": "Fundeada: à noite, luz branca circular onde melhor possa ser vista; de dia, um balão (esfera) preto.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 43"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 43",
+    "diagrama": "marcas-diurnas"
   },
   {
     "id": "ap-q044",
@@ -1481,7 +1515,8 @@
       "165º"
     ],
     "explicacao": "As luzes de bordos cobrem 112,5º, da proa até 22,5º para ré do través, cada uma do seu lado.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 44"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 44",
+    "diagrama": "luzes"
   },
   {
     "id": "ap-q045",
@@ -1495,7 +1530,8 @@
       "Transportando cargas perigosas"
     ],
     "explicacao": "Três luzes verdes circulares em triângulo indicam navio em remoção de minas (caça-minas): mantenha 1.000 m de distância.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 45"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 45",
+    "diagrama": "luzes"
   },
   {
     "id": "ap-q046",
@@ -1523,7 +1559,8 @@
       "Manobra, advertência e para ultrapassagem"
     ],
     "explicacao": "Os sinais sonoros servem para avisar manobras, advertir (dúvida/perigo) e sinalizar presença em baixa visibilidade.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 47"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 47",
+    "diagrama": "apitos"
   },
   {
     "id": "ap-q048",
@@ -1537,7 +1574,8 @@
       "A que avistar a outra por seu boreste"
     ],
     "explicacao": "Em rumos cruzados, quem tem a outra por boreste deve manobrar. Tem preferência quem vê a outra pelo bombordo, ou seja, vê a luz verde dela.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 48"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 48",
+    "diagrama": "regras-manobra"
   },
   {
     "id": "ap-q049",
@@ -1579,7 +1617,8 @@
       "Estou manobrando"
     ],
     "explicacao": "1 apito curto = guinando para boreste. Para lembrar: 1 curto = boreste, 2 curtos = bombordo, 3 curtos = máquinas atrás.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 51"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 51",
+    "diagrama": "apitos"
   },
   {
     "id": "ap-q052",
@@ -1593,7 +1632,8 @@
       "Estou manobrando"
     ],
     "explicacao": "2 apitos curtos = guinando para bombordo.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 52"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 52",
+    "diagrama": "apitos"
   },
   {
     "id": "ap-q053",
@@ -1607,7 +1647,8 @@
       "Estou manobrando"
     ],
     "explicacao": "Em canal estreito, 2 longos + 1 curto = \"pretendo ultrapassá-lo por boreste\". Com 2 curtos no fim, é por bombordo.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 53"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 53",
+    "diagrama": "apitos"
   },
   {
     "id": "ap-q054",
@@ -1621,7 +1662,8 @@
       "Concordo com sua ultrapassagem"
     ],
     "explicacao": "5 ou mais apitos curtos e rápidos = dúvida: \"não entendi sua intenção\" ou \"sua manobra é perigosa\".",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 54"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 54",
+    "diagrama": "apitos"
   },
   {
     "id": "ap-q055",
@@ -1635,7 +1677,8 @@
       "Concordo com sua ultrapassagem"
     ],
     "explicacao": "Em visibilidade restrita, motor em movimento (com seguimento) soa 1 apito longo a cada 2 minutos.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 55"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 55",
+    "diagrama": "apitos"
   },
   {
     "id": "ap-q056",
@@ -1649,7 +1692,8 @@
       "Estou manobrando"
     ],
     "explicacao": "Em visibilidade restrita, motor parado na água (sem seguimento, mas não fundeado) soa 2 apitos longos a cada 2 minutos.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 56"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 56",
+    "diagrama": "apitos"
   },
   {
     "id": "ap-q057",
@@ -1663,7 +1707,8 @@
       "Cinco luzes brancas no mastro"
     ],
     "explicacao": "Rebocador com reboque menor que 200 m exibe 2 luzes brancas de mastro em linha vertical.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 57"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 57",
+    "diagrama": "luzes"
   },
   {
     "id": "ap-q058",
@@ -1677,7 +1722,8 @@
       "Cinco luzes brancas no mastro"
     ],
     "explicacao": "Rebocador com reboque maior que 200 m exibe 3 luzes brancas de mastro em linha vertical.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 58"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 58",
+    "diagrama": "luzes"
   },
   {
     "id": "ap-q059",
@@ -1705,7 +1751,8 @@
       "3 a 5 segundos"
     ],
     "explicacao": "Apito curto dura cerca de 1 segundo; apito longo, de 4 a 6 segundos.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 60"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 60",
+    "diagrama": "apitos"
   },
   {
     "id": "ap-q061",
@@ -1719,7 +1766,8 @@
       "Buzina ou gongo para sinalizar as suas intenções"
     ],
     "explicacao": "Sem apito, use buzina ou sino para sinalizar as intenções de manobra.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 61"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 61",
+    "diagrama": "apitos"
   },
   {
     "id": "ap-q062",
@@ -1747,7 +1795,8 @@
       "Coloridas para melhor identificar o tipo de embarcação"
     ],
     "explicacao": "Luzes de bordos, de mastro e de alcançado têm setores definidos: pela combinação que você vê, sabe para onde a outra embarcação está indo.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 63"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 63",
+    "diagrama": "luzes"
   },
   {
     "id": "ap-q064",
@@ -1803,7 +1852,8 @@
       "Transportando cargas perigosas"
     ],
     "explicacao": "Três esferas pretas em linha vertical = embarcação encalhada. Uma esfera = fundeada.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 67"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 67",
+    "diagrama": "marcas-diurnas"
   },
   {
     "id": "ap-q068",
@@ -1817,7 +1867,8 @@
       "Uma marca em forma de quadrado"
     ],
     "explicacao": "Veleiro usando motor é tratado como embarcação a motor e mostra, de dia, um cone preto com o vértice para baixo.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 68"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 68",
+    "diagrama": "marcas-diurnas"
   },
   {
     "id": "ap-q069",
@@ -1831,7 +1882,11 @@
       "Cor e tamanho"
     ],
     "explicacao": "De dia, os sinais são reconhecidos pela marca de tope, pela forma e pela cor.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 69"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 69",
+    "diagrama": [
+      "sinais-isolados",
+      "cardinais"
+    ]
   },
   {
     "id": "ap-q070",
@@ -1873,7 +1928,8 @@
       "Perigo antigo"
     ],
     "explicacao": "Um perigo novo, ainda fora das cartas, recebe sinalização dobrada (dois sinais iguais) até ser divulgado.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 72"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 72",
+    "diagrama": "sinais-isolados"
   },
   {
     "id": "ap-q073",
@@ -1887,7 +1943,8 @@
       "Amarela"
     ],
     "explicacao": "No Brasil (sistema IALA B), entrando no porto, o encarnado fica a boreste: \"vermelho à direita, voltando para casa\".",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 73"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 73",
+    "diagrama": "boias-laterais"
   },
   {
     "id": "ap-q074",
@@ -1901,7 +1958,8 @@
       "Preta e amarela"
     ],
     "explicacao": "Águas seguras: faixas verticais brancas e encarnadas, com marca de tope de uma esfera encarnada.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 74"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 74",
+    "diagrama": "sinais-isolados"
   },
   {
     "id": "ap-q075",
@@ -1915,7 +1973,8 @@
       "Amarela e preta"
     ],
     "explicacao": "Perigo isolado: preto com faixas horizontais encarnadas, marcado sobre o próprio perigo.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 75"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 75",
+    "diagrama": "sinais-isolados"
   },
   {
     "id": "ap-q076",
@@ -1929,7 +1988,8 @@
       "Tráfego no sentido único"
     ],
     "explicacao": "Retângulo vermelho com faixa branca horizontal (como \"contramão\") indica tráfego proibido naquele vão.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 76"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 76",
+    "diagrama": "ponte"
   },
   {
     "id": "ap-q077",
@@ -1943,7 +2003,8 @@
       "Águas perigosas"
     ],
     "explicacao": "Luz amarela indica sinal especial, como limite de área de recreação, de esportes ou de cabos submarinos.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 77"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 77",
+    "diagrama": "sinais-isolados"
   },
   {
     "id": "ap-q078",
@@ -1957,7 +2018,8 @@
       "Amarela e branca"
     ],
     "explicacao": "O sinal cardinal mostra de que lado (N, S, L ou O) dele estão as águas seguras. Passe pelo lado indicado.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 78"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 78",
+    "diagrama": "cardinais"
   },
   {
     "id": "ap-q079",
@@ -1971,7 +2033,11 @@
       "Sem cor"
     ],
     "explicacao": "Cardinais, perigo isolado e águas seguras têm luz branca. Laterais usam verde ou encarnada; especiais, amarela.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 79"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 79",
+    "diagrama": [
+      "cardinais",
+      "sinais-isolados"
+    ]
   },
   {
     "id": "ap-q080",
@@ -1985,7 +2051,8 @@
       "Não tem ordem"
     ],
     "explicacao": "As bóias de canal são numeradas em ordem crescente a partir da entrada.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 80"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 80",
+    "diagrama": "boias-laterais"
   },
   {
     "id": "ap-q081",
@@ -1999,7 +2066,8 @@
       "Qualquer formato"
     ],
     "explicacao": "As bóias laterais podem ter forma cilíndrica, cônica, de pilar ou de charuto.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 81"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 81",
+    "diagrama": "boias-laterais"
   },
   {
     "id": "ap-q082",
@@ -2013,7 +2081,8 @@
       "Amarela e branca"
     ],
     "explicacao": "Se o canal principal (mais fundo) está a boreste, o sinal é verde (lado de bombordo) com faixa horizontal encarnada.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 82"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 82",
+    "diagrama": "canal-preferencial"
   },
   {
     "id": "ap-q083",
@@ -2027,7 +2096,8 @@
       "Perigo isolado"
     ],
     "explicacao": "Na hidrovia, placa com \"H\" significa seguir pelo meio (centro) do canal.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 83"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 83",
+    "diagrama": "hidrovia"
   },
   {
     "id": "ap-q084",
@@ -2054,7 +2124,8 @@
       "Tráfego está à direita de quem desce ou sobe o rio"
     ],
     "explicacao": "Em ponte, um losango amarelo indica vão com tráfego permitido nos dois sentidos.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 85"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 85",
+    "diagrama": "ponte"
   },
   {
     "id": "ap-q086",
@@ -2068,7 +2139,8 @@
       "Bifurcação de canal e reduzir velocidade"
     ],
     "explicacao": "Na hidrovia, a placa com \"Y\" indica bifurcação de canal e a com \"+\" indica perigo isolado.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 86"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 86",
+    "diagrama": "hidrovia"
   },
   {
     "id": "ap-q087",
@@ -2082,7 +2154,8 @@
       "Azul"
     ],
     "explicacao": "Sinais especiais são amarelos e, quando luminosos, têm luz amarela.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 87"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 87",
+    "diagrama": "sinais-isolados"
   },
   {
     "id": "ap-q088",
@@ -2096,7 +2169,8 @@
       "Duas luzes, uma encarnada e outra verde"
     ],
     "explicacao": "O vão principal de uma ponte fixa, por onde deve passar a navegação, é marcado no centro com uma luz rápida branca.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 88"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 88",
+    "diagrama": "ponte"
   },
   {
     "id": "ap-q089",
@@ -2110,7 +2184,8 @@
       "Um X preto"
     ],
     "explicacao": "O sinal especial é amarelo, com marca de tope em forma de \"X\" amarelo.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 89"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 89",
+    "diagrama": "sinais-isolados"
   },
   {
     "id": "ap-q090",
@@ -2124,7 +2199,8 @@
       "Cuidar perigo"
     ],
     "explicacao": "Na hidrovia, placa com \"X\" na margem significa trocar de margem (cruzar para o outro lado do rio).",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 90"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 90",
+    "diagrama": "hidrovia"
   },
   {
     "id": "ap-q091",
@@ -2138,7 +2214,8 @@
       "Duas esferas pretas"
     ],
     "explicacao": "Cardinal oeste: dois cones pretos ponta a ponta (lembra uma \"cintura\", W de woman). Leste é base a base; norte, pontas para cima; sul, pontas para baixo.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 91"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 91",
+    "diagrama": "cardinais"
   },
   {
     "id": "ap-q092",
@@ -2166,7 +2243,8 @@
       "Tráfego é permitido nos dois sentidos"
     ],
     "explicacao": "Triângulo vermelho no pilar da ponte: o tráfego passa à direita desse pilar.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 93"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 93",
+    "diagrama": "ponte"
   },
   {
     "id": "ap-q094",
@@ -2194,7 +2272,8 @@
       "O chamamento de socorro"
     ],
     "explicacao": "Se o acidentado não respira, inicie a respiração artificial imediatamente: sem oxigênio, o cérebro sofre lesão em poucos minutos.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 95"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 95",
+    "diagrama": "rcp"
   },
   {
     "id": "ap-q096",
@@ -2222,7 +2301,8 @@
       "Deixar a vítima de bruços"
     ],
     "explicacao": "Antes de ventilar, retire o que estiver obstruindo a boca e incline a cabeça para trás para abrir as vias aéreas.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 97"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 97",
+    "diagrama": "rcp"
   },
   {
     "id": "ap-q098",
@@ -2264,7 +2344,8 @@
       "Mais de 40"
     ],
     "explicacao": "Resposta da apostila: 10 a 15 sopros por minuto. Na RCP atual, com compressões, são 2 ventilações a cada 30 compressões.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 100"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 100",
+    "diagrama": "rcp"
   },
   {
     "id": "ap-q101",
@@ -2278,7 +2359,8 @@
       "Vômitos"
     ],
     "explicacao": "Na parada cardíaca, falta oxigênio no cérebro e a pupila (\"menina dos olhos\") fica dilatada e não reage à luz.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 101"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 101",
+    "diagrama": "rcp"
   },
   {
     "id": "ap-q102",
@@ -2292,7 +2374,8 @@
       "79 vezes por minuto"
     ],
     "explicacao": "Resposta da apostila: 69 vezes por minuto. Atenção: a diretriz atual de RCP é de 100 a 120 compressões por minuto; se a prova trouxer essa opção, marque-a.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 102"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 102",
+    "diagrama": "rcp"
   },
   {
     "id": "ap-q103",
@@ -2348,7 +2431,8 @@
       "Choque elétrico"
     ],
     "explicacao": "Resposta da apostila: murro forte no peito. Hoje isso não é recomendado para leigos: o certo é chamar ajuda, iniciar compressões e usar o DEA se houver.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 106"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 106",
+    "diagrama": "rcp"
   },
   {
     "id": "ap-q107",
@@ -2418,7 +2502,8 @@
       "Se o coração está batendo"
     ],
     "explicacao": "Antes de ventilar, retire o que estiver obstruindo a boca e incline a cabeça para trás para abrir as vias aéreas.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 111"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 111",
+    "diagrama": "rcp"
   },
   {
     "id": "ap-q112",
@@ -2488,7 +2573,8 @@
       "Fazemos apenas massagem cardíaca neste caso"
     ],
     "explicacao": "Se não der para ventilar boca a boca (lesão na boca, por exemplo), sopra-se pelo nariz, mantendo a boca da vítima fechada.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 116"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 116",
+    "diagrama": "rcp"
   },
   {
     "id": "ap-q117",
@@ -2600,7 +2686,8 @@
       "O combustível estiver bem aquecido"
     ],
     "explicacao": "Fogo precisa de combustível, comburente (oxigênio) e calor. Tirando um deles, o fogo apaga.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 124"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 124",
+    "diagrama": "triangulo-fogo"
   },
   {
     "id": "ap-q125",
@@ -2614,7 +2701,8 @@
       "Pó químico"
     ],
     "explicacao": "Fumaça no console é incêndio elétrico (classe C): use CO2.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 125"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 125",
+    "diagrama": "incendio-classes"
   },
   {
     "id": "ap-q126",
@@ -2642,7 +2730,8 @@
       "Qualquer tipo de incêndio"
     ],
     "explicacao": "Para classe A (sólidos), a água é o melhor agente: resfria e penetra no material.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 127"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 127",
+    "diagrama": "incendio-classes"
   },
   {
     "id": "ap-q128",
@@ -2656,7 +2745,8 @@
       "Metais combustíveis"
     ],
     "explicacao": "Classe A: sólidos comuns (madeira, papel, tecido, fibra), que queimam em profundidade e deixam brasa e cinza.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 128"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 128",
+    "diagrama": "incendio-classes"
   },
   {
     "id": "ap-q129",
@@ -2670,7 +2760,8 @@
       "Metais combustíveis"
     ],
     "explicacao": "Em painel elétrico, use CO2: não conduz eletricidade e não deixa resíduo que estrague os equipamentos.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 129"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 129",
+    "diagrama": "incendio-classes"
   },
   {
     "id": "ap-q130",
@@ -2684,7 +2775,8 @@
       "Metais combustíveis"
     ],
     "explicacao": "Em líquidos inflamáveis (classe B), a espuma abafa a superfície. Água espalha o fogo.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 130"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 130",
+    "diagrama": "incendio-classes"
   },
   {
     "id": "ap-q131",
@@ -2698,7 +2790,8 @@
       "Que ocorre em metais combustíveis"
     ],
     "explicacao": "Classe B = líquidos inflamáveis (gasolina, óleo, tintas). Queima na superfície e não deixa resíduo.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 131"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 131",
+    "diagrama": "incendio-classes"
   },
   {
     "id": "ap-q132",
@@ -2712,7 +2805,8 @@
       "Virá-lo de cabeça para baixo para misturar o gás"
     ],
     "explicacao": "Extintor de CO2: retire o pino de segurança, segure o difusor (ele gela) e aperte o gatilho, mirando na base do fogo.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 132"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 132",
+    "diagrama": "incendio-classes"
   },
   {
     "id": "ap-q133",
@@ -2726,7 +2820,8 @@
       "Apertar o gatilho e direcioná-lo sobre qualquer tipo de incêndio"
     ],
     "explicacao": "O extintor de espuma (modelo antigo, de inversão) é virado com a tampa para baixo para misturar os produtos; dirija o jato à base das chamas.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 133"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 133",
+    "diagrama": "incendio-classes"
   },
   {
     "id": "ap-q134",
@@ -2754,7 +2849,8 @@
       "Ter pouco poder de resfriar"
     ],
     "explicacao": "A água do mar conduz eletricidade: usá-la em incêndio elétrico pode dar choque em quem combate.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 136"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 136",
+    "diagrama": "incendio-classes"
   },
   {
     "id": "ap-q137",
@@ -2774,7 +2870,8 @@
       "CO2 e líquidos em geral"
     ],
     "explicacao": "Agentes extintores são substâncias que apagam o fogo: água, CO2 e espuma (além do pó químico). Gasolina e gás hélio não.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 137"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 137",
+    "diagrama": "incendio-classes"
   },
   {
     "id": "ap-q138",
@@ -2830,7 +2927,8 @@
       "600 metros da linha base"
     ],
     "explicacao": "Embarcações a motor, reboque de esqui aquático, paraquedas e painéis de publicidade só podem trafegar a partir de 200 m da linha base (praia).",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 141"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 141",
+    "diagrama": "linha-base"
   },
   {
     "id": "ap-q142",
@@ -2956,7 +3054,8 @@
       "500m da linha base"
     ],
     "explicacao": "Embarcações a vela e a remo podem se aproximar até 100 m da linha base. As a motor só trafegam a partir de 200 m.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 150"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 150",
+    "diagrama": "linha-base"
   },
   {
     "id": "ap-q151",
@@ -2970,7 +3069,8 @@
       "Loxodrômica"
     ],
     "explicacao": "Linha base é a linha de arrebentação das ondas (ou, em lagoas e rios, onde começa o espelho d'água): é a referência das distâncias da praia.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 151"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 151",
+    "diagrama": "linha-base"
   },
   {
     "id": "ap-q152",
@@ -3040,7 +3140,8 @@
       "Alfa"
     ],
     "explicacao": "Bandeira Oscar (O) = homem ao mar. Bandeira Alfa (A) = mergulhador na água, mantenha-se afastado.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 156"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 156",
+    "diagrama": "bandeiras"
   },
   {
     "id": "ap-q157",
@@ -3054,7 +3155,8 @@
       "Bravo"
     ],
     "explicacao": "Bandeira Alfa (azul e branca) = estou com mergulhadores, mantenha-se afastado e passe devagar. Oscar é homem ao mar.",
-    "fonte": "Apostila Arrais Amador e Motonauta – questão 157"
+    "fonte": "Apostila Arrais Amador e Motonauta – questão 157",
+    "diagrama": "bandeiras"
   },
   {
     "id": "ap-q158",

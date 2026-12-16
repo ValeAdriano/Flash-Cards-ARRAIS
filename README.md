@@ -112,6 +112,21 @@ Escreva os itens como aparecem no meio da frase (minúsculas, exceto nomes próp
 
 Para criar um **tema novo**, adicione uma linha em `src/data/temas.ts` (id, nome e cor).
 
+## Diagramas nas explicações
+
+Algumas questões mostram um desenho logo abaixo do "Por quê?" (bóias, cardinais, espias, fundeio, luzes, apitos,
+regras de manobra, pontes, classes de incêndio, RCP…). Todos ficam também na tela **Resumos visuais** (atalho na Início).
+
+Para pôr um diagrama numa questão, acrescente o campo opcional `diagrama` no JSON (um id ou uma lista de ids):
+
+```json
+{ "id": "ap-q004", "...": "...", "diagrama": "amarracao" }
+{ "id": "ap-q079", "...": "...", "diagrama": ["cardinais", "sinais-isolados"] }
+```
+
+Ids disponíveis: `src/data/diagramasIds.ts`. Os desenhos (SVG, funcionam offline) ficam em
+`src/components/diagramas/`. Um id que não existe aparece como erro na validação do banco.
+
 ## Como funciona o estudo (igual ao Anki)
 
 - Card **novo** → etapas de aprendizado (1 min, 10 min) → **revisão** em 1 dia → intervalos crescentes (× facilidade de 250%).

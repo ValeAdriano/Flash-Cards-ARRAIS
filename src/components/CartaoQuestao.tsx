@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react'
 import type { AlternativaExibida, Questao } from '../types'
 import { TemaChip } from './ui'
+import { Diagramas } from './diagramas'
 
 const LETRAS = 'ABCDEF'
 
@@ -23,13 +24,14 @@ export function CartaoQuestao({ questao, alternativas, escolhida, revelado, aoEs
   const certa = alternativas.find((a) => a.correta)
   const acertou = !!escolha?.correta
   const refFeedback = useRef<HTMLDivElement>(null)
+  const temDiagrama = !!questao.diagrama
   // Ao responder, rola a tela até a explicação (ela fica abaixo das alternativas).
   useEffect(() => {
     if (revelado && refFeedback.current && !modoProva && rolar) {
       const el = refFeedback.current
-      window.setTimeout(() => el.scrollIntoView({ behavior: 'smooth', block: 'center' }), 60)
+      window.setTimeout(() => el.scrollIntoView({ behavior: 'smooth', block: temDiagrama ? 'start' : 'center' }), 60)
     }
-  }, [revelado, modoProva, rolar])
+  }, [revelado, modoProva, rolar, temDiagrama])
   const porQueErrada =
     escolha && !escolha.correta ? questao.porqueErradas?.[String(escolha.origem)] : undefined
 
@@ -84,6 +86,15 @@ export function CartaoQuestao({ questao, alternativas, escolhida, revelado, aoEs
           <p className="fb-explicacao">
             <span className="fb-rot">Por quê?</span> {questao.explicacao}
           </p>
+          {temDiagrama &&
+            (rolar ? (
+              <Diagramas ids={questao.diagrama} />
+            ) : (
+              <details className="dg-recolhido">
+                <summary>📐 Ver diagrama</summary>
+                <Diagramas ids={questao.diagrama} />
+              </details>
+            ))}
           {questao.fonte && <p className="fb-fonte">Fonte: {questao.fonte}</p>}
         </div>
       )}

@@ -1,0 +1,22 @@
+/** Ids dos diagramas disponíveis (desenhos em src/components/diagramas). Use no campo "diagrama" do JSON. */
+export const IDS_DIAGRAMAS = [
+  'boias-laterais',
+  'canal-preferencial',
+  'cardinais',
+  'sinais-isolados',
+  'hidrovia',
+  'ponte',
+  'amarracao',
+  'fundeio',
+  'partes-embarcacao',
+  'helice',
+  'linha-base',
+  'luzes',
+  'marcas-diurnas',
+  'apitos',
+  'regras-manobra',
+  'bandeiras',
+  'incendio-classes',
+  'triangulo-fogo',
+  'rcp',
+] as const
