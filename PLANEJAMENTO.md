@@ -209,7 +209,8 @@ Verificado com o banco real: num treino de 40, zero temas repetidos em sequênci
 | 1. Planejamento | Este documento | Feito |
 | 2. Base | Vite + React + TS, tema visual, abas, roteamento | Feito |
 | 3. Dados | 248 questões em JSON por tema, todas com explicação, + validação | Feito |
-| 3b. Apostila | +124 questões inéditas do questionário da apostila (duplicatas descartadas, gabarito conferido) | Feito |
+| 3b. Apostila | Banco completo da apostila: 231 questões (questionário + assuntos gerais), gabarito conferido | Feito |
+| 3c. Bancos | Chave `BANCOS_ATIVOS` em `src/data/bancos.ts`: hoje só a apostila aparece; o banco do site fica oculto | Feito |
 | 4. Motor | Agendador SRS, fila do dia, distribuição, embaralhamento + testes | Feito |
 | 5. Telas | Início, Estudar, Treino, Prova, Questões, Estatísticas, Config | Feito |
 | 6. PWA e deploy | Manifesto, ícones, offline, configuração da Vercel | Feito |

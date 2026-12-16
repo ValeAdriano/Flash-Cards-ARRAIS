@@ -1,5 +1,6 @@
 import { useRef, useState } from 'react'
-import { PROBLEMAS, QUESTOES } from '../data/carregar'
+import { PROBLEMAS, QUESTOES, TOTAL_POR_BANCO } from '../data/carregar'
+import { BANCOS_ATIVOS, NOME_BANCO, type Banco } from '../data/bancos'
 import { exportarDados, importarDados } from '../lib/armazenamento'
 import { CONFIG_PADRAO, intervaloMaximoEfetivo } from '../lib/srs'
 import { recomendarNovos } from '../lib/recomendacao'
@@ -193,7 +194,15 @@ export default function Ajustes() {
 
         <section className="painel">
           <h2>Banco de questões</h2>
-          <p>{QUESTOES.length} questões carregadas.</p>
+          <p>{QUESTOES.length} questões em uso.</p>
+          <ul className="regras">
+            {(Object.keys(TOTAL_POR_BANCO) as Banco[]).map((b) => (
+              <li key={b}>
+                {NOME_BANCO[b]}: <b>{TOTAL_POR_BANCO[b]}</b> questões · {BANCOS_ATIVOS.includes(b) ? 'em uso' : 'oculto (progresso guardado)'}
+              </li>
+            ))}
+          </ul>
+          <p className="sutil">Para mostrar ou ocultar um banco, edite a lista em <code>src/data/bancos.ts</code>.</p>
           <button className="btn btn-p" onClick={() => navegar('/questoes')}>Ver todas as questões</button>
           {PROBLEMAS.length > 0 && (
             <div className="aviso aviso-erro">

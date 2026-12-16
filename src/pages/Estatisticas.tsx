@@ -1,5 +1,5 @@
 import { useMemo } from 'react'
-import { QUESTOES } from '../data/carregar'
+import { QUESTAO_POR_ID, QUESTOES } from '../data/carregar'
 import { TEMAS } from '../data/temas'
 import { DIA, chaveDia, formatarDuracao, inicioDiaMais, inicioDoDia } from '../lib/datas'
 import { dominado, venceEfetivo } from '../lib/srs'
@@ -38,8 +38,8 @@ export default function Estatisticas() {
     const prev = [...Array(7)].map((_, i) => {
       const a = inicioDiaMais(agora, hv, i)
       const b = a + DIA
-      const n = Object.values(cards).filter((c) => {
-        if (c.suspenso || c.fase === 'novo') return false
+      const n = Object.entries(cards).filter(([id, c]) => {
+        if (!QUESTAO_POR_ID.has(id) || c.suspenso || c.fase === 'novo') return false
         const v = venceEfetivo(c, config, agora)
         return i === 0 ? v < b : v >= a && v < b
       }).length

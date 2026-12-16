@@ -3,7 +3,7 @@
 Flashcards de múltipla escolha com repetição espaçada (estilo Anki) para a prova de **Arrais-Amador**.
 Feito só com React, sem backend: o progresso fica salvo no próprio aparelho (`localStorage`).
 
-- 372 questões em 10 temas, todas com explicação (248 do site suportelan.com.br + 124 da Apostila Arrais Amador e Motonauta)
+- Dois bancos de questões, todas com explicação: **Apostila Arrais Amador e Motonauta** (231, em uso) e **site suportelan.com.br** (248, oculto por enquanto)
 - **Estudar**: repetição espaçada como no Anki (Errei · Difícil · Bom · Fácil, etapas, limites diários, desfazer)
 - **Treino**: você escolhe quantas questões, quais temas e como distribuir entre eles
 - **Prova real**: 40 questões, 2 horas, nota mínima 5,0 — igual à da Capitania
@@ -36,6 +36,18 @@ Precisa do Node.js 20 ou mais novo.
 O app já usa o `@vercel/analytics` (componente `<Analytics />` em `src/App.tsx`, versão para React/Vite). Ative **Analytics** no painel do projeto na Vercel e publique: as visitas aparecem por tela (`/`, `/estudar`, `/treino`, `/prova`…). Bloqueadores de anúncio podem impedir a contagem.
 
 No celular, abra o site e use **Adicionar à tela inicial** para usar como app (funciona sem internet).
+
+## Bancos de questões (mostrar / ocultar)
+
+Em `src/data/bancos.ts`, a lista `BANCOS_ATIVOS` diz quais bancos aparecem no app:
+
+```ts
+export const BANCOS_ATIVOS: Banco[] = ['apostila']          // só a apostila (atual)
+export const BANCOS_ATIVOS: Banco[] = ['apostila', 'site']  // tudo
+```
+
+Arquivos cujo nome começa com `apostila` são do banco da apostila; os demais, do site.
+Bancos ocultos continuam no projeto e o progresso deles fica salvo: ao reativar, tudo volta como estava.
 
 ## Adicionar perguntas
 
